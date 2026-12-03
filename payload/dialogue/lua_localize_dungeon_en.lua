@@ -1,0 +1,3 @@
+TXT_DUNGEON_SYSTEM_MESSAGE_001 = "어느 캐릭터와 교체하시겠습니까?"
+TXT_DUNGEON_SYSTEM_MESSAGE_002 = "캐릭터를 선택해 주세요"
+TXT_DUNGEON_SYSTEM_MESSAGE_003 = "지도를 보고 진로를 정하라"

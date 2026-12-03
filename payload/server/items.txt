@@ -1,0 +1,2318 @@
+# Every item in the game, one per line: id, item type, English name.
+#
+# To give yourself some, start the server from a command prompt in this
+# folder with --give, once per thing, as many as you like:
+#
+#   FF7ECServer.exe --give item=9003=100 --give item=10012=30
+#
+# The number after "item=" is the id in the first column; the last number is
+# how many. Short names exist for the common currencies, no id needed:
+#
+#   FF7ECServer.exe --give crystals=3000 --give red_crystals=300 --give gil=20000
+#   --give stamina=200 --give chocobo_medals=50 --give weapon_medals=500
+#   --give crisis_medals=50 --give dungeon_keys=5 --give gear_vouchers=3
+#   --give memory_vouchers=3 --give parts=100
+#
+# Draw tickets are one id per banner - find the banner's ticket below.
+#
+# Weapons are at the end of the file. --give weapon=ID hands one over at
+# its highest rarity; --give weapon=ID=11 gives eleven copies, the ten
+# spares paid as the weapon's parts the way a drawn duplicate is - what
+# the 1.5 anniversary's Umbral Blade gift was:
+#
+#   FF7ECServer.exe --give weapon=1046=11
+#
+# Costumes are after the weapons. --give costume=ID adds one to the
+# character's wardrobe - the crossover outfits too, which no voucher or
+# banner offers any more:
+#
+#   FF7ECServer.exe --give costume=1018
+#
+# Wallpapers and memoria are last, each in its own list. --give
+# wallpaper=ID or memoria=ID adds one; "all" in place of the id adds
+# every one the game has, and costumes take all:NAME for one
+# character's. One already owned is left alone:
+#
+#   FF7ECServer.exe --give wallpaper=20003 --give memoria=all
+#   FF7ECServer.exe --give costume=all:Cloud --give "costume=all:Red XIII"
+#
+id	type	name
+1	1	Gil
+3	2	Character's Master Memory
+2001	2	Cloud's Memory
+2002	2	Barret's Memory
+2003	2	Tifa's Memory
+2004	2	Aerith's Memory
+2005	2	Red XIII's Memory
+2006	2	Yuffie's Memory
+2007	2	Cait Sith's Memory
+2008	2	Vincent's Memory
+2009	2	Cid's Memory
+2020	2	Zack's Memory
+2049	2	Sephiroth's Memory
+2050	2	Glenn's Memory
+2051	2	Matt's Memory
+2052	2	Lucia's Memory
+2056	2	Angeal's Memory
+2060	2	Sephiroth (Original)'s Memory
+2101	2	Cloud's Noble Memory
+2102	2	Barret's Noble Memory
+2103	2	Tifa's Noble Memory
+2104	2	Aerith's Noble Memory
+2105	2	Red XIII's Noble Memory
+2106	2	Yuffie's Noble Memory
+2107	2	Cait Sith's Noble Memory
+2108	2	Vincent's Noble Memory
+2109	2	Cid's Noble Memory
+2120	2	Zack's Noble Memory
+2149	2	Sephiroth's Noble Memory
+2150	2	Glenn's Noble Memory
+2151	2	Matt's Noble Memory
+2152	2	Lucia's Noble Memory
+2156	2	Angeal's Noble Memory
+2160	2	Sephiroth (Original)'s Noble Memory
+12001	2	Power Piece
+12002	2	Magic Piece
+12003	2	Healing Piece
+4	3	Summon's Master Memory
+3001	3	Ifrit's Memory
+3002	3	Shiva's Memory
+3003	3	Leviathan's Memory
+3006	3	Ramuh's Memory
+3007	3	Bahamut's Memory
+3011	3	Titan's Memory
+3012	3	Odin's Memory
+3051	3	Ifrit & Bahamut's Memory
+3052	3	Shiva & Ramuh's Memory
+3053	3	Leviathan & Bahamut's Memory
+3101	3	Ifrit's Noble Memory
+3102	3	Shiva's Noble Memory
+3103	3	Leviathan's Noble Memory
+3106	3	Ramuh's Noble Memory
+3107	3	Bahamut's Noble Memory
+3111	3	Titan's Noble Memory
+3112	3	Odin's Noble Memory
+3151	3	Ifrit & Bahamut's Noble Memory
+3152	3	Shiva & Ramuh's Noble Memory
+3153	3	Leviathan & Bahamut's Noble Memory
+4001	4	Materia Booster (S)
+4002	4	Materia Booster (M)
+4003	4	Materia Booster (L)
+5011	5	Flame Ore
+5012	5	Flame Crystal
+5021	5	Frost Ore
+5022	5	Frost Crystal
+5031	5	Blitz Ore
+5032	5	Blitz Crystal
+5041	5	Geo Ore
+5042	5	Geo Crystal
+5051	5	Water Ore
+5052	5	Water Crystal
+5061	5	Wind Ore
+5062	5	Wind Crystal
+5091	5	Void Ore
+5092	5	Void Crystal
+5111	5	Magic Chip
+5112	5	Magic Tumble
+5121	5	Physical Chip
+5122	5	Physical Tumble
+6001	6	Synth Catalyst – Dawn
+6002	6	Synth Catalyst – Day
+6003	6	Synth Catalyst – Evening
+6004	6	Synth Catalyst – Night
+6005	6	Synth Catalyst Piece – Dawn
+6006	6	Synth Catalyst Piece – Day
+6007	6	Synth Catalyst Piece – Evening
+6008	6	Synth Catalyst Piece – Night
+6009	6	Synth Catalyst Sliver – Dawn
+6010	6	Synth Catalyst Sliver – Day
+6011	6	Synth Catalyst Sliver – Evening
+6012	6	Synth Catalyst Sliver – Night
+6013	6	Synth Catalyst – First Light
+8001	9	Bookmark
+9001	10	Grindstone Shard
+9002	10	Grindstone
+9003	10	Grindstone Chunk
+10011	11	Low-Grade Steel
+10012	11	Mid-Grade Steel
+10013	11	High-Grade Steel
+10021	11	Low-Grade Electrum
+10022	11	Mid-Grade Electrum
+10023	11	High-Grade Electrum
+10041	11	Low-Grade Rose Gold
+10042	11	Mid-Grade Rose Gold
+10043	11	High-Grade Rose Gold
+10091	11	Mini Weapon Core
+10092	11	Middling Weapon Core
+10101	11	Mini Activator
+10102	11	Middling Activator
+10111	11	Mythril Ore
+10112	11	Mythril Ingot
+10113	11	Refined Mythril
+10114	11	Pristine Mythril
+10131	11	Humacore Type B
+10151	11	Genome Pod X
+10152	11	Genome Megapod X
+10161	11	Genome Pod Y
+10162	11	Genome Megapod Y
+10172	11	Genome Megapod Z
+10181	11	Nanocube Model I
+10182	11	Microcube Model I
+10191	11	Nanocube Model II
+10192	11	Microcube Model II
+10202	11	Microcube Model III
+10221	11	Spirit Juice β
+5	14	Dungeon Key
+9	15	Dungeon Key Voucher
+15006	16	Chocobooster
+10	17	Chocobo Medal
+300003	17	Bahamut Chocobo Medal
+2	18	Parts
+23	18	Master Weapon Part
+1001	18	Cloud-Specific Weapon Part
+1002	18	Barret-Specific Weapon Part
+1003	18	Tifa-Specific Weapon Part
+1004	18	Aerith-Specific Weapon Part
+1005	18	Red XIII-Specific Weapon Part
+1006	18	Yuffie-Specific Weapon Part
+1007	18	Cait Sith-Specific Weapon Part
+1008	18	Vincent-Specific Weapon Part
+1009	18	Cid-Specific Weapon Part
+1020	18	Zack-Specific Weapon Part
+1049	18	Sephiroth-Specific Weapon Part
+1050	18	Glenn-Specific Weapon Part
+1051	18	Matt-Specific Weapon Part
+1052	18	Lucia-Specific Weapon Part
+1056	18	Angeal-Specific Weapon Part
+1060	18	Sephiroth (Original)-Specific Weapon Part
+1000001	18	Mako Gem (1st Anniv.)
+1000002	18	Mako Gem (FFVI)
+1000003	18	Mako Gem (11 Million DL)
+1000004	18	Mako Gem (FFVII REBIRTH)
+1000005	18	Mako Gem (2nd Anniv. Countdown)
+1000006	18	Mako Gem (2nd Anniv.)
+1000007	18	Mako Gem (2nd Anniv. Reawakened)
+1000008	18	Mako Gem (Reawakened Vol. 1)
+1000009	18	Mako Gem (Winter 2025)
+1000010	18	Mako Gem (2.5 Year Anniv.)
+1000011	18	Mako Gem (Special)
+1000012	18	Mako Gem (Festival of Gratitude)
+1001001	18	Buster Sword Parts
+1001002	18	Iron Blade Parts
+1001003	18	Hardedge Parts
+1001004	18	Mythril Saber Parts
+1001006	18	Butterfly Edge Parts
+1001007	18	Murasame Parts
+1001008	18	Organics Parts
+1001009	18	Crystal Sword Parts
+1001012	18	Enhance Sword Parts
+1001013	18	Nail Bat Parts
+1001015	18	Apocalypse Parts
+1001020	18	Maritime Sword Parts
+1001021	18	Full Throttle Parts
+1001022	18	Mystic Sword Parts
+1001024	18	Shiva's Blade Parts
+1001025	18	Bandaged Sword Parts
+1001028	18	Skysplitter Parts
+1001029	18	Zidane's Sword Parts
+1001030	18	Holiday Cheer Parts
+1001031	18	Stream Saber Parts
+1001032	18	Igneous Saber Parts
+1001033	18	Glavenus Sword Parts
+1001034	18	Rune Blade Parts
+1001035	18	Burning Oar Parts
+1001036	18	Bahamut Greatsword Parts
+1001037	18	Buster Sword Parts
+1001038	18	Locke's Sword Parts
+1001039	18	Holiday Blade Parts
+1001040	18	Chocobo Paddle Parts
+1001042	18	Sleek Saber Parts
+1001043	18	Noble Parasol Parts
+1001044	18	Erdrick's Sword Parts
+1001045	18	Radblade Parts
+1001046	18	Umbral Blade Parts
+1001047	18	Mako Gem (Ragnarok)
+1001048	18	Fusion Sword Parts
+1001049	18	Crimson Blitz Parts
+1001050	18	Cruel Successor Parts
+1001051	18	Umbralschwert Parts
+1001052	18	Chevron Blade Parts
+1001053	18	Neo Bahamut Greatsword Parts
+1001054	18	Mako Gem (Blue Glitter)
+1001055	18	Salvation Sword Parts
+1002001	18	Gatling Gun Parts
+1002002	18	Assault Gun Parts
+1002007	18	Heavy Vulcan Parts
+1002008	18	Microlaser Parts
+1002010	18	W Machine Gun Parts
+1002011	18	Solid Bazooka Parts
+1002012	18	Enemy Launcher Parts
+1002013	18	Max Ray Parts
+1002015	18	Flame Projector Parts
+1002017	18	Electrocannon Parts
+1002018	18	Heavy Hauser Parts
+1002019	18	Lefko Kypseli Parts
+1002020	18	Rocket Punch Parts
+1002021	18	Sharkslayer Parts
+1002022	18	Shiva Cannon Parts
+1002024	18	Hell House Cannon Parts
+1002025	18	Siege Cannon Parts
+1002027	18	Leviathan Buster Parts
+1002029	18	Rhad Cannon Parts
+1002031	18	Buster Sword Parts
+1002032	18	Escutcheon Cannon Parts
+1002033	18	Sunrise Cannon Parts
+1002035	18	Fafnir Rifle Parts
+1002036	18	Mako Gem (Missing Score)
+1002038	18	Teacher's Paper Fan Parts
+1002039	18	Hook Launcher Parts
+1002040	18	Quad Gatling Gun Parts
+1002042	18	Companion Arm Parts
+1002044	18	Mako Gem (Battle Cry)
+1003001	18	Leather Glove Parts
+1003002	18	Metal Knuckles Parts
+1003005	18	Grand Glove Parts
+1003006	18	Sonic Striker Parts
+1003007	18	Tiger Fang Parts
+1003010	18	Crystal Glove Parts
+1003011	18	Motor Drive Parts
+1003013	18	Kaiser Knuckle Parts
+1003014	18	Work Gloves Parts
+1003015	18	Powersoul Parts
+1003019	18	Lifeguard Wraps Parts
+1003020	18	Feathered Gloves Parts
+1003023	18	Riding Gloves Parts
+1003024	18	Bahamut Knuckles Parts
+1003025	18	Holy Flame Gloves Parts
+1003027	18	Amarant's Claws Parts
+1003028	18	Bunny Gloves Parts
+1003029	18	Oven Mitts Parts
+1003030	18	Turks' Gloves Parts
+1003031	18	Guide Gloves Parts
+1003032	18	Kirin Gloves Parts
+1003033	18	Shell Knuckles Parts
+1003034	18	Steward Gloves Parts
+1003035	18	Bahamut Fangs Parts
+1003036	18	Black Cat's Paws Parts
+1003037	18	Buster Sword Parts
+1003038	18	Sabin's Claws Parts
+1003039	18	Blue Daffodil Gloves Parts
+1003040	18	Mako Gem (Premium Heart)
+1003041	18	Odin Gloves Parts
+1003042	18	Gauntlets of the Worthy Parts
+1003043	18	Járngreipr Parts
+1003044	18	Elegant Gloves Parts
+1003045	18	Penance Gloves Parts
+1003046	18	Shining Gloves Parts
+1003047	18	Class President's Bracelet Parts
+1003048	18	Striped Moogle Gloves Parts
+1003049	18	Leather Combat Gloves Parts
+1003050	18	Lightning's Gloves Parts
+1003051	18	Mako Gem (Dragon Claw)
+1003052	18	Demon's Impetus Parts
+1003053	18	Festive Gloves Parts
+1003055	18	Master's Knuckles Parts
+1004001	18	Guard Stick Parts
+1004002	18	Silver Staff Parts
+1004003	18	Striking Staff Parts
+1004004	18	Mythril Rod Parts
+1004005	18	Full Metal Staff Parts
+1004007	18	Prism Rod Parts
+1004008	18	Fairy Tale Parts
+1004009	18	Wizard Staff Parts
+1004010	18	Wizer Staff Parts
+1004014	18	Sun Umbrella Parts
+1004015	18	Floral Wand Parts
+1004016	18	Umbrella Parts
+1004017	18	Sylvan Guardian Parts
+1004018	18	Sea Dragon Staff Parts
+1004019	18	Chocobo Staff Parts
+1004020	18	Snowflake Parts
+1004021	18	Ramuh's Staff Parts
+1004022	18	Garnet's Rod Parts
+1004023	18	Egg Staff Parts
+1004024	18	Dawn's Prayers Parts
+1004025	18	Kamura Wand Parts
+1004026	18	Radrod Parts
+1004027	18	Hell House Rod Parts
+1004028	18	Citric Wand Parts
+1004029	18	Bahamut Rod Parts
+1004030	18	Buster Sword Parts
+1004031	18	Terra's Rod Parts
+1004032	18	Titan Rod Parts
+1004033	18	Crimson Staff Parts
+1004034	18	Gambanteinn Parts
+1004035	18	Noblesse Rod Parts
+1004036	18	Mako Gem (Princess Guard)
+1004037	18	Gorgeous Staff Parts
+1004038	18	Mermaid Rod Parts
+1004039	18	Supreme Sage's Staff Parts
+1004040	18	Team Leader's Bamboo Sword Parts
+1004041	18	Magatsuchi Rod Parts
+1004042	18	Lightning's Rod Parts
+1004043	18	Staff of the Possessed Parts
+1004044	18	Mako Gem (Abraxas)
+1004045	18	Rousing Wizer Staff Parts
+1004046	18	Festive Rod Parts
+1004048	18	Cetra Relic Parts
+1005001	18	Sleek Collar Parts
+1005004	18	Silver Collar Parts
+1005005	18	Gold Collar Parts
+1005009	18	Platinum Collar Parts
+1005016	18	Noble Collar Parts
+1005017	18	Ivy Collar Parts
+1005018	18	Rage Collar Parts
+1005019	18	Leather Collar Parts
+1005020	18	Rubber Collar Parts
+1005021	18	Junk Collar Parts
+1005023	18	Canyon Collar Parts
+1005024	18	Pilot's Collar Parts
+1005025	18	Inferno Collar Parts
+1005026	18	Iron Collar Parts
+1005027	18	Headphones Parts
+1005028	18	Seaside Collar Parts
+1005031	18	Hell House Collar Parts
+1005032	18	Flame Dragon's Band Parts
+1005033	18	Egg Collar Parts
+1005034	18	Amethyst Collar Parts
+1005035	18	Steward Collar Parts
+1005036	18	Buster Sword Parts
+1005037	18	Kefka's Collar Parts
+1005038	18	Brilliant Collar Parts
+1005040	18	Pirate Collar Parts
+1005041	18	Mako Gem (Limited Moon)
+1005042	18	Great Sabrecat Collar Parts
+1005043	18	Tsviet Collar Parts
+1005044	18	Patissier's Collar Parts
+1005045	18	Mako Gem (Brisingamen)
+1005046	18	Super Sleuth Collar Parts
+1006001	18	4-Point Shuriken Parts
+1006002	18	Boomerang Parts
+1006003	18	Pinwheel Parts
+1006004	18	Razor Ring Parts
+1006005	18	Hawkeye Parts
+1006006	18	Crystal Cross Parts
+1006007	18	Wind Slash Parts
+1006008	18	Twin Viper Parts
+1006009	18	Spiral Shuriken Parts
+1006010	18	Magic Shuriken Parts
+1006014	18	Diner Tray Parts
+1006015	18	Arctic Star Parts
+1006016	18	Bamboo Ring Parts
+1006019	18	Little Red Wreath Parts
+1006022	18	Chariot Wheel Parts
+1006024	18	Leviathan Cutter Parts
+1006026	18	Striped Moogle Float Parts
+1006027	18	Cactuar Fan Parts
+1006028	18	Bahamut Cutter Parts
+1006029	18	Buster Sword Parts
+1006030	18	Holiday Bell Parts
+1006031	18	Mallet of Luck Parts
+1006032	18	Mako Gem (Conformer)
+1006033	18	Bird of Prey Parts
+1006034	18	Risanautr Parts
+1006035	18	Watch of the Hunt Parts
+1006036	18	Rocker's Guitar Parts
+1006037	18	Striped Moogle Flag Parts
+1006038	18	Uber 4-Point Shuriken Parts
+1006039	18	Fatum Ex Machina Parts
+1006040	18	Heirloom Brush Parts
+1006041	18	Winged Chakram Parts
+1006043	18	Mako Gem (Rising Sun)
+1006044	18	Abzu Cutter Parts
+1006046	18	Candy Apple Parts
+1007001	18	Yellow Megaphone Parts
+1007002	18	Green Megaphone Parts
+1007003	18	Blue Megaphone Parts
+1007004	18	Red Megaphone Parts
+1007005	18	Crystal Megaphone Parts
+1007008	18	Silver Megaphone Parts
+1007009	18	Gold Megaphone Parts
+1007010	18	Battle Trumpet Parts
+1007011	18	Trumpet Shell Parts
+1007014	18	Marching Horn Parts
+1007015	18	Nocturne Horn Parts
+1007017	18	Cool Cat's Megaphone Parts
+1007019	18	Witch's Broom Parts
+1007022	18	Flower Vase Parts
+1007023	18	Catsmegaphone Parts
+1007024	18	Humus Megaphone Parts
+1007025	18	Fireworks Megaphone Parts
+1007026	18	Alba Megaphone Parts
+1007027	18	Icebolt Megaphone Parts
+1007028	18	Buster Sword Parts
+1007029	18	Quina Megaphone Parts
+1007031	18	Stilva Megaphone Parts
+1007032	18	Mako Gem (HP Shout)
+1007033	18	Spirit Demon Megaphone Parts
+1007035	18	Ex-paw-dition Megaphone Parts
+1007036	18	Sable Megaphone Parts
+1007037	18	Mako Gem (Starlight Phone)
+1008001	18	Transgressor Parts
+1008002	18	Cath Palug Parts
+1008003	18	Gilded Age Parts
+1008004	18	S1976C Parts
+1008005	18	Shortbarrel Parts
+1008007	18	T03 Model N Parts
+1008008	18	Sawed-Off GS Parts
+1008009	18	Chiron Parts
+1008010	18	Double Stem E Parts
+1008012	18	White Dog Parts
+1008013	18	Kugelblitz Parts
+1008014	18	Silver Rifle Parts
+1008015	18	Hugin & Munin Parts
+1008016	18	Crow Familiar Parts
+1008017	18	Quicksilver Parts
+1008018	18	Icebolt Shooter Parts
+1008019	18	Buster Sword Parts
+1008020	18	Rhad Gun Parts
+1008021	18	Eligor Gun Parts
+1008022	18	Holiday Garm Parts
+1008023	18	Noblesse Automatic Parts
+1008024	18	Gun of the Worthy Parts
+1008025	18	Mako Gem (Death Penalty)
+1008026	18	Electro Peashooter Parts
+1008027	18	Galian Roar Parts
+1008029	18	Mako Gem (Fomalhaut)
+1008030	18	Chrome Death Penalty Parts
+1008031	18	Merciless White Parts
+1008032	18	Festival Pistol Parts
+1009001	18	Spear Parts
+1009002	18	Slash Lance Parts
+1009003	18	Trident Parts
+1009004	18	Pole Axe Parts
+1009005	18	Partisan Parts
+1009006	18	Viper Halberd Parts
+1009008	18	Radiant Lance Parts
+1009010	18	Dragoon Lance Parts
+1009011	18	Scimitar Parts
+1009012	18	Flayer Parts
+1009015	18	Rocket Lance Parts
+1009016	18	Mop Parts
+1009018	18	#N/A
+1009019	18	Odin Spear Parts
+1009020	18	Lance of the Hunt Parts
+1009024	18	Captain's Spear Parts
+1009025	18	Mako Gem (Venus Gospel)
+1009026	18	Antler Pike Parts
+1009028	18	Patissier's Spear Parts
+1009029	18	Festive Spear Parts
+1009030	18	Grinding Gear Parts
+1009031	18	Mythic Skipper Parts
+1020001	18	Type-99 Longsword Parts
+1020002	18	Buster Sword Origin Parts
+1020003	18	Beach Parasol Parts
+1020004	18	Enhance Sword (Z) Parts
+1020005	18	Defender Parts
+1020006	18	Crystal Sword (Z) Parts
+1020007	18	Falchion Parts
+1020008	18	Zweihander Parts
+1020009	18	Arc Sword Parts
+1020010	18	Cutlass Parts
+1020011	18	Ceremonial Sword (Z) Parts
+1020012	18	Battering Sword Parts
+1020013	18	Bouquet Parts
+1020014	18	Pressure Ridge Parts
+1020015	18	Iron Greatsword Parts
+1020016	18	Ifrit's Sword Parts
+1020018	18	Twinkling Star Parts
+1020019	18	Black Whiskers Parts
+1020020	18	Stream Guard Parts
+1020023	18	Zinogre Blade Parts
+1020024	18	Carrot Sword Parts
+1020025	18	Alba Blade Parts
+1020026	18	Buster Sword Parts
+1020027	18	Beatrix Sword Parts
+1020028	18	Mako Gem (Durandal)
+1020029	18	White Tree Parts
+1020031	18	Sword of the Hunt Parts
+1020032	18	Zenithian Sword Parts
+1020033	18	Buster Sword Origin Parts
+1020034	18	Surfer Blade Parts
+1020035	18	Magatsuchi Blade Parts
+1020036	18	Virtuous Contract Parts
+1020037	18	Rousing Arc Sword Parts
+1020038	18	Festive Sword Parts
+1020039	18	Gelid Sword Parts
+1020041	18	Mako Gem (Divine Emissary)
+1020042	18	Wheel Edge Parts
+1049001	18	Nameless Parts
+1049002	18	Edged Wings Parts
+1049003	18	Glaireid Parts
+1049004	18	Aonibi Parts
+1049005	18	Northern Lights Parts
+1049006	18	Prototype Crimson Blade Parts
+1049007	18	CC Alloy Sword Parts
+1049008	18	Mythril Type-0 Katana Parts
+1049009	18	Shinra Blade: Model I Parts
+1049010	18	Tempest Parts
+1049011	18	Shinra Military Sword Parts
+1049012	18	Torn Wing Parts
+1049013	18	World Tree Bough Parts
+1049015	18	Dark Heavens Parts
+1049016	18	Kuja's Spirit Blade Parts
+1049017	18	Radiant Edge Parts
+1049018	18	Protector's Blade Parts
+1049019	18	Flame Dragon Blade Parts
+1049020	18	Ashura Parts
+1049022	18	Humus Saber Parts
+1049023	18	Shinra Wyvern Blade Parts
+1049024	18	Blue Bramble Parts
+1049026	18	Buster Sword Parts
+1049027	18	Mako Gem (Genji Blade)
+1049028	18	Edgar's Coiled Blade Parts
+1049029	18	Wintercrest Blade Parts
+1049030	18	Blade of the Worthy Parts
+1049031	18	Withering Blaze Parts
+1049032	18	Serrated Remiges Parts
+1049033	18	Pandemonic Sword Parts
+1049034	18	Folding Ruler Parts
+1049035	18	Sōba Parts
+1049037	18	Overture Parts
+1049039	18	Phoenix Odachi Parts
+1049040	18	Cerulean Sky Parts
+1049041	18	Immaculate Blade Parts
+1049042	18	Mako Gem (Metsumato)
+1049043	18	Infiltration Sword Parts
+1050001	18	Personal Style Parts
+1050002	18	Crewkicker Parts
+1050003	18	Jiggy Fam Parts
+1050004	18	Hardcore Squad Parts
+1050005	18	Rest in Peace Parts
+1050006	18	Slay the Day Parts
+1050007	18	Ultimatic Parts
+1050008	18	Piece of Cake Parts
+1050010	18	Shockbuster Parts
+1050011	18	Apology in Hell Parts
+1050012	18	Pirate's Glaive Parts
+1050013	18	Blade of Ruin Parts
+1050014	18	Squeaky Hammer Parts
+1050015	18	Inferno Grave Parts
+1050016	18	Pumpkin Lamppost Parts
+1050018	18	Thousand Waves Parts
+1050019	18	Steiner's Blade Parts
+1050020	18	Stream Slasher Parts
+1050021	18	Best Wishes Parts
+1050022	18	Radglaive Parts
+1050023	18	Silver Sol Buster Parts
+1050024	18	Buster Sword Parts
+1050026	18	Stilva Glaive Parts
+1050027	18	Mako Gem (Ogrekiller)
+1050029	18	Set Square Parts
+1050030	18	Desperado Glaive Parts
+1050031	18	Snow's Bardiche Parts
+1050032	18	Patissier's Glaive Parts
+1050033	18	Revenant Mother's Glaive Parts
+1050034	18	Garish Greatblade Parts
+1051001	18	Broadsword: Axis Parts
+1051002	18	Orthodox Raven Parts
+1051003	18	Absolute Royal Parts
+1051004	18	Prime Number Parts
+1051005	18	Espee Rapiere Next-G Parts
+1051006	18	Core Defender Parts
+1051007	18	Centipede Parts
+1051008	18	Stingray Parts
+1051009	18	Killer Hornet Parts
+1051010	18	Bramble Spine Parts
+1051012	18	Syringe Rapier Parts
+1051013	18	Foam Sword Parts
+1051014	18	Shiva Striscia Parts
+1051015	18	Slick Beetle Parts
+1051016	18	Bahamut Rapier Parts
+1051017	18	Holiday Cane Parts
+1051018	18	Giant Fork Parts
+1051020	18	Humus Rapier Parts
+1051021	18	Nautilus Spiral Parts
+1051022	18	Firefish Parts
+1051023	18	Deroplatys Parts
+1051024	18	Buster Sword Parts
+1051025	18	Candle Rapier Parts
+1051026	18	Luminary Sword Parts
+1051027	18	Hrotti Parts
+1051029	18	Mako Gem (Gladius)
+1051030	18	Physician's Scalpel Parts
+1051031	18	Dragontail Sword Parts
+1051032	18	Desperado Rapier Parts
+1052001	18	V39 Parts
+1052002	18	Pulse Gun Parts
+1052003	18	Serpent Eater Parts
+1052004	18	Thunderbird Parts
+1052005	18	Tranquilizer Gun Parts
+1052006	18	SSR1976 Parts
+1052007	18	Mad Minute Parts
+1052008	18	Killer Falcon Parts
+1052009	18	Bald Eagle Parts
+1052010	18	Black Rifle Parts
+1052013	18	Nightjar Parts
+1052014	18	Rubber Band Gun Parts
+1052015	18	Featherscatter Parts
+1052016	18	Barn Swallow Parts
+1052017	18	Pumpkin Blaster Parts
+1052019	18	Rifle of Levin Parts
+1052020	18	Holiday Revolver Parts
+1052021	18	Vivi's Magical Gun Parts
+1052022	18	Rose Musket Parts
+1052023	18	Turks' Rifle Parts
+1052025	18	Marine Shooter Parts
+1052026	18	Buster Sword Parts
+1052027	18	Eligor Rifle Parts
+1052029	18	Rifle of the Hunt Parts
+1052030	18	Spirit Demon Rifle Parts
+1052031	18	Shinra Ceremonial Rifle Parts
+1052032	18	Mako Gem (Aldebaran)
+1052034	18	Desperado Rifle Parts
+1052036	18	Mako Gem (Total Eclipse)
+1056001	18	Type-90 Longsword Parts
+1056002	18	Greatsword (A) Parts
+1056003	18	Type-91 Two-Hander Parts
+1056004	18	Shinra Greatsword: Model I Parts
+1056005	18	CC Alloy Greatsword Parts
+1056006	18	Stalwart Integrity Parts
+1056007	18	Innocent Warrior Parts
+1056008	18	Gargantuan Monolith Parts
+1056009	18	Sequoiadendron Parts
+1056010	18	Tranquility Parts
+1056011	18	Orchard Shovel Parts
+1056012	18	#N/A
+1056013	18	Cyan's Blade Parts
+1056014	18	Mythril Slasher Parts
+1056015	18	Volcanic Heat Parts
+1056016	18	Titan Blade Parts
+1056017	18	Turks' Blade Parts
+1056019	18	Greatsword of the Worthy Parts
+1056020	18	Blade of the Hunt Parts
+1056021	18	Penance Blade Parts
+1056022	18	Inflatable Buster Sword Parts
+1056023	18	Rhad Blade Parts
+1056025	18	Mako Gem (Balmung)
+1056026	18	Ghost Ensis Parts
+1056027	18	Master Tonberry's Blade Parts
+1056028	18	Lightning's Sword Parts
+1056029	18	Sea Dragon Greatsword Parts
+1056030	18	Festive Blade Parts
+1056032	18	Festival Umbrella Parts
+1060001	18	Masamune Parts
+1060002	18	Shiranui Parts
+1060003	18	Osafune Parts
+1060004	18	Kotetsu Parts
+1060005	18	Kikuichimonji Parts
+1060006	18	Buster Sword Parts
+1060007	18	Muramasa Parts
+1060008	18	Mako Gem (Heaven's Cloud)
+1060009	18	Divine Steed Blade Parts
+1060010	18	Starsoul Blade Parts
+1060012	18	Omega Wing Parts
+1060014	18	Kusanagi Parts
+17002	19	Stamina Tonic
+12	20	Crisis Medal
+13	20	Co-op Medal
+14	20	Weapon Medal
+17	20	Victory Draw Ticket
+18	20	Silver Victory Draw Ticket
+19	20	Gold Victory Draw Ticket
+20	20	Huge Mega Watermelon
+21	20	Gear Voucher
+22	20	5 Weapon Voucher
+24	20	Yellow Mega Watermelon
+25	20	Memory Voucher
+26	20	Summon's Memory Voucher
+27	20	Lifesaver
+28	20	Gingerbread Cookie
+29	20	Green Gift-Wrapped Box
+30	20	Dorky Lantern
+31	20	Doltish Lantern
+32	20	Pumpkin Candy
+33	20	Victory Draw Ticket
+34	20	Silver Victory Draw Ticket
+35	20	Gold Victory Draw Ticket
+36	20	Black Feather
+37	20	Peridot
+38	20	Aquamarine
+39	20	Victory Draw Ticket
+40	20	Silver Victory Draw Ticket
+41	20	Gold Victory Draw Ticket
+42	20	Red Gift-Wrapped Box
+43	20	Brush of Resolutions
+44	20	Gold Scale
+45	20	Silver Scale
+48	20	Vengeance Medal
+49	20	Guild Medal
+50	20	Rare Guild Medal
+52	20	Minor Guild Medal
+53	20	Enemy Ability Memory Voucher
+54	20	Rare Weapon Medal
+38081	20	Conversion Branding Stone Fragment
+100001	20	Draw Ticket
+100002	20	4+ Wpn. Guaranteed Draw Ticket
+100003	20	5 Wpn. Guaranteed Draw Ticket
+100004	20	Cloud Wpn. Guaranteed Draw Ticket
+100005	20	Barret Wpn. Guaranteed Draw Ticket
+100006	20	Tifa Wpn. Guaranteed Draw Ticket
+100007	20	Aerith Wpn. Guaranteed Draw Ticket
+100008	20	Red XIII Wpn. Guaranteed Draw Ticket
+100009	20	Zack Wpn. Guaranteed Draw Ticket
+100010	20	Glenn Wpn. Guaranteed Draw Ticket
+100011	20	Matt Wpn. Guaranteed Draw Ticket
+100012	20	Lucia Wpn. Guaranteed Draw Ticket
+100013	20	FS Wpn. Guaranteed Draw Ticket
+100014	20	Cloud 5 Wpn. Guaranteed Draw Ticket
+100015	20	Barret 5 Wpn. Guaranteed Draw Ticket
+100016	20	Tifa 5 Wpn. Guaranteed Draw Ticket
+100017	20	Aerith 5 Wpn. Guaranteed Draw Ticket
+100018	20	Red XIII 5 Wpn. Guaranteed Draw Ticket
+100019	20	Zack 5 Wpn. Guaranteed Draw Ticket
+100020	20	FS 5 Wpn. Guaranteed Draw Ticket
+100021	20	Glenn 5 Wpn. Guaranteed Draw Ticket
+100022	20	Matt 5 Wpn. Guaranteed Draw Ticket
+100023	20	Lucia 5 Wpn. Guaranteed Draw Ticket
+100024	20	Sephiroth Wpn. Guaranteed Draw Ticket
+100025	20	Sephiroth 5 Wpn. Guaranteed Draw Ticket
+100026	20	FFVII & CC 5 Wpn. Guaranteed Draw Ticket
+100027	20	Yuffie Wpn. Guaranteed Draw Ticket
+100028	20	Yuffie 5 Wpn. Guaranteed Draw Ticket
+100029	20	New Year 5 Weapon Guaranteed Draw Ticket
+100032	20	Valentine's 5 Wpn. Guaranteed Draw Ticket
+100033	20	Cait Sith Wpn. Guaranteed Draw Ticket
+100034	20	Cait Sith 5 Wpn. Guaranteed Draw Ticket
+100035	20	Event Weapon Draw Ticket
+100037	20	Special 5 Weapon Voucher
+100038	20	Special 5 Weapon Voucher Vol. 2
+100039	20	Vincent Wpn. Guaranteed Draw Ticket
+100040	20	Vincent 5 Wpn. Guaranteed Draw Ticket
+100041	20	Angeal Wpn. Guaranteed Draw Ticket
+100042	20	Angeal 5 Wpn. Guaranteed Draw Ticket
+100043	20	FFVI Crossover 4★+ Guaranteed Draw Ticket
+100044	20	Cid Wpn. Guaranteed Draw Ticket
+100045	20	Cid 5 Wpn. Guaranteed Draw Ticket
+100046	20	New Year Limit Break Special Draw Ticket
+100047	20	New Year 2025 Draw Ticket
+100048	20	New Year 2025 Weapon Voucher
+100049	20	1.5 Year Anniversary Draw Ticket
+100050	20	Reawakened: Limit Break Medal Fragment
+100051	20	Reawakened: Limit Break Medal
+100054	20	11 Million DL Gear Medal
+100056	20	Sephiroth (Original) Wpn. Guaranteed Draw Ticket
+100057	20	Sephiroth (Original) 5 Wpn. Guaranteed Draw Ticket
+100058	20	DQ TACT Crossover Special Draw Ticket
+100059	20	Rouse Medal
+100060	20	2nd Anniversary Draw Ticket
+100061	20	2nd Anniversary Draw Ticket Vol. 2
+100062	20	2.5 Year Anniv. Draw Ticket
+100063	20	2.5 Year Anniv. LB Medal
+300001	20	Winter Medal (2023)
+300002	20	Ultimate Medal
+300004	20	1st Anniv. Gear Voucher
+300005	20	Pumpkin Fest Gear Voucher Vol. 1
+300006	20	Pumpkin Fest Gear Voucher Vol. 2
+300007	20	Weapon Parts Voucher
+300008	20	Winter Gear Voucher Vol. 1
+300009	20	Winter Gear Voucher Vol. 2
+300010	20	Winter Gear Voucher Vol. 3
+300011	20	Winter Gear Voucher Vol. 4
+300012	20	New Year 2025 Medal
+300013	20	Escalation Medal
+300014	20	New Year 2025 Gear Voucher
+300015	20	FFVII REBIRTH Crossover Gear Voucher Vol. 1
+300016	20	FFVII REBIRTH Crossover Gear Voucher Vol. 2
+300017	20	FFVII REBIRTH Crossover Countdown Medal
+300018	20	Crossover Celeb. Red XIII 5 Wpn. Voucher
+300019	20	Crossover Celeb. Barret 5 Wpn. Voucher
+300020	20	Returning Limit Break Gear Voucher
+300021	20	Valentine's Gear Voucher
+300022	20	Returning Limit Break Gear Voucher Vol. 2
+300023	20	1.5 Year Anniversary Gear Voucher
+300024	20	Egg Hunt Gear Voucher Vol. 1
+300025	20	Egg Hunt Gear Voucher Vol. 2
+300026	20	Egg Hunt Gear Voucher Vol. 3
+300028	20	Memoria Medal
+300029	20	Returning LB Gear Voucher (Beginners)
+300030	20	FFVI Crossover Reawakened Gear Voucher
+300031	20	FFVII REBIRTH Crossover Gear Voucher
+300032	20	Swimwear Voucher Vol. 1
+300033	20	DQ TACT Crossover Countdown Medal
+300035	20	Swimwear Voucher Vol. 2
+300036	20	Swimwear Voucher Vol. 3
+300037	20	DQ TACT Crossover Wpn. Voucher Vol. 1
+300038	20	DQ TACT Crossover Wpn. Voucher Vol. 2
+300039	20	Reawakened LB Gear Voucher Vol. 2 (Bgn.)
+300040	20	Reawakened LB Gear Voucher Vol. 3
+300041	20	Reawakened LB Gear Voucher Vol. 4
+300042	20	Reawakened LB & Summer Voucher Vol. 1
+300043	20	Reawakened LB & Summer Voucher Vol. 2
+300044	20	2nd Anniv. Gear Voucher
+300045	20	2nd Anniversary Medal
+300046	20	2nd Anniversary Medal Vol. 2
+300047	20	2nd Anniv. New Wpn. Voucher Vol. 1
+300048	20	2nd Anniv. New Wpn. Voucher Vol. 2
+300049	20	Reawakened LB Gear Voucher Vol. 5
+300050	20	Reawakened LB Wpn. Voucher
+300051	20	FS Side Story Support Gear Medal
+300052	20	Reawakened LB Gear Voucher Vol. 6
+300053	20	Reawakened LB Gear Voucher Vol. 7
+300054	20	Desperado Gear Voucher Vol. 1
+300055	20	Desperado Gear Voucher Vol. 2
+300056	20	Desperado Gear Voucher Vol. 3
+300057	20	FFXIII Series Crossover New Wpn. Voucher Vol. 1
+300058	20	FFXIII Series Crossover New Wpn. Voucher Vol. 2
+300059	20	FFXIII Series Crossover Countdown Medal
+300060	20	FFXIII Series Crossover Weapon Medal
+300062	20	2B Incursion Crossover Wpn. Voucher Vol. 1
+300063	20	2B Incursion Crossover Wpn. Voucher Vol. 2
+300064	20	2B Incursion Event Wpn. Exchange Medal
+300065	20	Reawakened LB Gear Voucher Vol. 8
+300067	20	New Year 2026 New Wpn. Voucher
+300068	20	New Year 2026 Medal
+300069	20	Holidays Attire Voucher
+300070	20	Winter Gear Voucher Vol. 5
+300071	20	Reawakened Gear Voucher Vol. 1
+300072	20	DC Event Gear Medal
+300073	20	Reawakened LB Gear Voucher Vol. 9
+300074	20	Auditing Uniform Voucher
+300075	20	Reawakened LB Gear Voucher Vol. 10
+300076	20	Moogle Hat & Cape Voucher
+300077	20	2.5 Year Anniv. New Wpn. Voucher
+300078	20	Reawakened LB Gear Voucher Vol. 11
+300079	20	2.5 Year Anniv. Gear Voucher
+300080	20	2.5 Year Anniv. Medal
+300081	20	DC Event Chapter 2 Gear Medal
+300082	20	The Immaculate Voucher
+300083	20	Ever Crisis Academy Gear Voucher
+300084	20	The Sable Voucher
+300085	20	FFXIII Series Crossover Wpn. Voucher
+300086	20	Physician's Hakama Voucher
+300087	20	FFXIII Series Crossover Gear Voucher
+300088	20	FFVII REBIRTH Crossover Wpn. Voucher
+300089	20	Gorgeous Dress Voucher
+300090	20	Elegant Dress Voucher
+300091	20	REBIRTH Crossover Gear Voucher
+300092	20	Classic Dress Voucher
+300093	20	Chaos Voucher
+300094	20	Omega Style Voucher
+300095	20	1000 Days Gear Medal
+300096	20	1000 Days Gear Voucher
+300097	20	Rider Jacket Voucher
+300098	20	Festival of Gratitude Medal
+300099	20	Festival of Gratitude Gear Voucher
+300100	20	Reawakened FFVII EC Summer Gear Voucher
+300101	20	3rd Anniv. Gear Voucher
+300102	20	Festival of Gratitude Crossover Gear Voucher
+2020051	20	Victory Draw Ticket
+2020052	20	Silver Victory Draw Ticket
+2020053	20	Gold Victory Draw Ticket
+2020061	20	Victory Draw Ticket
+2020062	20	Silver Victory Draw Ticket
+2020063	20	Gold Victory Draw Ticket
+2020071	20	Victory Draw Ticket
+2020072	20	Silver Victory Draw Ticket
+2020073	20	Gold Victory Draw Ticket
+2020081	20	Victory Draw Ticket
+2020082	20	Silver Victory Draw Ticket
+2020083	20	Gold Victory Draw Ticket
+2020091	20	Victory Draw Ticket
+2020092	20	Silver Victory Draw Ticket
+2020093	20	Gold Victory Draw Ticket
+2020101	20	Victory Draw Ticket
+2020102	20	Silver Victory Draw Ticket
+2020103	20	Gold Victory Draw Ticket
+2020121	20	Victory Draw Ticket
+2020122	20	Silver Victory Draw Ticket
+2020123	20	Gold Victory Draw Ticket
+2020131	20	Victory Draw Ticket
+2020132	20	Silver Victory Draw Ticket
+2020133	20	Gold Victory Draw Ticket
+2020141	20	Victory Draw Ticket
+2020142	20	Silver Victory Draw Ticket
+2020143	20	Gold Victory Draw Ticket
+2020151	20	Victory Draw Ticket
+2020153	20	Gold Victory Draw Ticket
+2020161	20	Victory Draw Ticket
+2020162	20	Silver Victory Draw Ticket
+2020163	20	Gold Victory Draw Ticket
+2020171	20	Victory Draw Ticket
+2020172	20	Silver Victory Draw Ticket
+2020173	20	Gold Victory Draw Ticket
+2020181	20	Victory Draw Ticket
+2020182	20	Silver Victory Draw Ticket
+2020183	20	Gold Victory Draw Ticket
+2020191	20	Victory Draw Ticket
+2020192	20	Silver Victory Draw Ticket
+2020193	20	Gold Victory Draw Ticket
+2020201	20	Victory Draw Ticket
+2020202	20	Silver Victory Draw Ticket
+2020203	20	Gold Victory Draw Ticket
+2020221	20	Victory Draw Ticket
+2020222	20	Silver Victory Draw Ticket
+2020223	20	Gold Victory Draw Ticket
+2020231	20	Victory Draw Ticket
+2020232	20	Silver Victory Draw Ticket
+2020233	20	Gold Victory Draw Ticket
+2020241	20	Victory Draw Ticket
+2020242	20	Silver Victory Draw Ticket
+2020243	20	Gold Victory Draw Ticket
+2020251	20	Victory Draw Ticket
+2020252	20	Silver Victory Draw Ticket
+2020253	20	Gold Victory Draw Ticket
+2020261	20	Victory Draw Ticket
+2020262	20	Silver Victory Draw Ticket
+2020263	20	Gold Victory Draw Ticket
+2020271	20	Victory Draw Ticket
+2020272	20	Silver Victory Draw Ticket
+2020273	20	Gold Victory Draw Ticket
+2020281	20	Victory Draw Ticket
+2020282	20	Silver Victory Draw Ticket
+2020283	20	Gold Victory Draw Ticket
+2020291	20	Victory Draw Ticket
+2020292	20	Silver Victory Draw Ticket
+2020293	20	Gold Victory Draw Ticket
+2020301	20	Victory Draw Ticket
+2020302	20	Silver Victory Draw Ticket
+2020303	20	Gold Victory Draw Ticket
+2020321	20	Victory Draw Ticket
+2020322	20	Silver Victory Draw Ticket
+2020323	20	Gold Victory Draw Ticket
+2020331	20	Victory Draw Ticket
+2020332	20	Silver Victory Draw Ticket
+2020333	20	Gold Victory Draw Ticket
+2020341	20	Victory Draw Ticket
+2020342	20	Silver Victory Draw Ticket
+2020343	20	Gold Victory Draw Ticket
+2020351	20	Victory Draw Ticket
+2020352	20	Silver Victory Draw Ticket
+2020353	20	Gold Victory Draw Ticket
+2020361	20	Victory Draw Ticket
+2020362	20	Silver Victory Draw Ticket
+2020363	20	Gold Victory Draw Ticket
+2030061	20	Charger's Horseshoe
+2030062	20	Golden Wheel
+2030063	20	Silver Wheel
+2030081	20	Golden Bomb Medal
+2030082	20	Bomb Medal
+2030091	20	Clear Fragment
+2030092	20	Red Seed
+2030093	20	Blue Seed
+2030101	20	Golden Bomb Medal
+2030102	20	Bomb Medal
+2030111	20	Starry Jelly
+2030112	20	Red Powder
+2030113	20	Blue Powder
+2030121	20	Headband
+2030122	20	Red Fireworks
+2030123	20	Blue Fireworks
+2030131	20	Black Feather
+2030132	20	Peridot
+2030133	20	Aquamarine
+2030141	20	Vengeance Medal
+2030151	20	Alba's Horn
+2030152	20	Alba's Claw
+2030153	20	Alba's Scale
+2030161	20	Loony Lantern
+2030162	20	Orange Macaron
+2030163	20	White Macaron
+2030164	20	1st Anniv. Event Weapon Medal
+2030171	20	Flashy Waistcloth
+2030172	20	White Feather Ornament
+2030173	20	Blue Feather Ornament
+2030174	20	Fire Magicite
+2030175	20	Ice Magicite
+2030176	20	Lightning Magicite
+2030181	20	Burnt Cookie
+2030182	20	Blue Gift-Wrapped Box
+2030183	20	Yellow Gift-Wrapped Box
+2030191	20	Golden Bomb Medal
+2030192	20	Bomb Medal
+2030201	20	Festive Fan
+2030202	20	Gold Bell
+2030203	20	Silver Bell
+2030204	20	Rare Enemy Medal
+2030221	20	Vengeance Medal
+2030231	20	Golden Rally Medal
+2030232	20	Silver Rally Medal
+2030241	20	Golden Rally Medal
+2030242	20	Silver Rally Medal
+2030251	20	Horns
+2030252	20	Silver Horseshoe
+2030253	20	Gold Horseshoe
+2030261	20	Flower Crown
+2030262	20	Pink Egg
+2030263	20	Green Egg
+2030271	20	School Bag
+2030272	20	Seventh High Pin
+2030273	20	Academy Pin
+2030281	20	Penance Tail
+2030282	20	Penance Wing
+2030283	20	Penance Shield
+2030291	20	Map Fragment
+2030292	20	Old Gold Coin
+2030293	20	Old Silver Coin
+2030301	20	Flashy Waistcloth
+2030302	20	White Feather Ornament
+2030303	20	Blue Feather Ornament
+2030304	20	Fire Magicite
+2030305	20	Ice Magicite
+2030306	20	Lightning Magicite
+2030307	20	Earth Magicite
+2030308	20	Water Magicite
+2030309	20	Wind Magicite
+2030311	20	DRAGON QUEST TACT Gold
+2030312	20	TACT Coin
+2030313	20	Master Coin
+2030314	20	Mini medal
+2030321	20	Golden Rally Medal
+2030322	20	Silver Rally Medal
+2030331	20	Trial of the Summons (Fury) Medal
+2030332	20	2nd Anniversary LB Wpn. Voucher
+2030341	20	Sephiroth (Original) 5 Wpn. Voucher
+2030351	20	Gallonbaloir Patres Certificate
+2030352	20	Gallonbaloir Patres Certificate α
+2030353	20	Gallonbaloir Patres Certificate β
+2030361	20	Lightning's Cape
+2030362	20	Feather of the White Chocobo
+2030363	20	Rose Petals
+2030371	20	Emil Mask
+2030372	20	Large Gear
+2030373	20	Black Pearl
+2030381	20	Kakuriyo-nushi Certificate
+2030382	20	Kakuriyo-nushi Certificate α
+2030383	20	Kakuriyo-nushi Certificate β
+2030384	20	Rare Enemy Medal
+2030391	20	Arch Azul Certificate
+2030392	20	Arch Azul Certificate α
+2030393	20	Arch Azul Certificate β
+2030401	20	Ultima Weapon Majeure Certificate
+2030402	20	Ultima Weapon Majeure Certificate α
+2030403	20	Ultima Weapon Majeure Certificate β
+2030411	20	Nero the Sable Certificate
+2030412	20	Nero the Sable Certificate α
+2030413	20	Nero the Sable Certificate β
+2030414	20	Diagnostic Report
+2030415	20	Sample Data Chip C
+2030416	20	Sample Data Chip Z
+2030417	20	Sample Data Chip S
+2030421	20	Weiss the Immaculate Certificate
+2030422	20	Weiss the Immaculate Certificate α
+2030423	20	Weiss the Immaculate Certificate β
+2030431	20	Materia Hunt Medal
+2030451	20	Materia Hunt Medal
+2030461	20	Customization Medal
+2030471	20	Lightning's Cape
+2030472	20	Feather of the White Chocobo
+2030473	20	Rose Petals
+2030481	20	Abzu Certificate
+2030482	20	Abzu Certificate α
+2030483	20	Abzu Certificate β
+2030491	20	Special Enhancement Materials Medal
+2030501	20	Huge Mega Watermelon
+2030502	20	Yellow Mega Watermelon
+2030503	20	Lifesaver
+2030521	20	Blastuar Certificate
+2030522	20	Blastuar Certificate α
+2030523	20	Blastuar Certificate β
+2030531	20	Sephiroth Certificate
+2030532	20	Sephiroth Certificate α
+2030533	20	Sephiroth Certificate β
+2030534	20	Event 5 Materia Voucher
+2030541	20	Materia Hunt Medal
+2080021	20	Heart Cookies
+2080022	20	White Box of Chocolates
+2080023	20	Pink Box of Chocolates
+2080031	20	Golden Rally Medal
+2080032	20	Silver Rally Medal
+2080041	20	Chocobo Egg
+2080042	20	Floral Egg
+2080043	20	Spotted Egg
+2110011	20	Moogle Medal
+2110012	20	Planet's Blessing
+2110013	20	Planet's Splendor
+2110021	20	Rathalos Shard
+2110022	20	Rathalos Mantle
+2110023	20	Proof of Defeat: Rathalos
+2110024	20	Silver Rathalos Shard
+2110025	20	Proof of Defeat: Silver Rathalos
+2110031	20	Gold Point
+2110032	20	Silver Cog
+2110033	20	Gold Cog
+2110034	20	Hellhound Medal
+2110035	20	Dragon King Medal
+2110041	20	One-Winged Angel Feather
+2110042	20	White Flower from the Church
+2110043	20	Yellow Flower from the Church
+2130011	20	Chaos of the Corrupted Weapon Voucher ()
+2130012	20	Chaos of the Corrupted Weapon Voucher ()
+2130013	20	Chaos of the Corrupted Weapon Voucher ()
+2130014	20	Chaos of the Corrupted Weapon Voucher ()
+2130015	20	Chaos of the Corrupted Weapon Voucher ()
+2130016	20	Chaos of the Corrupted Weapon Voucher ()
+2130017	20	Chaos of the Corrupted Weapon Voucher ()
+2130051	20	Rampage of Ruin Weapon Voucher ()
+2130052	20	Rampage of Ruin Weapon Voucher ()
+2130053	20	Rampage of Ruin Weapon Voucher ()
+2130054	20	Rampage of Ruin Weapon Voucher ()
+2130055	20	Rampage of Ruin Weapon Voucher ()
+2130056	20	Rampage of Ruin Weapon Voucher ()
+2130057	20	Rampage of Ruin Weapon Voucher ()
+2130058	20	Rampage of Ruin Weapon Voucher (LB)
+2130071	20	The First Clash Wpn. Voucher
+2130091	20	The Second Clash Wpn. Voucher
+2130101	20	The Third Clash Wpn. Voucher
+2130111	20	The Fourth Clash Wpn. Voucher
+2130121	20	The Fifth Clash Wpn. Voucher
+2130131	20	The Sixth Clash Wpn. Voucher
+2130141	20	Boss Rush Medal
+16001	28	Stamp Sticker
+16002	28	Stamp Keychain
+16003	28	Stamp Mug
+16004	28	Stamp Cap
+16005	28	Stamp Shirt
+16006	28	Stamp Parka
+16007	28	Cat Tin
+16008	28	Hardy-Daytona Model
+16009	28	Loveless Poster
+16010	28	Music Disc
+16011	28	Military Helmet
+16012	28	Shinra Recruitment Flyer
+16013	28	Corneo Doll
+16014	28	Floral Cologne
+16015	28	Model Train
+16016	28	License Plate
+16017	28	Shinra Button
+16018	28	Shinra Towel
+16019	28	Mandra Root
+16020	28	Large Chipped Fang
+16021	28	Herbivore Bone
+16022	28	Giant Serpent Scale
+16023	28	Snake Skin
+16024	28	Mythril Sand
+16025	28	Da-chao Beans
+16026	28	Happy Turtle Newsletter
+16027	28	Charm of Command
+16028	28	Training Kunai
+16029	28	Mini Da-chao Statue
+16030	28	Training Shuriken
+16034	28	Strange Fruit
+16035	28	Broken Propeller
+16036	28	Large Conch Shell
+16037	28	Baloir Claw
+16038	28	Rhadoran Starsand
+16039	28	Mural Piece
+16042	28	Dolphin Strap
+16043	28	Beach Sand
+16044	28	Whistle
+16045	28	1:35 Scale Shinra Trooper
+16046	28	Ceremonial Banner
+16047	28	Condor Statue
+16048	28	Coral Fragment
+16049	28	Seashell
+16050	28	Cargo Barrel
+16051	28	Corel Coal
+16052	28	Corel Gold Dust
+16053	28	Grappling Hook
+16054	28	Gold Balloon
+16055	28	Parade Fan
+16056	28	Fortune Paper
+16057	28	Colosseum Participation Prize
+16058	28	PLAY ARTS Sweeper
+16059	28	Dio's Autograph
+16060	28	Boots
+16061	28	Bandana
+16062	28	Gas Mask
+16063	28	Steel Drums
+16064	28	Rusted Fence
+16065	28	Broken Bottle
+16066	28	White Coral
+16067	28	Beach Ball
+16068	28	Oars
+16501	28	Yellow Midgar Flower
+16502	28	White Midgar Flower
+16503	28	Red Midgar Flower
+16504	28	Purple Midgar Flower
+16505	28	Blue Midgar Flower
+16506	28	Orange Midgar Flower
+16507	28	Yellow Grasslands Flower
+16508	28	White Grasslands Flower
+16510	28	White Wutai Flower
+16511	28	Yellow Wutai Flower
+16513	28	Yellow Rhadore Flower
+16514	28	White Rhadore Flower
+16519	28	Yellow Junon Flower
+16520	28	White Junon Flower
+16521	28	Red Junon Flower
+16522	28	Red Corel Flower
+16523	28	Pink Corel Flower
+16524	28	Orange Corel Flower
+16525	28	Yellow Corel Flower
+16526	28	Burgundy Gold Saucer Flower
+16527	28	Pale Pink Gold Saucer Flower
+16601	28	Chocobo Feather
+16602	28	Red Chocobo Feather
+16603	28	Blue Chocobo Feather
+16604	28	Green Chocobo Feather
+16605	28	Purple Chocobo Feather
+16606	28	Orange Chocobo Feather
+16607	28	Pink Chocobo Feather
+16608	28	Brown Chocobo Feather
+16609	28	Black Chocobo Feather
+16611	28	Pale Red Chocobo Feather
+16612	28	Pale Blue Chocobo Feather
+16613	28	Pale Green Chocobo Feather
+16614	28	Mauve Chocobo Feather
+16615	28	Peach Chocobo Feather
+16616	28	Beige Chocobo Feather
+16617	28	Green Lava Stone
+16618	28	Outpost Ashes
+16619	28	Long Chocobo Feather
+16620	28	Long Red Chocobo Feather
+16621	28	Long Blue Chocobo Feather
+16622	28	Long Green Chocobo Feather
+16623	28	Long Purple Chocobo Feather
+16624	28	Long Orange Chocobo Feather
+2110026	28	Monster Guts
+2110027	28	Coal
+20001	31	Boost Pass
+20002	31	SOLDIER Pass
+20004	31	Stamina Pass
+20005	31	Crystal Pass
+30001	32	Score Battle Key
+30002	32	Score Battle Key
+30003	32	Score Battle Key
+30004	32	Score Battle Key
+100030	34	Premium Draw Ticket
+100036	34	MH Crossover-Exclusive Premium Draw Ticket
+18100	35	Highwind Booster
+18003	36	Astrowind
+22001	37	Custom Box - Mythril
+22002	37	Custom Box - 4 Weapon Enhance Materials
+22003	37	Custom Box - Weapon Parts (FF7)
+22004	37	Custom Box - Weapon Parts (CC & FS)
+22011	37	Custom Box - Wpn. LV Uncap
+22012	37	Custom Box - Astrowind & Mythril Ore
+22013	37	Custom Box - Wpn. LV Uncap II
+22014	37	Custom Box - Ever Crisis Academy Countdown
+22015	37	Custom Box - Ever Crisis Academy Vol. 1
+22016	37	Custom Box - Ever Crisis Academy Vol. 2
+22017	37	Custom Box - Select Square Weapon
+22018	37	Custom Box - FFVI Crossover Reawakened
+22019	37	Custom Box - DQ TACT Crossover
+22020	37	Custom Box - 5 Synth Catalysts
+22021	37	Custom Box - 5 Branding Stone
+22501	37	Lottery Box - Blue Crystals
+22502	37	Lottery Box - Character-Specific Weapon Parts
+22503	37	Lottery Box - Weapon Enhance Materials
+22504	37	Lottery Box - 300 Days Since Release
+22505	37	Lottery Box - Ramuh EX Arrival 5★ Weapon
+22506	37	Lottery Box - 1st Anniv. Countdown
+22507	37	Lottery Box - 1st Anniversary
+22508	37	Lottery Box - 9 Million DL Celebration
+22509	37	Lottery Box - Weapon Enhance Materials II
+22510	37	Lottery Box - 400 Days Since Release
+22511	37	Lottery Box - Double Summon Arrival 5★ Weapon
+22512	37	Lottery Box - 10 Million DL
+22514	37	Lottery Box - FINAL FANTASY VI Crossover
+22515	37	Lottery Box - Year-End 2024
+22516	37	Lottery Box - New Year 2025 Medals
+22517	37	Lottery Box - 500 Days Since Release
+22518	37	Lottery Box - FFVII REBIRTH Crossover
+22519	37	Lottery Box - 1.5 Year Anniversary Countdown
+22520	37	Lottery Box - 1.5 Year Anniversary
+22521	37	Lottery Box - 1.5 Year Anniversary Vol. 2
+22522	37	Lottery Box - FFVII EC Spring Vol. 1
+22523	37	Lottery Box - FFVII EC Spring Vol. 2
+22524	37	Lottery Box - FFVI Crossover 5 Weapon
+22525	37	Lottery Box - 700 Days Since Release
+22526	37	Lottery Box - 2nd Anniversary
+22527	37	Lottery Box - 2nd Anniv. Countdown
+22528	37	Lottery Box - 2nd Anniversary Vol. 2
+22529	37	Lottery Box - FFXIII Series Crossover Countdown
+22530	37	Lottery Box - 800 Days Since Release
+22531	37	Lottery Box - Black Friday
+22532	37	Lottery Box - FFVII EC Winter
+22533	37	New Year 2026 Lucky Bag Vol. 1
+22534	37	New Year 2026 Lucky Bag Vol. 2
+22535	37	New Year 2026 Lucky Bag Vol. 3
+22536	37	New Year 2026 Lucky Bag Vol. 4
+22537	37	New Year 2026 Lucky Bag Vol. 5
+22538	37	New Year 2026 Lucky Bag Vol. 6
+22539	37	New Year 2026 Lucky Bag Vol. 7
+22540	37	Lottery Box - 900 Days Since Release
+300061	37	Custom Box - FFXIII Series Crossover Weapon
+300066	37	Custom Box - 2B Incursion Event Weapon
+2030184	37	Lottery Box - Holiday Version
+38011	38	Lesser Power Branding Stone
+38012	38	Power Branding Stone
+38013	38	Greater Power Branding Stone
+38021	38	Lesser Magic Branding Stone
+38022	38	Magic Branding Stone
+38023	38	Greater Magic Branding Stone
+38031	38	Lesser Stamina Branding Stone
+38032	38	Stamina Branding Stone
+38033	38	Greater Stamina Branding Stone
+38041	38	Lesser Attack Branding Stone
+38042	38	Attack Branding Stone
+38043	38	Greater Attack Branding Stone
+38051	38	Lesser Defense Branding Stone
+38052	38	Defense Branding Stone
+38053	38	Greater Defense Branding Stone
+38061	38	Lesser PATK Branding Stone
+38062	38	PATK Branding Stone
+38063	38	Greater PATK Branding Stone
+38071	38	Lesser MATK Branding Stone
+38072	38	MATK Branding Stone
+38073	38	Greater MATK Branding Stone
+12201	39	Attacker's Memory
+12202	39	Tank's Memory
+12203	39	Supporter's Memory
+12204	39	Healer's Memory
+12205	39	Unknown Memory
+12301	39	Attacker's Noble Memory
+12302	39	Tank's Noble Memory
+12303	39	Supporter's Noble Memory
+12304	39	Healer's Noble Memory
+12305	39	Unknown Noble Memory
+40001	40	Small Memorial Shard
+40002	40	Medium Memorial Shard
+40003	40	Large Memorial Shard
+4001011	41	Army of One's Memory
+4002011	41	Whirling Ravager's Memory
+4003011	41	Shadow Flare's Memory
+4004011	41	Super Nova's Memory
+13001	42	Heart Customizer
+13002	42	Spade Customizer
+13003	42	Diamond Customizer
+13101	42	White Customization Kit
+13201	42	Red Customization Kit
+13202	42	Blue Customization Kit
+13301	42	Guild Customization Kit
+99001	99	Red Crystal
+99002	99	Blue Crystal
+99003	99	Unlock Ifrit's Summon Stream
+99005	99	Item Gathering Level Up
+99006	99	Unlock Event Story
+
+# Weapons: id, highest rarity, English name.
+weapon	rarity	name
+1001	SSR	Buster Sword
+1002	SSR	Iron Blade
+1003	SSR	Hardedge
+1004	SSR	Mythril Saber
+1006	SSR	Butterfly Edge
+1007	SSR	Murasame
+1008	SSR	Organics
+1009	SSR	Crystal Sword
+1012	SSR	Enhance Sword
+1013	SSR	Nail Bat
+1015	SSR	Apocalypse
+1020	SSR	Maritime Sword
+1021	SSR	Full Throttle
+1022	SSR	Mystic Sword
+1024	SSR	Shiva's Blade
+1025	SSR	Bandaged Sword
+1028	SSR	Skysplitter
+1029	SSR	Zidane's Sword
+1030	SSR	Holiday Cheer
+1031	SSR	Stream Saber
+1032	SSR	Igneous Saber
+1033	SSR	Glavenus Sword
+1034	SSR	Rune Blade
+1035	SSR	Burning Oar
+1036	SSR	Bahamut Greatsword
+1037	101	Ultimate Buster Sword
+1038	SSR	Locke's Sword
+1039	SSR	Holiday Blade
+1040	SSR	Chocobo Paddle
+1042	SSR	Sleek Saber
+1043	SSR	Noble Parasol
+1044	SSR	Erdrick's Sword
+1045	SSR	Radblade
+1046	SSR	Umbral Blade
+1047	101	Ragnarok
+1048	SSR	Fusion Sword
+1049	SSR	Crimson Blitz
+1050	SSR	Cruel Successor
+1051	SSR	Umbralschwert
+1052	SSR	Chevron Blade
+1053	SSR	Neo Bahamut Greatsword
+1054	101	Blue Glitter
+1055	SSR	Salvation Sword
+2001	SSR	Gatling Gun
+2002	SSR	Assault Gun
+2007	SSR	Heavy Vulcan
+2008	SSR	Microlaser
+2010	SSR	W Machine
+2011	SSR	Solid Bazooka
+2012	SSR	Enemy Launcher
+2013	SSR	Max Ray
+2015	SSR	Flame Projector
+2017	SSR	Electrocannon
+2018	SSR	Heavy Hauser
+2019	SSR	Lefko Kypseli
+2020	SSR	Rocket Punch
+2021	SSR	Sharkslayer
+2022	SSR	Shiva Cannon
+2024	SSR	Hell House Cannon
+2025	SSR	Siege Cannon
+2027	SSR	Leviathan Buster
+2029	SSR	Rhad Cannon
+2031	101	Ultimate Gatling Gun
+2032	SSR	Escutcheon Cannon
+2033	SSR	Sunrise Cannon
+2035	SSR	Fafnir Rifle
+2036	101	Missing Score
+2038	SSR	Teacher's Paper Fan
+2039	SSR	Hook Launcher
+2040	SSR	Quad Gatling Gun
+2042	SSR	Companion Arm
+2044	101	Battle Cry
+3001	SSR	Leather Gloves
+3002	SSR	Metal Knuckles
+3005	SSR	Grand Gloves
+3006	SSR	Sonic Striker
+3007	SSR	Tiger Fangs
+3010	SSR	Crystal Gloves
+3011	SSR	Motor Drive
+3013	SSR	Kaiser Knuckles
+3014	SSR	Work Gloves
+3015	SSR	Powersoul
+3019	SSR	Lifeguard Wraps
+3020	SSR	Feathered Gloves
+3023	SSR	Riding Gloves
+3024	SSR	Bahamut Knuckles
+3025	SSR	Holy Flame Gloves
+3027	SSR	Amarant's Claws
+3028	SSR	Bunny Gloves
+3029	SSR	Oven Mitts
+3030	SSR	Turks' Gloves
+3031	SSR	Guide Gloves
+3032	SSR	Kirin Gloves
+3033	SSR	Shell Knuckles
+3034	SSR	Steward Gloves
+3035	SSR	Bahamut Fangs
+3036	SSR	Black Cat's Paws
+3037	101	Ultimate Leather Gloves
+3038	SSR	Sabin's Claws
+3039	SSR	Blue Daffodil Gloves
+3040	101	Premium Heart
+3041	SSR	Odin Gloves
+3042	SSR	Gauntlets of the Worthy
+3043	SSR	Járngreipr
+3044	SSR	Elegant Gloves
+3045	SSR	Penance Gloves
+3046	SSR	Shining Gloves
+3047	SSR	Class President's Bracelet
+3048	SSR	Striped Moogle Gloves
+3049	SSR	Leather Combat Gloves
+3050	SSR	Lightning's Gloves
+3051	101	Dragon Claw
+3052	SSR	Demon's Impetus
+3053	SSR	Festive Gloves
+3055	SSR	Master's Knuckles
+4001	SSR	Guard Stick
+4002	SSR	Silver Staff
+4003	SSR	Striking Staff
+4004	SSR	Mythril Rod
+4005	SSR	Full Metal Staff
+4007	SSR	Prism Rod
+4008	SSR	Fairy Tale
+4009	SSR	Wizard Staff
+4010	SSR	Wizer Staff
+4014	SSR	Sun Umbrella
+4015	SSR	Floral Wand
+4016	SSR	Umbrella
+4017	SSR	Sylvan Guardian
+4018	SSR	Sea Dragon Staff
+4019	SSR	Chocobo Staff
+4020	SSR	Snowflake
+4021	SSR	Ramuh's Staff
+4022	SSR	Garnet's Rod
+4023	SSR	Egg Staff
+4024	SSR	Dawn's Prayers
+4025	SSR	Kamura Wand
+4026	SSR	Radrod
+4027	SSR	Hell House Rod
+4028	SSR	Citric Wand
+4029	SSR	Bahamut Rod
+4030	101	Ultimate Guard Stick
+4031	SSR	Terra's Rod
+4032	SSR	Titan Rod
+4033	SSR	Crimson Staff
+4034	SSR	Gambanteinn
+4035	SSR	Noblesse Rod
+4036	101	Princess Guard
+4037	SSR	Gorgeous Staff
+4038	SSR	Mermaid Rod
+4039	SSR	Supreme Sage's Staff
+4040	SSR	Team Leader's Bamboo Sword
+4041	SSR	Magatsuchi Rod
+4042	SSR	Lightning's Rod
+4043	SSR	Staff of the Possessed
+4044	101	Abraxas
+4045	SSR	Rousing Wizer Staff
+4046	SSR	Festive Rod
+4048	SSR	Cetra Relic
+5001	SSR	Sleek Collar
+5004	SSR	Silver Collar
+5005	SSR	Gold Collar
+5009	SSR	Platinum Collar
+5016	SSR	Noble Collar
+5017	SSR	Ivy Collar
+5018	SSR	Rage Collar
+5019	SSR	Leather Collar
+5020	SSR	Rubber Collar
+5021	SSR	Junk Collar
+5023	SSR	Canyon Collar
+5024	SSR	Pilot's Collar
+5026	SSR	Iron Collar
+5027	SSR	Headphones
+5028	SSR	Seaside Collar
+5031	SSR	Hell House Collar
+5032	SSR	Flame Dragon's Band
+5033	SSR	Egg Collar
+5034	SSR	Amethyst Collar
+5035	SSR	Steward Collar
+5036	101	Ultimate Leather Collar
+5037	SSR	Kefka's Collar
+5038	SSR	Brilliant Collar
+5040	SSR	Pirate Collar
+5041	101	Limited Moon
+5042	SSR	Great Sabrecat Collar
+5043	SSR	Tsviet Collar
+5044	SSR	Patissier's Collar
+5045	101	Brisingamen
+5046	SSR	Super Sleuth Collar
+6001	SSR	4-Point Shuriken
+6002	SSR	Boomerang
+6003	SSR	Pinwheel
+6004	SSR	Razor Ring
+6005	SSR	Hawkeye
+6006	SSR	Crystal Cross
+6007	SSR	Wind Slash
+6008	SSR	Twin Viper
+6009	SSR	Spiral Shuriken
+6010	SSR	Magic Shuriken
+6014	SSR	Diner Tray
+6015	SSR	Arctic Star
+6016	SSR	Bamboo Ring
+6019	SSR	Little Red Wreath
+6022	SSR	Chariot Wheel
+6024	SSR	Leviathan Cutter
+6026	SSR	Striped Moogle Float
+6027	SSR	Cactuar Fan
+6028	SSR	Bahamut Cutter
+6029	101	Ultimate 4-Point Shuriken
+6030	SSR	Holiday Bell
+6031	SSR	Mallet of Luck
+6032	101	Conformer
+6033	SSR	Bird of Prey
+6034	SSR	Risanautr
+6035	SSR	Watch of the Hunt
+6036	SSR	Rocker's Guitar
+6037	SSR	Striped Moogle Flag
+6038	SSR	Uber 4-Point Shuriken
+6039	SSR	Fatum Ex Machina
+6040	SSR	Heirloom Brush
+6041	SSR	Winged Chakram
+6043	101	Rising Sun
+6044	SSR	Abzu Cutter
+6046	SSR	Candy Apple
+7001	SSR	Yellow Megaphone
+7002	SSR	Green Megaphone
+7003	SSR	Blue Megaphone
+7004	SSR	Red Megaphone
+7005	SSR	Crystal Megaphone
+7008	SSR	Silver Megaphone
+7009	SSR	Gold Megaphone
+7010	SSR	Battle Trumpet
+7011	SSR	Trumpet Shell
+7014	SSR	Marching Horn
+7015	SSR	Nocturne Horn
+7017	SSR	Cool Cat's Megaphone
+7019	SSR	Witch's Broom
+7022	SSR	Flower Vase
+7023	SSR	Catsmegaphone
+7024	SSR	Humus Megaphone
+7025	SSR	Fireworks Megaphone
+7026	SSR	Alba Megaphone
+7027	SSR	Icebolt Megaphone
+7028	101	Ultimate Yellow Megaphone
+7029	SSR	Quina Megaphone
+7031	SSR	Stilva Megaphone
+7032	101	HP Shout
+7033	SSR	Spirit Demon Megaphone
+7035	SSR	Ex-paw-dition Megaphone
+7036	SSR	Sable Megaphone
+7037	101	Starlight Phone
+8001	SSR	Transgressor
+8002	SSR	Cath Palug
+8003	SSR	Gilded Age
+8004	SSR	S1976C
+8005	SSR	Shortbarrel
+8007	SSR	T03 Model N
+8008	SSR	Sawed-Off GS
+8009	SSR	Chiron
+8010	SSR	Double Stem E
+8012	SSR	White Dog
+8013	SSR	Kugelblitz
+8014	SSR	Silver Rifle
+8015	SSR	Hugin & Munin
+8016	SSR	Crow Familiar
+8017	SSR	Quicksilver
+8018	SSR	Icebolt Shooter
+8019	101	Ultimate Quicksilver
+8020	SSR	Rhad Gun
+8021	SSR	Eligor Gun
+8022	SSR	Holiday Garm
+8023	SSR	Noblesse Automatic
+8024	SSR	Gun of the Worthy
+8025	101	Death Penalty
+8026	SSR	Electro Peashooter
+8027	SSR	Galian Roar
+8029	101	Fomalhaut
+8030	SSR	Chrome Death Penalty
+8031	SSR	Merciless White
+8032	SSR	Festival Pistol
+9001	SSR	Spear
+9002	SSR	Slash Lance
+9003	SSR	Trident
+9004	SSR	Pole Axe
+9005	SSR	Partisan
+9006	SSR	Viper Halberd
+9008	SSR	Radiant Lance
+9010	SSR	Dragoon Lance
+9011	SSR	Scimitar
+9012	SSR	Flayer
+9015	SSR	Rocket Lance
+9016	SSR	Mop
+9018	101	Ultimate Spear
+9019	SSR	Odin Spear
+9020	SSR	Lance of the Hunt
+9024	SSR	Captain's Spear
+9025	101	Venus Gospel
+9026	SSR	Antler Pike
+9028	SSR	Patissier's Spear
+9029	SSR	Festive Spear
+9030	SSR	Grinding Gear
+9031	SSR	Mythic Skipper
+20001	SSR	Type-99 Longsword
+20002	SSR	Buster Sword Origin
+20003	SSR	Beach Parasol
+20004	SSR	Enhance Sword (Z)
+20005	SSR	Defender
+20006	SSR	Crystal Sword (Z)
+20007	SSR	Falchion
+20008	SSR	Zweihander
+20009	SSR	Arc Sword
+20010	SSR	Cutlass
+20011	SSR	Ceremonial Sword (Z)
+20012	SSR	Battering Sword
+20013	SSR	Bouquet
+20014	SSR	Pressure Ridge
+20015	SSR	Iron Greatsword
+20016	SSR	Ifrit's Sword
+20018	SSR	Twinkling Star
+20019	SSR	Black Whiskers
+20020	SSR	Stream Guard
+20023	SSR	Zinogre Blade
+20024	SSR	Carrot Sword
+20025	SSR	Alba Blade
+20026	101	Ultimate Type-99 Longsword
+20027	SSR	Beatrix Sword
+20028	101	Durandal
+20029	SSR	White Tree
+20031	SSR	Sword of the Hunt
+20032	SSR	Zenithian Sword
+20033	SSR	Buster Sword Origin
+20034	SSR	Surfer Blade
+20035	SSR	Magatsuchi Blade
+20036	SSR	Virtuous Contract
+20037	SSR	Rousing Arc Sword
+20038	SSR	Festive Sword
+20039	SSR	Gelid Sword
+20041	101	Divine Emissary
+20042	SSR	Wheel Edge
+49001	SSR	Nameless
+49002	SSR	Edged Wings
+49003	SSR	Glaireid
+49004	SSR	Aonibi
+49005	SSR	Northern Lights
+49006	SSR	Prototype Crimson Blade
+49007	SSR	CC Alloy Sword
+49008	SSR	Mythril Type-0 Katana
+49009	SSR	Shinra Blade: Model I
+49010	SSR	Tempest
+49011	SSR	Shinra Military Sword
+49012	SSR	Torn Wing
+49013	SSR	World Tree Bough
+49015	SSR	Dark Heavens
+49016	SSR	Kuja's Spirit Blade
+49017	SSR	Radiant Edge
+49018	SSR	Protector's Blade
+49019	SSR	Flame Dragon Blade
+49020	SSR	Ashura
+49022	SSR	Humus Saber
+49023	SSR	Shinra Wyvern Blade
+49024	SSR	Blue Bramble
+49026	101	Ultimate Nameless
+49027	101	Genji Blade
+49028	SSR	Edgar's Coiled Blade
+49029	SSR	Wintercrest Blade
+49030	SSR	Blade of the Worthy
+49031	SSR	Withering Blaze
+49032	SSR	Serrated Remiges
+49033	SSR	Pandemonic Sword
+49034	SSR	Folding Ruler
+49035	SSR	Sōba
+49037	SSR	Overture
+49039	SSR	Phoenix Odachi
+49040	SSR	Cerulean Sky
+49041	SSR	Immaculate Blade
+49042	101	Metsumato
+49043	SSR	Infiltration Sword
+50001	SSR	Personal Style
+50002	SSR	Crewkicker
+50003	SSR	Jiggy Fam
+50004	SSR	Hardcore Squad
+50005	SSR	Rest in Peace
+50006	SSR	Slay the Day
+50007	SSR	Ultimatic
+50008	SSR	Piece of Cake
+50010	SSR	Shockbuster
+50011	SSR	Apology in Hell
+50012	SSR	Pirate's Glaive
+50013	SSR	Blade of Ruin
+50014	SSR	Squeaky Hammer
+50015	SSR	Inferno Grave
+50016	SSR	Pumpkin Lamppost
+50018	SSR	Thousand Waves
+50019	SSR	Steiner's Blade
+50020	SSR	Stream Slasher
+50021	SSR	Best Wishes
+50022	SSR	Radglaive
+50023	SSR	Silver Sol Buster
+50024	101	Ultimate Personal Style
+50026	SSR	Stilva Glaive
+50027	101	Ogrekiller
+50029	SSR	Set Square
+50030	SSR	Desperado Glaive
+50031	SSR	Snow's Bardiche
+50032	SSR	Patissier's Glaive
+50033	SSR	Revenant Mother's Glaive
+50034	SSR	Garish Greatblade
+51001	SSR	Broadsword: Axis
+51002	SSR	Orthodox Raven
+51003	SSR	Absolute Royal
+51004	SSR	Prime Number
+51005	SSR	Espee Rapiere Next-G
+51006	SSR	Core Defender
+51007	SSR	Centipede
+51008	SSR	Stingray
+51009	SSR	Killer Hornet
+51010	SSR	Bramble Spine
+51012	SSR	Syringe Rapier
+51013	SSR	Foam Sword
+51015	SSR	Slick Beetle
+51016	SSR	Bahamut Rapier
+51017	SSR	Holiday Cane
+51018	SSR	Giant Fork
+51020	SSR	Humus Rapier
+51021	SSR	Nautilus Spiral
+51022	SSR	Firefish
+51023	SSR	Deroplatys
+51024	101	Ultimate Broadsword: Axis
+51025	SSR	Candle Rapier
+51026	SSR	Luminary Sword
+51027	SSR	Hrotti
+51029	101	Gladius
+51030	SSR	Physician's Scalpel
+51031	SSR	Dragontail Sword
+51032	SSR	Desperado Rapier
+52001	SSR	V39
+52002	SSR	Pulse Gun
+52003	SSR	Serpent Eater
+52004	SSR	Thunderbird
+52005	SSR	Tranquilizer Gun
+52006	SSR	SSR1976
+52007	SSR	Mad Minute
+52008	SSR	Killer Falcon
+52009	SSR	Bald Eagle
+52010	SSR	Black Rifle
+52013	SSR	Nightjar
+52014	SSR	Rubber Band Gun
+52015	SSR	Featherscatter
+52016	SSR	Barn Swallow
+52017	SSR	Pumpkin Blaster
+52019	SSR	Rifle of Levin
+52020	SSR	Holiday Revolver
+52021	SSR	Vivi's Magical Gun
+52022	SSR	Rose Musket
+52023	SSR	Turks' Rifle
+52025	SSR	Marine Shooter
+52026	101	Ultimate V39
+52027	SSR	Eligor Rifle
+52029	SSR	Rifle of the Hunt
+52030	SSR	Spirit Demon Rifle
+52031	SSR	Shinra Ceremonial Rifle
+52032	101	Aldebaran
+52034	SSR	Desperado Rifle
+52036	101	Total Eclipse
+56001	SSR	Type-90 Longsword
+56002	SSR	Greatsword (A)
+56003	SSR	Type-91 Two-Hander
+56004	SSR	Shinra Greatsword: Model I
+56005	SSR	CC Alloy Greatsword
+56006	SSR	Stalwart Integrity
+56007	SSR	Innocent Warrior
+56008	SSR	Gargantuan Monolith
+56009	SSR	Sequoiadendron
+56010	SSR	Tranquility
+56011	SSR	Orchard Shovel
+56012	101	Ultimate Type-90 Longsword
+56013	SSR	Cyan's Blade
+56014	SSR	Mythril Slasher
+56015	SSR	Volcanic Heat
+56016	SSR	Titan Blade
+56017	SSR	Turks' Blade
+56019	SSR	Greatsword of the Worthy
+56020	SSR	Blade of the Hunt
+56021	SSR	Penance Blade
+56022	SSR	Inflatable Buster Sword
+56023	SSR	Rhad Blade
+56025	101	Balmung
+56026	SSR	Ghost Ensis
+56027	SSR	Master Tonberry's Blade
+56028	SSR	Lightning's Sword
+56029	SSR	Sea Dragon Greatsword
+56030	SSR	Festive Blade
+56032	SSR	Festival Umbrella
+60001	SSR	Masamune
+60002	SSR	Shiranui
+60003	SSR	Osafune
+60004	SSR	Kotetsu
+60005	SSR	Kikuichimonji
+60006	101	Ultimate Masamune
+60007	SSR	Muramasa
+60008	101	Heaven's Cloud
+60009	SSR	Divine Steed Blade
+60010	SSR	Starsoul Blade
+60012	SSR	Omega Wing
+60014	SSR	Kusanagi
+#
+# Costumes: id, character, English name.
+1001	Cloud	Ex-SOLDIER: First Class
+1002	Cloud	Murasame Battle Garb
+1003	Cloud	Battlefiend Garb
+1004	Cloud	Maritime Sailor
+1005	Cloud	Rider Style
+1006	Cloud	Mystic Coat
+1007	Cloud	Bandaged Coat
+1008	Cloud	Official Festive Garb
+1009	Cloud	Zidane's Outfit
+1010	Cloud	Saber Style
+1011	Cloud	Glavenus Armor
+1012	Cloud	Bahamut Garb
+1013	Cloud	Locke's Outfit
+1014	Cloud	Holiday Outfit
+1016	Cloud	Classic Dress
+1017	Cloud	New Year's Battle Garb
+1018	Cloud	Erdrick's Armour
+1019	Cloud	AC Mode
+1020	Cloud	Equilibrium
+1021	Cloud	Scanner Ensemble
+1022	Cloud	The Sable
+1023	Cloud	Planet's Keeper
+1024	Cloud	Polygon Cloud
+2001	Barret	Avalanche Leader
+2002	Barret	Fiery Cape
+2003	Barret	Electroarmor
+2004	Barret	Scrap Armor
+2006	Barret	Sunrise Hakama
+2007	Barret	Dragon King Varvados
+2008	Barret	Seventh High Athletic Gear
+2009	Barret	Sidekick Style
+3001	Tifa	Seventh Heaven Bartender
+3002	Tifa	Metalfoot
+3003	Tifa	Zangan Gi
+3004	Tifa	Lifeguard
+3006	Tifa	Feather Style
+3008	Tifa	Rider Jacket
+3009	Tifa	Fairy of the Holy Flame
+3010	Tifa	Amarant's Guise
+3011	Tifa	Bunny Bustier
+3012	Tifa	Guide Uniform
+3013	Tifa	Kirin Suit
+3014	Tifa	Passion Mermaid
+3015	Tifa	Bahamut Suit
+3016	Tifa	Sabin's Style
+3017	Tifa	Festive Blue Daffodil Attire
+3018	Tifa	Armor of the Worthy
+3019	Tifa	Elegant Dress
+3020	Tifa	Shining Spirit Beachwear
+3021	Tifa	Seventh High School Uniform
+3022	Tifa	AC Style
+3023	Tifa	Guardian Corps Uniform (Tifa)
+3024	Tifa	Battler Ensemble
+3025	Tifa	Festive Style
+3026	Tifa	Golden Flower Kimono
+3027	Tifa	Zangan's Initiate
+4001	Aerith	The Slums' Flower Girl
+4002	Aerith	Prism Dress
+4003	Aerith	Rosy Battle Suit
+4004	Aerith	Sunny Robe
+4005	Aerith	Floral Gown
+4006	Aerith	Sylvan Style
+4007	Aerith	Fairy of Snowfall
+4008	Aerith	Chocobo Suit
+4009	Aerith	Garnet's Gown
+4010	Aerith	Classic Coney
+4011	Aerith	Kamura Dress
+4012	Aerith	Citric Dress
+4013	Aerith	Bahamut Robe
+4014	Aerith	Terra's Garb
+4015	Aerith	Festive Crimson Attire
+4016	Aerith	Loveless Songstress
+4017	Aerith	Gorgeous Dress
+4018	Aerith	Pink Mermaid Beachwear
+4019	Aerith	Supreme Sage Garb
+4020	Aerith	Seventh High Team Cetra Uniform
+4021	Aerith	Guardian Corps Uniform (Aerith)
+4022	Aerith	Garb of the Possessed
+4023	Aerith	Festive Dress
+4025	Aerith	Ancient Festival Garb
+5001	Red XIII	Hojo's Specimen
+5002	Red XIII	Rubber Harness
+5003	Red XIII	Canyon Duds
+5004	Red XIII	Pilot's Jacket
+5005	Red XIII	Seaside Aloha
+5006	Red XIII	The Hellhound
+5007	Red XIII	Pirate Navigator
+5008	Red XIII	Great Sabrecat
+5009	Red XIII	Patissier Outfit
+5010	Red XIII	Super Sleuth Cape
+6001	Yuffie	Amazing Materia Hunter
+6002	Yuffie	Shinobi Hawk
+6003	Yuffie	Puckish Lion
+6004	Yuffie	Sparkling Skater
+6005	Yuffie	Winter Moogle
+6006	Yuffie	Nanaki Mantle
+6008	Yuffie	Summer Moogle
+6009	Yuffie	Bahamut Mantle
+6010	Yuffie	Holiday Cheer Reindeer
+6011	Yuffie	Wutai's Idol
+6012	Yuffie	Bunny Apron
+6013	Yuffie	Rocker Outfit
+6014	Yuffie	AC Outfit
+6015	Yuffie	Savior Ensemble
+6016	Yuffie	Heirloom Kimono
+6017	Yuffie	Moogle Hat & Cape
+6019	Yuffie	Festival Moogle
+7001	Cait Sith	Self-Professed Fortune-Teller
+7002	Cait Sith	Marching Jacket
+7003	Cait Sith	Nocturne Jacket
+7005	Cait Sith	Cool Cat's Jacket
+7006	Cait Sith	Pumpkin Jacket
+7008	Cait Sith	Party Jacket
+7009	Cait Sith	Felyne Kamura Garb
+7010	Cait Sith	Ex-paw-dition Shirt
+8001	Vincent	Mournful Former Turk
+8002	Vincent	Bouncer Suit
+8003	Vincent	Stray Dog
+8004	Vincent	Devil Gunner's Coat
+8005	Vincent	Formal Attire
+8006	Vincent	Crowmaster Suit
+8007	Vincent	Holiday Formal Wear
+8008	Vincent	Coat of the Worthy
+8009	Vincent	Galian Beast Mantle
+8010	Vincent	Auditing Uniform
+8011	Vincent	Chaos
+8012	Vincent	Demonface Yukata
+9001	Cid	Sky-Loving Pilot
+9002	Cid	Flying Captain
+9003	Cid	Astronaut
+9004	Cid	Dark Flyer
+9006	Cid	Holidays Attire
+9007	Cid	Patissier Frock
+20001	Zack	SOLDIER: Second Class Future Hero
+20002	Zack	SOLDIER: First Class Future Hero
+20004	Zack	Valiant Suit
+20005	Zack	Shinra Full Dress Uniform
+20006	Zack	Tropical Beach
+20007	Zack	Heavy Shield Armor
+20008	Zack	Glacier Armor
+20009	Zack	Holiday Suit
+20010	Zack	Black Hound
+20011	Zack	Guardian Style
+20012	Zack	Zinogre Armor
+20013	Zack	Rabbit Butler
+20014	Zack	Zenithian Armour
+20015	Zack	Surfer Look
+20016	Zack	Festive Jacket
+20018	Zack	Off-Road Jacket
+20019	Zack	Polygon Zack
+49001	Sephiroth	Shinra's Hero
+49002	Sephiroth	Edged Wings Training Garb
+49003	Sephiroth	Natant Jacket
+49004	Sephiroth	Shinra Formal Uniform
+49005	Sephiroth	Aeroglider
+49006	Sephiroth	Dark Harbinger
+49007	Sephiroth	Celebratory Garb
+49008	Sephiroth	Kuja's Attire
+49009	Sephiroth	Lethal Style
+49010	Sephiroth	Dark Attire
+49011	Sephiroth	Edgar's Attire
+49012	Sephiroth	Cape of the Worthy
+49013	Sephiroth	Custom Suit
+49014	Sephiroth	Banesword Style
+49015	Sephiroth	Remnant Suit
+49017	Sephiroth	Knight of Etro
+49018	Sephiroth	Garb of the World-Ender
+49019	Sephiroth	Cirrus Hakama
+49020	Sephiroth	The Immaculate
+49021	Sephiroth	Infiltration Style
+50001	Glenn	Unprecedented P0 SOLDIER
+50002	Glenn	Cake Breaker
+50003	Glenn	Doom Dodger
+50004	Glenn	Pirate Captain
+50005	Glenn	Training Garb of Ruin
+50006	Glenn	Pumpkinmare
+50007	Glenn	Vanguard Style
+50008	Glenn	Desperado Mantle
+50009	Glenn	Snow Style
+50010	Glenn	Patissier Style
+50011	Glenn	Garish Hakama
+51001	Matt	Intellectual P0 SOLDIER
+51002	Matt	Elite Uniform
+51003	Matt	Killer Attire
+51004	Matt	Aidman's White Coat
+51005	Matt	Professor
+51006	Matt	Dark Night Robe
+51007	Matt	Holiday Helper
+51008	Matt	Physician's Hakama
+51009	Matt	Desperado Style
+52001	Lucia	Disciplined P0 SOLDIER
+52002	Lucia	Black Stealth
+52004	Lucia	Entrapment Gown
+52005	Lucia	Marksqueen
+52006	Lucia	Holiday Coat
+52007	Lucia	Vivi's Garb
+52008	Lucia	Gothic Bunny
+52009	Lucia	Beach Agent
+52010	Lucia	Dealer's Tailcoat
+52011	Lucia	Shinra Ceremonial Uniform
+52012	Lucia	Desperado Chic
+56001	Angeal	Genial SOLDIER: Second Class
+56002	Angeal	Shinra Expedition Wear
+56003	Angeal	Honorable Training Garb
+56004	Angeal	Cyan's Attire
+56005	Angeal	Garb of the Worthy
+56006	Angeal	Resort Style
+56008	Angeal	Ghost Robe
+56009	Angeal	Festive Suit
+60001	Sephiroth (Original)	Ruler of the Planet
+60002	Sephiroth (Original)	One with the Blade
+60003	Sephiroth (Original)	Corruptor of the Planet
+60004	Sephiroth (Original)	Conqueror of the Planet
+60005	Sephiroth (Original)	Omega Style
+60007	Sephiroth (Original)	Planet's Chosen
+60008	Sephiroth (Original)	Polygon Sephiroth
+60009	Sephiroth (Original)	Executioner
+#
+# Wallpapers: id, English name.
+1	Before the Mission
+2	Welcome!
+3	Team Glenn's First Mission
+10001	Someone to Count On
+10002	Four SOLDIERs of Shinra
+10003	Traces of Two Pasts
+10004	I never wanted to be.
+10005	New Year's Materia Hunter
+10006	Sweethearts' Chitchat
+10007	Time to Get to Work
+10009	Flower Petals in the Wind
+10010	I'm comin' with you, no matter what you say!
+10011	Path of a Hero
+10012	Beach Boxer
+10013	Say "Cheese"!
+10014	The Old Water Tower
+10015	So, We Meet Again
+10016	And Action!
+10017	A Path Divided
+10018	The Shinra Gang
+10019	With Lots of Love
+10020	A Tiny Little Wish
+10021	Shinra Chiaroscuro
+10022	Beneath the Famed Seventh High Tree
+10023	Leader, Ally, Friend
+10024	Dream Vacation
+10025	Inheritance of Dreams and Honor
+10026	Fated Showdown
+10027	Pumpkin Costume Party
+10028	The Power to Live Tomorrow
+10029	Holiday Party
+10030	Embrace Your Dreams
+10031	Heartfelt Gift
+10032	Voice from the Sleeping Forest
+10033	Chosen Bond
+10034	Nibel Reactor Survey Unit
+10035	At Cosmo Canyon
+10036	Beach Vacation
+10037	Dreams of Space
+10038	SOLDIERs Assemble
+20001	Murasame Battle Garb
+20002	Sunny Robe
+20003	Lifeguard
+20004	Maritime Sailor
+20005	Seaside Aloha
+20006	Killer Attire
+20007	Edged Wings Training Garb
+20008	Scrap Armor
+20009	Dark Harbinger
+20010	Bandaged Coat
+20011	Pumpkinmare
+20012	Black Hound
+20013	Zidane's Outfit
+20014	Garnet's Gown
+20015	Kuja's Attire
+20016	Amarant's Guise
+20017	Prism Dress
+20018	Fairy of Snowfall
+20019	Holiday Coat
+20020	Fairy of the Holy Flame
+20021	Holiday Suit
+20022	Canyon Duds
+20023	Celebratory Garb
+20024	Official Festive Garb
+20025	Winter Moogle
+20027	Electroarmor
+20028	Floral Gown
+20029	Sparkling Skater
+20030	Guide Uniform
+20031	Pilot's Jacket
+20032	Shinra Full Dress Uniform
+20033	Saber Style
+20034	Guardian Style
+20035	Lethal Style
+20036	Vanguard Style
+20038	Gothic Bunny
+20039	Classic Coney
+20040	Bunny Bustier
+20041	Party Jacket
+20043	Aidman's White Coat
+20044	Feather Style
+20045	Glacier Armor
+20046	Shinra Formal Uniform
+20047	Shinobi Hawk
+20052	Natant Jacket
+20053	Summer Moogle
+20054	Beach Agent
+20055	Passion Mermaid
+20056	Citric Dress
+20057	Entrapment Gown
+20058	Dark Attire
+20059	Formal Attire
+20060	Crowmaster Suit
+20061	Pumpkin Jacket
+20062	Nanaki Mantle
+20063	Holiday Cheer Reindeer
+20064	Holiday Outfit
+20065	Holiday Formal Wear
+20066	Holiday Helper
+20067	Festive Blue Daffodil Attire
+20068	Festive Crimson Attire
+20069	Devil Gunner's Coat
+20070	Training Garb of Ruin
+20071	Mystic Coat
+20072	Rabbit Butler
+20073	Dealer's Tailcoat
+20074	Bunny Apron
+20075	Dark Flyer
+20076	Pirate Captain
+20077	Custom Suit
+20078	Rider Style
+20081	Rocker Outfit
+20082	Shining Spirit Beachwear
+20083	Pink Mermaid Beachwear
+20084	Surfer Look
+20085	Resort Style
+30001	Beach Festival Fun!
+30002	Pumpkin Fest
+30003	A Resonant Waltz
+30004	The Holy Flame's Gift
+30006	The Secret Sweetheart
+30007	The Knights of Judgment
+30008	Fall of a Hero - Prologue
+30009	A Tea Party & Festive Eggs
+30010	Rathalos
+30011	Silver Rathalos
+30013	Birth of the Destroyer
+30014	Garbs of the Protectors
+30015	Attack of the Dark Army General
+30016	Locke's Outfit & Terra's Garb
+30017	Edgar's Attire & Sabin's Style
+30018	The Holy Flame's Bounty
+30019	Happy New Year: Massive Mochi Mayhem
+30020	Dragon King Varvados
+30021	Loveless Songstress
+30022	Vanquisher of Souls
+30023	Worthy Adversaries
+30024	Revenge of the Bunberry
+30025	Midgard Seventh High School
+30026	Shinra Private Academy
+30027	Portal Battle: Angeal Penance
+30028	The Pirate King's Challenge
+30029	The All-knowing Slime and the Thespian SOLDIER
+30030	The Demon King and the Captive Princess
+30031	Heroes Who Will Save the World
+30032	Shall I Give You Despair?
+30033	Endgame
+30034	Gallonbaloir Patres
+30035	Three Ex-SOLDIERs
+30036	Rejecting Fate
+30037	Challenging Fate
+30038	Challenging Chaos
+30039	YoRHa No.2 Type B
+30040	Glory to Mankind
+30041	Replicants' Respite
+30042	Kakuriyo-nushi the Purifier
+30043	One with the Blade
+30044	WRO Assault
+30045	Vincent the Bodyguard
+30046	Battle for the Planet
+30047	Ultima Weapon Majeure
+30048	Ruler of the Planet
+30049	DIRGE of CERBERUS
+30050	Deep Grudge
+30051	Tough Girl
+30052	Cunning Would-Be Brides
+30053	Regathering
+30054	Vita et Planetae
+30055	Huge Mega Watermelon Defensive Front
+30056	Sunbathing at the Beach
+30057	Fireworks Galore
+30058	Fireworks at the Beach
+30059	Safer Sephiroth
+30060	Battle to Save the Planet
+#
+# Memoria: id, English name.
+1510001	Memoria of Bahamut SIN
+1510002	Memoria of the Church Two Years Later
+1510003	Memoria of the 2nd Anniversary
+1510005	Memoria of Three Ex-SOLDIERs
+1510006	Memoria of Lightning
+1510007	Memoria of Eligor
+1510008	Memoria of Stilva
+1510009	Memoria of 2B
+1510010	Memoria of Master Tonberry
+1510011	Memoria of the Stallion of Good Fortune
+1510012	Memoria of Rufus
+1510013	Memoria of DC Ep. 1
+1510014	Memoria of Masamune
+1510015	Memoria of DC Ep. 2
+1510016	Memoria of DC Ep. 3
+1510017	Memoria of 2.5 Year Anniv.
+1510018	Memoria of Weapon Majeure
+1510019	Memoria of Revenant Mother Alissa
+1510020	Memoria of Abzu
+1510021	Memoria of Behemoth Steward
+1510022	Memoria of Neo Bahamut
+1510023	Memoria of Beach Festival
+1510024	Memoria of Blastuar
+1510025	Memoria of Safer Sephiroth
+1510026	Memoria of Final Conflict
+1510027	Memoria of 3rd Anniv.

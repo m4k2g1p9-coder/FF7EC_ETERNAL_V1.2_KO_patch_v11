@@ -1,0 +1,1676 @@
+﻿id,file,line,speaker_ja,ja,ko
+SUB_0001,battle_wave/battle_wave_end2_001_01,1,<i>バレット</i>,<i>さーて　聞かせてもらおうか / おまえさんと　セフィロスの因縁をよ</i>,<i>자 그럼 슬슬 들려줘 봐라 / 너랑 세피로스가 얽힌 사연을 말이야</i>
+SUB_0002,battle_wave/battle_wave_end2_001_01,2,<i>クラウド</i>,<i>ティファ　ぜんぶ話すぞ</i>,<i>티파 전부 말할게</i>
+SUB_0003,battle_wave/battle_wave_end2_001_01,3,<i>ティファ</i>,<i>うん　私は大丈夫</i>,<i>응 난 괜찮아</i>
+SUB_0004,battle_wave/battle_wave_end2_001_01,4,<i>クラウド</i>,<i>５年前　俺は１６歳だった</i>,<i>5년 전 나는 열여섯 살이었어</i>
+SUB_0005,battle_wave/battle_wave_end2_001_01,5,<i>クラウド</i>,<i>もう　ソルジャーにはあまり出番がなくて / あっても　気の乗らない任務が多かった</i>,<i>그때는 솔저가 활약할 일이 별로 없었고 / 있어도 내키지 않는 임무가 많았지</i>
+SUB_0006,battle_wave/battle_wave_end2_001_01,6,<i>クラウド</i>,そんな中　命令が下ったんだ<i>,<i>그러던 중에 명령이 떨어졌어</i>
+SUB_0007,battle_wave/battle_wave_end2_001_01,7,<i>クラウド</i>,<i>英雄セフィロスが一緒で……</i>,<i>영웅 세피로스와 함께하는 임무였지……</i>
+SUB_0008,battle_wave/battle_wave_end2_001_01,8,<i>クラウド</i>,<i>俺は　はしゃいでいた</i>,<i>난 들떠 있었어</i>
+SUB_0009,battle_wave/battle_wave_end2_001_01,9,クラウド,すごい雨だな,엄청난 비네
+SUB_0010,battle_wave/battle_wave_end2_001_01,10,クラウド,おい　気分はどうだ？,이봐 속은 좀 어때?
+SUB_0011,battle_wave/battle_wave_end2_001_01,11,警備兵,だいじょうぶ,괜찮습니다
+SUB_0012,battle_wave/battle_wave_end2_001_01,12,クラウド,つらそうだな,힘들어 보이는데
+SUB_0013,battle_wave/battle_wave_end2_001_01,13,クラウド,俺　乗り物酔いなんて経験ないから / わからなくて,난 탈것 멀미를 해 본 적이 없어서 / 잘 모르겠어
+SUB_0014,battle_wave/battle_wave_end2_001_01,14,クラウド,準備はオーケー？,준비는 됐어?
+SUB_0015,battle_wave/battle_wave_end2_001_01,15,警備兵,オーケー　オーケー,오케이 오케이
+SUB_0016,battle_wave/battle_wave_end2_001_01,16,セフィロス,おい　落ち着け,이봐 진정해
+SUB_0017,battle_wave/battle_wave_end2_001_01,17,クラウド,そんなの　無理,그건 무리야
+SUB_0018,battle_wave/battle_wave_end2_001_01,18,セフィロス,子供か,애도 아니고
+SUB_0019,battle_wave/battle_wave_end2_001_01,19,クラウド,なあ,저기
+SUB_0020,battle_wave/battle_wave_end2_001_01,20,クラウド,そろそろ今回の仕事　教えてくれよ,슬슬 이번 임무가 뭔지 알려 줘
+SUB_0021,battle_wave/battle_wave_end2_001_01,21,クラウド,また　タークスみたいな仕事だったら / やってられないからな,또 턱스 같은 일이면 / 못 해 먹겠다고
+SUB_0022,battle_wave/battle_wave_end2_001_01,22,セフィロス,ほう？,호오?
+SUB_0023,battle_wave/battle_wave_end2_001_01,23,クラウド,せっかく１ｓｔになったのに / 休戦協定で　戦争は事実上の終結,겨우 퍼스트가 됐는데 / 휴전 협정으로 전쟁은 사실상 종결
+SUB_0024,battle_wave/battle_wave_end2_001_01,24,クラウド,俺は　活躍の舞台を奪われたんだ,내 활약할 무대를 빼앗긴 거야
+SUB_0025,battle_wave/battle_wave_end2_001_01,25,クラウド,あんたみたいな　英雄になりたいのにさ,당신 같은 영웅이 되고 싶은데 말이야
+SUB_0026,battle_wave/battle_wave_end2_001_01,26,セフィロス,この任務は　老朽化した魔晄炉の調査,이번 임무는 낡은 마황로 조사다
+SUB_0027,battle_wave/battle_wave_end2_001_01,27,セフィロス,残念ながら　タークス案件に近い,유감스럽게도 턱스 일에 가깝지
+SUB_0028,battle_wave/battle_wave_end2_001_01,28,クラウド,まあ　いいや / 仕事があるだけマシだな,뭐 됐어 / 일이 있는 것만 해도 다행이지
+SUB_0029,battle_wave/battle_wave_end2_001_01,29,クラウド,現場は　どこ？,현장은 어디야?
+SUB_0030,battle_wave/battle_wave_end2_001_01,30,セフィロス,ニブルヘイム,니블헤임이다
+SUB_0031,battle_wave/battle_wave_end2_001_01,31,クラウド,ニブルヘイムは　俺の故郷だ,니블헤임은 내 고향이야
+SUB_0032,battle_wave/battle_wave_end2_001_01,32,運転手,進行方向に　モンスターです！,진행 방향에 몬스터입니다!
+SUB_0033,battle_wave/battle_wave_end2_001_01,33,セフィロス,行くぞ,가자
+SUB_0034,battle_wave/battle_wave_end2_001_02,1,<i>クラウド</i>,<i>セフィロスの強さは　別格だった</i>,<i>세피로스의 강함은 차원이 달랐어</i>
+SUB_0035,battle_wave/battle_wave_end2_002_01,1,,ニブルヘイムに到着したクラウド達は / 旅の疲れをいやし　翌日の任務に備えた,니블헤임에 도착한 클라우드 일행은 / 여행의 피로를 풀고 다음 날의 임무에 대비했다
+SUB_0036,battle_wave/battle_wave_end2_002_01,2,,そして　翌朝――,그리고 다음 날 아침――
+SUB_0037,battle_wave/battle_wave_end2_002_01,3,セフィロス,ガイドが来たら　出発だ,가이드가 오면 출발한다
+SUB_0038,battle_wave/battle_wave_end2_002_01,4,クラウド,了解！,알겠습니다!
+SUB_0039,battle_wave/battle_wave_end2_002_01,5,ティファの父,セフィロス　聞いてくれ / ガイドは　やっぱり私が行こう,세피로스 내 말 좀 들어 주게 / 가이드는 역시 내가 맡겠네
+SUB_0040,battle_wave/battle_wave_end2_002_01,6,ティファの父,いくら本人の――,아무리 본인이――
+SUB_0041,battle_wave/battle_wave_end2_002_01,7,ティファ,パパ！,아빠!
+SUB_0042,battle_wave/battle_wave_end2_002_01,8,ティファの父,ティファ,티파
+SUB_0043,battle_wave/battle_wave_end2_002_01,9,ティファの父,まだ間に合う　辞退しなさい,아직 늦지 않았다 사양하렴
+SUB_0044,battle_wave/battle_wave_end2_002_01,10,ティファ,その話は　もうおしまい！,그 얘기는 이제 끝이야!
+SUB_0045,battle_wave/battle_wave_end2_002_01,11,ティファ,つよ～いソルジャーが　ふたりもいるんだから / だいじょうぶ,엄청 센 솔저가 두 명이나 있으니까 / 괜찮아
+SUB_0046,battle_wave/battle_wave_end2_002_01,12,ティファの父,ティファ……,티파……
+SUB_0047,battle_wave/battle_wave_end2_002_01,13,ティファ,おはようございます / よろしくお願いしま～す,안녕하세요 / 잘 부탁드려요~
+SUB_0048,battle_wave/battle_wave_end2_002_01,14,クラウド,ティファ！,티파!
+SUB_0049,battle_wave/battle_wave_end2_002_01,15,クラウド,ティファが　ガイドなのか？,티파가 가이드야?
+SUB_0050,battle_wave/battle_wave_end2_002_01,16,ティファ,そういうこと,그렇지
+SUB_0051,battle_wave/battle_wave_end2_002_01,17,ティファ,この村で　いちばんのガイドといえば / 私のことでしょうね,이 마을에서 제일가는 가이드라면 / 나겠지
+SUB_0052,battle_wave/battle_wave_end2_002_01,18,クラウド,危険すぎる,너무 위험해
+SUB_0053,battle_wave/battle_wave_end2_002_01,19,セフィロス,おまえが守ってやれば　問題はなかろう,네가 지켜 주면 문제없겠지
+SUB_0054,battle_wave/battle_wave_end2_002_01,20,セフィロス,行くぞ,가자
+SUB_0055,battle_wave/battle_wave_end2_002_01,21,写真屋,セフィロス　記念に１枚！,세피로스 기념으로 한 장!
+SUB_0056,battle_wave/battle_wave_end2_002_01,22,セフィロス,出発だ,출발이다
+SUB_0057,battle_wave/battle_wave_end2_002_01,23,写真屋,ティファちゃ～ん,티파~
+SUB_0058,battle_wave/battle_wave_end2_002_01,24,ティファ,セフィロスさん　お願いします,세피로스 씨 부탁드려요
+SUB_0059,battle_wave/battle_wave_end2_002_01,25,クラウド,俺からも頼むよ,나도 부탁할게
+SUB_0060,battle_wave/battle_wave_end2_002_01,26,クラウド,俺の顔　立ててくれよ,내 체면 좀 세워 줘
+SUB_0061,battle_wave/battle_wave_end2_002_01,27,クラウド,ありがと,고마워
+SUB_0062,battle_wave/battle_wave_end2_002_01,28,写真屋,撮りまーす！,찍습니다~!
+SUB_0063,battle_wave/battle_wave_end2_002_01,29,<i>バレット</i>,<i>ずいぶん　楽しそうじゃねえか</i>,<i>꽤나 즐거워 보이는군</i>
+SUB_0064,battle_wave/battle_wave_end2_002_01,30,<i>ティファ</i>,<i>そうだね……うん　この時はね</i>,<i>그러게…… 응 이때는 말이야</i>
+SUB_0065,battle_wave/battle_wave_end2_003_01,1,,クラウド達は魔晄炉を目指し / 荒天のなか　ニブル山を進んだ,클라우드 일행은 마황로를 향해 / 험한 날씨 속에서 니블산을 올랐다
+SUB_0066,battle_wave/battle_wave_end2_003_01,2,,険しい渓谷の吊り橋にさしかかった / そのとき――,험준한 협곡의 구름다리에 다다랐을 / 그때――
+SUB_0067,battle_wave/battle_wave_end2_003_01,3,クラウド,ティファ　大丈夫か！,티파 괜찮아!
+SUB_0068,battle_wave/battle_wave_end2_003_01,4,ティファ,クラウド！,클라우드!
+SUB_0069,battle_wave/battle_wave_end2_003_01,5,クラウド,おい！,이봐!
+SUB_0070,battle_wave/battle_wave_end2_003_01,6,警備兵,助けてくれ！,살려 줘!
+SUB_0071,battle_wave/battle_wave_end2_003_01,7,セフィロス,あいつの運に期待しよう,그 녀석의 운에 기대 보자
+SUB_0072,battle_wave/battle_wave_end2_003_01,8,セフィロス,案内はできるか,안내할 수 있겠나
+SUB_0073,battle_wave/battle_wave_end2_003_01,9,ティファ,はい,네
+SUB_0074,battle_wave/battle_wave_end2_004_01,1,,クラウド達はティファとともに / 魔晄炉への道を探った,클라우드 일행은 티파와 함께 / 마황로로 가는 길을 찾았다
+SUB_0075,battle_wave/battle_wave_end2_004_01,2,,薄暗い洞窟を進む一行の前に / まばゆく輝く光がひろがった,어두컴컴한 동굴을 나아가던 일행 앞에 / 눈부시게 빛나는 빛이 펼쳐졌다
+SUB_0076,battle_wave/battle_wave_end2_004_01,3,セフィロス,魔晄の泉だ,마황 샘이다
+SUB_0077,battle_wave/battle_wave_end2_004_01,4,クラウド,きれいだな,예쁘다
+SUB_0078,battle_wave/battle_wave_end2_004_01,5,ティファ,でも　魔晄エネルギーを使い続けたら / この泉は　なくなっちゃうんだよね,하지만 마황 에너지를 계속 쓰면 / 이 샘은 없어져 버리잖아
+SUB_0079,battle_wave/battle_wave_end2_004_01,6,クラウド,誰だよ　そんなこと言ってるの,누가 그런 소릴 하는데
+SUB_0080,battle_wave/battle_wave_end2_004_01,7,ティファ,パパ,아빠
+SUB_0081,battle_wave/battle_wave_end2_004_01,8,ティファ,あと　村長も言ってるよ,그리고 촌장님도 그러셔
+SUB_0082,battle_wave/battle_wave_end2_004_01,9,クラウド,星は大きく　魔晄は無限！,별은 크고 마황은 무한해!
+SUB_0083,battle_wave/battle_wave_end2_004_01,10,クラウド,なあ？,그렇지?
+SUB_0084,battle_wave/battle_wave_end2_004_01,11,セフィロス,天然のマテリアだ,천연 마테리아다
+SUB_0085,battle_wave/battle_wave_end2_004_01,12,セフィロス,マテリアは　魔晄エネルギーが凝縮されたもの,마테리아는 마황 에너지가 응축된 것
+SUB_0086,battle_wave/battle_wave_end2_004_01,13,セフィロス,自然の状態で　ここまでになるには / いったい　どれほどの時間が掛かることか,자연 상태에서 이만큼 되려면 / 대체 얼마나 긴 시간이 걸렸을까
+SUB_0087,battle_wave/battle_wave_end2_004_01,14,クラウド,なあ　マテリアがあると / どうして　魔法を使えるんだ？,저기 마테리아가 있으면 / 왜 마법을 쓸 수 있는 거야?
+SUB_0088,battle_wave/battle_wave_end2_004_01,15,セフィロス,おまえは　本当にソルジャーなのか？,너는 정말 솔저가 맞나?
+SUB_0089,battle_wave/battle_wave_end2_004_01,16,セフィロス,マテリアの中には / 古代種の知識が封じこめられている,마테리아 안에는 / 고대종의 지식이 봉인되어 있다
+SUB_0090,battle_wave/battle_wave_end2_004_01,17,セフィロス,星の力を自在に操る知識,별의 힘을 자유자재로 다루는 지식이지
+SUB_0091,battle_wave/battle_wave_end2_004_01,18,セフィロス,その知識が星と我々を結び　魔法を呼び出す / と言われている,그 지식이 별과 우리를 이어 주고 마법을 불러낸다 / 고 한다
+SUB_0092,battle_wave/battle_wave_end2_004_01,19,クラウド,魔法……,마법……
+SUB_0093,battle_wave/battle_wave_end2_004_01,20,クラウド,不思議な力だな,신기한 힘이네
+SUB_0094,battle_wave/battle_wave_end2_004_01,21,セフィロス,『不思議な力なんて　非科学的な言い方は許さん / 　魔法なんて呼び方もダメだ』,『신기한 힘이라니 비과학적인 표현은 용납 못 한다 / 마법이라고 부르는 것도 안 돼』
+SUB_0095,battle_wave/battle_wave_end2_004_01,22,セフィロス,そう言って　怒った男がいてな,그렇게 말하며 화를 낸 남자가 있었지
+SUB_0096,battle_wave/battle_wave_end2_004_01,23,クラウド,だれ？,누구?
+SUB_0097,battle_wave/battle_wave_end2_004_01,24,セフィロス,科学部門の宝条だ / 偉大な科学者の仕事を引き継いだ凡人,과학부문의 호조다 / 위대한 과학자의 일을 이어받은 범인이지
+SUB_0098,battle_wave/battle_wave_end2_004_01,25,セフィロス,劣等感の塊だ,열등감 덩어리다
+SUB_0099,battle_wave/battle_wave_end2_004_01,26,セフィロス,さあ　行くぞ,자 가자
+SUB_0100,battle_wave/battle_wave_end2_005_01,1,セフィロス,待て,기다려
+SUB_0101,battle_wave/battle_wave_end2_005_01,2,クラウド,なんだ？,뭐야?
+SUB_0102,battle_wave/battle_wave_end2_005_01,3,セフィロス,さがれ！,물러서!
+SUB_0103,battle_wave/battle_wave_end2_005_01,4,警備兵,あっちへ,이쪽으로
+SUB_0104,battle_wave/battle_wave_end2_005_01,5,セフィロス,おまえ好みの展開だな,네가 좋아할 만한 전개군
+SUB_0105,battle_wave/battle_wave_end2_005_01,6,クラウド,そうでもない,그렇지도 않아
+SUB_0106,battle_wave/battle_wave_end2_005_02,1,セフィロス,合わせろ,맞춰라
+SUB_0107,battle_wave/battle_wave_end2_005_02,2,セフィロス,終わりか？,끝인가?
+SUB_0108,battle_wave/battle_wave_end2_005_02,3,セフィロス,息があがっているな,숨이 차 있군
+SUB_0109,battle_wave/battle_wave_end2_005_02,4,クラウド,楽しくてね,재밌어서 말이야
+SUB_0110,battle_wave/battle_wave_end2_005_02,5,セフィロス,子犬か,강아지 같군
+SUB_0111,battle_wave/battle_wave_end2_005_03,1,クラウド,よし！,좋아!
+SUB_0112,battle_wave/battle_wave_end2_005_03,2,セフィロス,あとはまかせる,나머지는 맡긴다
+SUB_0113,battle_wave/battle_wave_end2_005_03,3,セフィロス,よくやった,잘했다
+SUB_0114,battle_wave/battle_wave_end2_006_01,1,,カームの宿で思い出話を終えた一同は / 神羅の追っ手から逃れ　グラスランドに踏み出した,캄의 여관에서 추억담을 마친 일행은 / 신라의 추격을 피해 그라스랜드로 발을 내디뎠다
+SUB_0115,battle_wave/battle_wave_end2_006_01,2,エアリス,星って,별이라는 건
+SUB_0116,battle_wave/battle_wave_end2_006_01,3,エアリス,生きてるんだ,살아 있구나
+SUB_0117,battle_wave/battle_wave_end2_006_01,4,エアリス,あらためて　そう思った,새삼 그렇게 생각했어
+SUB_0118,battle_wave/battle_wave_end2_006_01,5,エアリス,それに　わたしなんかより　ずっと強そう,게다가 나보다 훨씬 강해 보여
+SUB_0119,battle_wave/battle_wave_end2_006_01,6,レッドXIII,そう見えるだけだ,그렇게 보일 뿐이다
+SUB_0120,battle_wave/battle_wave_end2_006_01,7,レッドXIII,だから人々は　崩壊の予兆に気づかない,그래서 사람들은 붕괴의 징조를 알아채지 못해
+SUB_0121,battle_wave/battle_wave_end2_006_01,8,エアリス,いろいろ　教えてね,이것저것 가르쳐 줘
+SUB_0122,battle_wave/battle_wave_end2_006_01,9,バレット,なにが知りたいんだ？,뭐가 알고 싶은데?
+SUB_0123,battle_wave/battle_wave_end2_006_01,10,エアリス,うーん　たとえば,음 예를 들면
+SUB_0124,battle_wave/battle_wave_end2_006_01,11,エアリス,荒野の　歩き方？,황야 걷는 법?
+SUB_0125,battle_wave/battle_wave_end2_006_01,12,バレット,そんなの　簡単だぜ,그런 건 간단하지
+SUB_0126,battle_wave/battle_wave_end2_006_01,13,バレット,オレのやり方は,내 방식은
+SUB_0127,battle_wave/battle_wave_end2_006_01,14,バレット,とりあえず　歩き出せー！,일단 걸어 보라고!
+SUB_0128,battle_wave/battle_wave_end2_006_01,15,ティファ,カームには　しばらく戻れないよね,캄에는 한동안 못 돌아가겠지
+SUB_0129,battle_wave/battle_wave_end2_006_01,16,クラウド,そうだな,그러게
+SUB_0130,battle_wave/battle_wave_end2_006_01,17,クラウド,行こう,가자
+SUB_0131,battle_wave/battle_wave_end2_006_01,18,エアリス,これが本当のはじまり　だね,이게 진짜 시작이구나
+SUB_0132,battle_wave/battle_wave_end2_006_01,19,レッドXIII,よろしくな,잘 부탁한다
+SUB_0133,battle_wave/battle_wave_end2_006_01,20,バレット,おっしゃあ,좋았어
+SUB_0134,battle_wave/battle_wave_end2_006_01,21,バレット,行くぜ　行くぜ　行くぜ　行くぜー！,가자 가자 가자 가자~!
+SUB_0135,battle_wave/battle_wave_end2_007_01,1,,一同は神羅の追っ手を振り切るために / 湿地帯を越えることになった,일행은 신라의 추격자를 따돌리기 위해 / 습지대를 넘기로 했다
+SUB_0136,battle_wave/battle_wave_end2_007_01,2,,そのために欠かせないという / チョコボ探しに乗り出した――,그러려면 꼭 필요하다는 / 초코보를 찾아 나서게 되었다――
+SUB_0137,battle_wave/battle_wave_end2_007_01,3,ピコ,クエ　クエ～！,쿠에 쿠에~!
+SUB_0138,battle_wave/battle_wave_end2_007_01,4,エアリス,かわいい～,귀엽다~
+SUB_0139,battle_wave/battle_wave_end2_007_01,5,エアリス,たしかに　似てるかも,그러고 보니 닮았을지도
+SUB_0140,battle_wave/battle_wave_end2_007_01,6,バレット,なんだ　どうした？,뭐야 왜 그래?
+SUB_0141,battle_wave/battle_wave_end2_007_01,7,エアリス,まだ　おなか減ってるのかも,아직 배고픈 걸지도 몰라
+SUB_0142,battle_wave/battle_wave_end2_007_01,8,ティファ,ごめんね　もう持ってないの,미안해 이제 없어
+SUB_0143,battle_wave/battle_wave_end2_007_01,9,ピコ,クエ……,쿠에……
+SUB_0144,battle_wave/battle_wave_end2_007_01,10,エアリス,牧場に戻れば　たくさんあるよ,목장에 돌아가면 많이 있어
+SUB_0145,battle_wave/battle_wave_end2_007_01,11,ピコ,クエ！,쿠에!
+SUB_0146,battle_wave/battle_wave_end2_007_01,12,レッドXIII,牧場へ戻るようだな,목장으로 돌아가려는 모양이군
+SUB_0147,battle_wave/battle_wave_end2_007_01,13,エアリス,追いかけよ,따라가자
+SUB_0148,battle_wave/battle_wave_end2_008_01,1,,一同はチョコボに乗って / 危険なモンスターがうごめく湿地帯を慎重に進む,일행은 초코보를 타고 / 위험한 몬스터가 우글거리는 습지대를 신중하게 나아간다
+SUB_0149,battle_wave/battle_wave_end2_008_01,2,,そのとき　クラウドがある人影をとらえた――,그때 클라우드가 어떤 인영을 포착했다――
+SUB_0150,battle_wave/battle_wave_end2_008_01,3,クラウド,あれを見ろ,저걸 봐
+SUB_0151,battle_wave/battle_wave_end2_008_01,4,クラウド,セフィロスだ,세피로스다
+SUB_0152,battle_wave/battle_wave_end2_008_01,5,ティファ,ほんと？,진짜?
+SUB_0153,battle_wave/battle_wave_end2_008_01,6,クラウド,追うぞ,쫓자
+SUB_0154,battle_wave/battle_wave_end2_009_01,1,,セフィロスの追跡に気を取られた一同に / 忍び寄る存在があった――,세피로스의 추적에 정신이 팔린 일행에게 / 몰래 다가오는 존재가 있었다――
+SUB_0155,battle_wave/battle_wave_end2_009_01,2,ティファ,クラウド！,클라우드!
+SUB_0156,battle_wave/battle_wave_end2_009_01,3,エアリス,もしもーし,여보세요~
+SUB_0157,battle_wave/battle_wave_end2_009_01,4,エアリス,わたし　わかる？,나 알아보겠어?
+SUB_0158,battle_wave/battle_wave_end2_009_01,5,クラウド,エアリス……,에어리스……
+SUB_0159,battle_wave/battle_wave_end2_009_01,6,エアリス,おかえり　クラウド,어서 와 클라우드
+SUB_0160,battle_wave/battle_wave_end2_009_01,7,クラウド,セフィロスは？,세피로스는?
+SUB_0161,battle_wave/battle_wave_end2_009_01,8,クラウド,やっぱり　セフィロスは強いな,역시 세피로스는 강하군
+SUB_0162,battle_wave/battle_wave_end2_009_01,9,クラウド,あの連中も / セフィロスを追っているのかもしれない,저 녀석들도 / 세피로스를 쫓고 있는지도 몰라
+SUB_0163,battle_wave/battle_wave_end2_009_01,10,エアリス,うん　そんな感じ　するね,응 그런 느낌이 들어
+SUB_0164,battle_wave/battle_wave_end2_009_01,11,クラウド,俺たちも行こう,우리도 가자
+SUB_0165,battle_wave/battle_wave_end2_010_01,1,レッドXIII,セフィロスがいるのか,세피로스가 있는 건가
+SUB_0166,battle_wave/battle_wave_end2_010_01,2,クラウド,わからない,모르겠어
+SUB_0167,battle_wave/battle_wave_end2_010_01,3,エアリス,モンスター　いそうだね,몬스터는 있을 것 같네
+SUB_0168,battle_wave/battle_wave_end2_010_01,4,ティファ,いかにも,확실히
+SUB_0169,battle_wave/battle_wave_end2_010_01,5,クラウド,ザコは適当にあしらう　深追いは禁物だ,잡몹은 적당히 상대하고 깊이 쫓지는 마
+SUB_0170,battle_wave/battle_wave_end2_010_01,6,エアリス,ザコなんて　いないよ,잡몹 같은 건 없어
+SUB_0171,battle_wave/battle_wave_end2_010_01,7,エアリス,わたしには　ぜーんぶ強敵,나한테는 전부 강적이야
+SUB_0172,battle_wave/battle_wave_end2_010_01,8,ティファ,私も,나도
+SUB_0173,battle_wave/battle_wave_end2_010_01,9,バレット,オレもだ,나도 그래
+SUB_0174,battle_wave/battle_wave_end2_010_01,10,バレット,クラウド　なんとかしてくれ,클라우드 어떻게 좀 해 줘
+SUB_0175,battle_wave/battle_wave_end2_010_01,11,クラウド,２０００だな,2000이다
+SUB_0176,battle_wave/battle_wave_end2_010_01,12,エアリス,“極上”と“普通”の　あいだくらい？,"""극상""과 ""보통""의 중간쯤?"
+SUB_0177,battle_wave/battle_wave_end2_010_01,13,ティファ,なんの話？,무슨 얘기야?
+SUB_0178,battle_wave/battle_wave_end2_010_01,14,エアリス,もみ！,안마!
+SUB_0179,battle_wave/battle_wave_end2_010_01,15,ティファ,もみ？,안마?
+SUB_0180,battle_wave/battle_wave_end2_010_01,16,クラウド,行くぞ,가자
+SUB_0181,battle_wave/battle_wave_end2_010_01,17,クラウド,各自　注意してくれ,각자 조심해
+SUB_0182,battle_wave/battle_wave_end2_011_01,1,,黒マントを追うクラウドたちは / 洞窟に響く声に気づき　聞き耳を立てた――,검은 망토를 쫓던 클라우드 일행은 / 동굴에 울리는 목소리를 알아채고 귀를 기울였다――
+SUB_0183,battle_wave/battle_wave_end2_011_01,2,イリーナ,それでアイツ　どうします？,그래서 저 녀석 어쩔까요?
+SUB_0184,battle_wave/battle_wave_end2_011_01,3,イリーナ,先輩　あのですね,선배 저기요
+SUB_0185,battle_wave/battle_wave_end2_011_01,4,イリーナ,わたし　正直 / 納得してないんですけど,저 솔직히 / 납득이 안 되는데요
+SUB_0186,battle_wave/battle_wave_end2_011_01,5,イリーナ,あの黒マントを追跡して / なんか意味あるんですか？,저 검은 망토를 추적하는 게 / 무슨 의미가 있어요?
+SUB_0187,battle_wave/battle_wave_end2_011_01,6,ルード,上からの命令だ,위의 명령이다
+SUB_0188,battle_wave/battle_wave_end2_011_01,7,ルード,俺たちタークスにとっては　それがすべて,우리 턱스에게는 그게 전부다
+SUB_0189,battle_wave/battle_wave_end2_011_01,8,イリーナ,うわ～　仕事ニンゲン登場～！,우와~ 일 인간 등장~!
+SUB_0190,battle_wave/battle_wave_end2_011_01,9,イリーナ,でもアイツ　もう助かりませんよ,그건 그렇고 저 녀석 이제 못 살려요
+SUB_0191,battle_wave/battle_wave_end2_011_01,10,イリーナ,楽にしてやりましょう,편하게 해 줘요
+SUB_0192,battle_wave/battle_wave_end2_011_01,11,イリーナ,ツォン主任なら　きっとそうします,청 씨라면 분명 그렇게 하실 거예요
+SUB_0193,battle_wave/battle_wave_end2_011_01,12,ティファ,ひどい……,너무해……
+SUB_0194,battle_wave/battle_wave_end2_011_01,13,イリーナ,誰だ！,누구냐!
+SUB_0195,battle_wave/battle_wave_end2_011_01,14,クラウド,いい耳だ,귀가 좋군
+SUB_0196,battle_wave/battle_wave_end2_011_01,15,ティファ,ごめん,미안
+SUB_0197,battle_wave/battle_wave_end2_011_01,16,イリーナ,あっ　あ～っ！,앗 아~!
+SUB_0198,battle_wave/battle_wave_end2_011_01,17,ルード,アバランチ,아발란치
+SUB_0199,battle_wave/battle_wave_end2_011_01,18,イリーナ,わたしはタークス期待の新人　イリーナ,저는 턱스의 기대주 신입 이리나!
+SUB_0200,battle_wave/battle_wave_end2_011_01,19,イリーナ,社会の敵ども　成敗してくれる！,사회의 적들 혼쭐을 내 주겠어!
+SUB_0201,battle_wave/battle_wave_end2_011_01,20,エアリス,レノは？,레노는?
+SUB_0202,battle_wave/battle_wave_end2_011_01,21,ルード,“ヴァ”ケーションだ,"""바""캉스 중이다"
+SUB_0203,battle_wave/battle_wave_end2_011_01,22,イリーナ,レノ先輩の留守は　わたしが守る！,레노 선배의 빈자리는 제가 지키겠어요!
+SUB_0204,battle_wave/battle_wave_end2_011_01,23,ルード,新人と言えども　タークスだ,신입이라 해도 턱스다
+SUB_0205,battle_wave/battle_wave_end2_011_01,24,ルード,なめるなよ　と,얕보지 마라， 라고
+SUB_0206,battle_wave/battle_wave_end2_011_02,1,バレット,手をあげろ　両手！,손 들어! 양손!
+SUB_0207,battle_wave/battle_wave_end2_011_02,2,バレット,その物騒なもんは　そのままだ,그 위험한 물건은 그대로 들고 있어
+SUB_0208,battle_wave/battle_wave_end2_011_02,3,バレット,おかしなマネすんじゃねえぞ,수상한 짓 하지 마라
+SUB_0209,battle_wave/battle_wave_end2_011_02,4,バレット,さーてと,자 그럼
+SUB_0210,battle_wave/battle_wave_end2_011_02,5,バレット,仲間と七番街の仇　どうしてくれようか,동료와 7번가의 원수 어떻게 해 줄까
+SUB_0211,battle_wave/battle_wave_end2_011_02,6,ツォン,恨むのは　お門違いだな,원망하는 건 번지수가 틀렸군
+SUB_0212,battle_wave/battle_wave_end2_011_02,7,ツォン,おまえたちが始めた戦争だ,전쟁을 시작한 건 너희다
+SUB_0213,battle_wave/battle_wave_end2_011_02,8,ツォン,うちも色々あって　状況が変わった,우리도 사정이 여러 가지 있어서 상황이 변했다
+SUB_0214,battle_wave/battle_wave_end2_011_02,9,ツォン,おまえたちは賞金首だが / 今後　我々の邪魔をしなければ見逃してやる,너희는 현상범이지만 / 앞으로 우리를 방해하지 않는다면 눈감아 주지
+SUB_0215,battle_wave/battle_wave_end2_011_02,10,バレット,上から　えらそうに！,위에서 잘난 척하기는!
+SUB_0216,battle_wave/battle_wave_end2_011_02,11,ツォン,エアリスを　よろしくな,에어리스를 부탁한다
+SUB_0217,battle_wave/battle_wave_end2_011_02,12,ツォン,イリーナ！,이리나!
+SUB_0218,battle_wave/battle_wave_end2_011_02,13,バレット,ナーイス！,나이스!
+SUB_0219,battle_wave/battle_wave_end2_012_01,1,道化師,ここは　血と歯車によって組み上げられた / 機械都市ガルディアでございます,이곳은 피와 톱니바퀴로 만들어진 / 기계 도시 가르디아이옵니다
+SUB_0220,battle_wave/battle_wave_end2_012_01,2,道化師,このガルディアという巨大な獣は,이 가르디아라는 거대한 짐승은
+SUB_0221,battle_wave/battle_wave_end2_012_01,3,道化師,周囲の都市を侵略し　むさぼり食らい / さらに大きく　強くなろうとしておりました,주변 도시를 침략하고 집어삼켜 / 더욱 크고 강해지려 하고 있었사옵니다
+SUB_0222,battle_wave/battle_wave_end2_012_01,4,道化師,そんな　戦争の狂乱に巻き込まれた青年がひとり,그런 전쟁의 광란에 휘말린 청년이 한 명
+SUB_0223,battle_wave/battle_wave_end2_012_01,5,道化師,彼の名はアルフリード / 女神の贈り物を求め　旅に出た男のひとり,그의 이름은 알프리드 / 여신의 선물을 구해 여행을 떠난 남자 중 하나
+SUB_0224,battle_wave/battle_wave_end2_012_01,6,道化師,英雄になることを願い　戦いに身を投じたものの / いまは　このように囚われの身でございます,영웅이 되길 바라며 싸움에 몸을 던졌으나 / 지금은 이렇게 사로잡힌 몸이옵니다
+SUB_0225,battle_wave/battle_wave_end2_012_01,7,アルフリード,先を急ごう,서두르자
+SUB_0226,battle_wave/battle_wave_end2_012_01,9,アルフリード,出せ　我が剣は復讐のためにある！,풀어 달라 내 검은 복수를 위해 있다!
+SUB_0227,battle_wave/battle_wave_end2_012_01,10,ルーザ,アルフリード　だいじょうぶ？,알프리드 괜찮아?
+SUB_0228,battle_wave/battle_wave_end2_012_01,11,アルフリード,ルーザ　どうしてここに？,루자 어떻게 여기에?
+SUB_0229,battle_wave/battle_wave_end2_012_01,12,ルーザ,勇者さんが　牢屋で泣いてるって聞いて,용사님이 감옥에서 울고 있다고 들어서
+SUB_0230,battle_wave/battle_wave_end2_012_01,13,？？？？,どこへ行くつもりだ　姫君よ,어디로 갈 셈이냐 공주여
+SUB_0231,battle_wave/battle_wave_end2_012_01,14,ルーザ,ヴァルヴァドス,발바도스
+SUB_0232,battle_wave/battle_wave_end2_012_01,15,ヴァルヴァドス,ほほう　捕虜の分際で立ち向かうか,호오 포로 주제에 맞서겠다는 건가
+SUB_0233,battle_wave/battle_wave_end2_012_01,16,アルフリード,これは　女神の慈悲だ,이것은 여신의 자비다
+SUB_0234,battle_wave/battle_wave_end2_012_01,17,アルフリード,どちらから片付けるべきか / それは　女神の導き次第,어느 쪽부터 처리해야 할지 / 그것은 여신의 인도에 달렸다
+SUB_0235,battle_wave/battle_wave_end2_012_01,18,ガルム,地獄の番犬の爪と牙　とくと味わうがいい！,지옥의 번견의 발톱과 송곳니를 똑똑히 맛보아라!
+SUB_0236,battle_wave/battle_wave_end2_013_01,1,道化師,ブラボー　勇者アルフリード,브라보 용사 알프리드
+SUB_0237,battle_wave/battle_wave_end2_013_01,2,道化師,なんとも　あでやかで美しい / 剣さばきでございました,실로 화려하고 아름다운 / 검술이었사옵니다
+SUB_0238,battle_wave/battle_wave_end2_013_01,3,道化師,女神への渇望が　彼に力を与えているのでしょうか,여신을 향한 갈망이 그에게 힘을 주고 있는 걸까요
+SUB_0239,battle_wave/battle_wave_end2_013_01,4,道化師,これなら　英雄と呼ばれる日も / 遠くはないでしょう,이쯤 되면 영웅이라 불릴 날도 / 멀지 않았겠군요
+SUB_0240,battle_wave/battle_wave_end2_013_01,5,道化師,さてと,자 그럼
+SUB_0241,battle_wave/battle_wave_end2_013_01,6,道化師,ごきげんよう　勇者アルフリード,안녕하신가 용사 알프리드
+SUB_0242,battle_wave/battle_wave_end2_013_01,7,道化師,私はしがない道化 / 余興に占いでもいかがですかな？,저는 보잘것없는 광대 / 여흥으로 점이라도 어떠신지요?
+SUB_0243,battle_wave/battle_wave_end2_013_01,8,道化師,今宵は特別な宴　なんでもお答えしましょう,오늘 밤은 특별한 연회 무엇이든 답해 드리겠사옵니다
+SUB_0244,battle_wave/battle_wave_end2_013_01,9,道化師,未来とは　選択の繰り返しでございます,미래란 선택의 반복이옵니다
+SUB_0245,battle_wave/battle_wave_end2_013_01,10,道化師,そのたびに道は分かれ / それらすべてを見通すことは叶いません,그때마다 길은 갈라지고 / 그 모두를 내다보는 것은 불가능하옵니다
+SUB_0246,battle_wave/battle_wave_end2_013_01,11,道化師,しかしながら / 出会いで始まった物語が行く先はひとつ,그러나 / 만남으로 시작된 이야기가 향하는 곳은 하나
+SUB_0247,battle_wave/battle_wave_end2_013_01,12,道化師,別れでございます,이별이옵니다
+SUB_0248,battle_wave/battle_wave_end2_013_01,13,道化師,さあ　戯言はここまで,자 객쩍은 소리는 여기까지
+SUB_0249,battle_wave/battle_wave_end2_013_01,14,道化師,そろそろ　次の演目と参りましょう,슬슬 다음 공연으로 넘어가 볼까요
+SUB_0250,battle_wave/battle_wave_end2_013_01,15,ヴァルヴァドス,ドラゴンの咆哮に　おののくがよい！,드래곤의 포효에 떨어라!
+SUB_0251,battle_wave/battle_wave_end2_014_01,1,道化師,見る者すべてを魅了する見事な剣舞 / これぞまさに　英雄の立ちまわり,보는 이 모두를 매료시키는 훌륭한 검무 / 이것이야말로 영웅의 몸놀림
+SUB_0252,battle_wave/battle_wave_end2_014_01,2,道化師,いちどは捕虜となり / 翼を折られたアルフリード,한 번은 포로가 되어 / 날개가 꺾였던 알프리드
+SUB_0253,battle_wave/battle_wave_end2_014_01,3,道化師,されど　彼はあきらめず / ふたたび飛び立とうとしているのでございます,그러나 그는 포기하지 않고 / 다시 날아오르려 하고 있사옵니다
+SUB_0254,battle_wave/battle_wave_end2_014_01,4,道化師,では　失礼して,그럼 실례하여
+SUB_0255,battle_wave/battle_wave_end2_014_01,5,道化師,ご観劇の皆々様がた,관극하시는 여러분
+SUB_0256,battle_wave/battle_wave_end2_014_01,6,道化師,英雄をめざす青年と勝気な姫君を巡る物語も / 残り　ひと幕とあいなりました,영웅을 꿈꾸는 청년과 당찬 공주를 둘러싼 이야기도 / 이제 한 막만 남았사옵니다
+SUB_0257,battle_wave/battle_wave_end2_014_01,7,道化師,名残惜しいのは　この道化も同じ,아쉬운 건 이 광대도 마찬가지
+SUB_0258,battle_wave/battle_wave_end2_014_01,8,道化師,しかし　出会いと別れは表裏一体でございます,하지만 만남과 이별은 표리일체이옵니다
+SUB_0259,battle_wave/battle_wave_end2_014_01,9,道化師,我々にできるのは　思い出をこの胸に刻むことだけ,우리가 할 수 있는 건 추억을 가슴에 새기는 것뿐
+SUB_0260,battle_wave/battle_wave_end2_014_01,10,道化師,皆様　悲しみを乗り越える準備はよろしいですか？,여러분 슬픔을 이겨 낼 준비는 되셨습니까?
+SUB_0261,battle_wave/battle_wave_end2_014_01,11,道化師,エクセレント！,훌륭합니다!
+SUB_0262,battle_wave/battle_wave_end2_014_01,12,道化師,この物語は『LOVELESS』,이 이야기는 『LOVELESS』
+SUB_0263,battle_wave/battle_wave_end2_014_01,13,道化師,愛なき世界に終止符を打つ時が参りました,사랑 없는 세계에 마침표를 찍을 때가 왔사옵니다
+SUB_0264,battle_wave/battle_wave_end2_014_01,14,道化師,悪竜王ヴァルヴァドスの弱点は　真実の愛,악룡왕 발바도스의 약점은 진실한 사랑
+SUB_0265,battle_wave/battle_wave_end2_014_01,15,道化師,勇者アルフリードよ　まことの愛を見せるのです,용사 알프리드여 참된 사랑을 보여 주시옵소서
+SUB_0266,battle_wave/battle_wave_end2_014_01,16,道化師,最愛の者を選び　いまこそ運命の口づけを！,가장 사랑하는 이를 골라 지금이야말로 운명의 입맞춤을!
+SUB_0267,battle_wave/battle_wave_end2_014_01,17,ルーザ,アルフリード……,알프리드……
+SUB_0268,battle_wave/battle_wave_end2_014_01,18,ヴァルヴァドス,ふざけるな　愛などすべて幻だ！,웃기지 마라 사랑 따위는 전부 환상이다!
+SUB_0269,battle_wave/battle_wave_end2_014_01,19,アルフリード,我が剣に　女神の祝福を,내 검에 여신의 축복을
+SUB_0270,story/ac/story_ac_001,1,,２週間前,2주 전
+SUB_0271,story/ac/story_ac_001,2,イリーナ,ツォンさん！,청 씨!
+SUB_0272,story/ac/story_ac_001,3,イリーナ,見てください！,이것 좀 보세요!
+SUB_0273,story/ac/story_ac_001,4,ツォン,うん,음
+SUB_0274,story/ac/story_ac_001,5,ツォン,当たりだ,맞았군
+SUB_0275,story/ac/story_ac_001,6,イリーナ,先輩　早く！,선배 빨리요!
+SUB_0276,story/ac/story_ac_001,7,イリーナ,先輩！,선배!
+SUB_0277,story/ac/story_ac_001,8,レノ,あれ　誰だ！？,어라 누구야!?
+SUB_0278,story/ac/story_ac_001,9,イリーナ,うっ,윽
+SUB_0279,story/ac/story_ac_001,10,レノ,イリーナ！,이리나!
+SUB_0280,story/ac/story_ac_001,11,イリーナ,ツォンさん！,청 씨!
+SUB_0281,story/ac/story_ac_001,12,？？？,必ず返してもらうからね,반드시 돌려받을 거야
+SUB_0282,story/ac/story_ac_001,13,マリン,ライフストリーム,라이프 스트림
+SUB_0283,story/ac/story_ac_001,14,マリン,それは星を巡る命の流れ / 星と　星に生きる全ての命の源です,그것은 별을 도는 생명의 흐름 / 별과 별에 사는 모든 생명의 근원입니다
+SUB_0284,story/ac/story_ac_001,15,マリン,神羅カンパニーは　ライフストリームを / 資源として使う方法を見つけました,신라 컴퍼니는 라이프 스트림을 / 자원으로 사용하는 방법을 찾아냈습니다
+SUB_0285,story/ac/story_ac_001,16,マリン,そのおかげで　私たちの生活は / とても豊かになりました　,그 덕분에 우리 생활은 / 무척 풍요로워졌습니다
+SUB_0286,story/ac/story_ac_001,17,マリン,でも　それは　星の命を削ること / そう考える人も大勢いました,하지만 그건 별의 생명을 깎아 먹는 일이라고 / 생각하는 사람도 많았습니다
+SUB_0287,story/ac/story_ac_001,18,マリン,神羅は　自分たちに反対する人々を / 力で抑えようとしました,신라는 자신들에게 반대하는 사람들을 / 힘으로 억누르려 했습니다
+SUB_0288,story/ac/story_ac_001,19,マリン,神羅には　ソルジャーという / 特別な兵士たちがいました,신라에는 솔저라는 / 특별한 병사들이 있었습니다
+SUB_0289,story/ac/story_ac_001,20,マリン,その中に　セフィロスという / とても優秀なソルジャーがいました,그중에 세피로스라는 / 아주 뛰어난 솔저가 있었습니다
+SUB_0290,story/ac/story_ac_001,21,マリン,でも　自分が　恐ろしい実験で生まれたことを知って / 神羅を憎むようになりました,하지만 자신이 끔찍한 실험으로 태어났음을 알고 / 신라를 증오하게 되었습니다
+SUB_0291,story/ac/story_ac_001,22,マリン,そして　いつしか / 全てを憎むようになってしまいました,그리고 어느새 / 모든 것을 증오하게 되고 말았습니다
+SUB_0292,story/ac/story_ac_001,23,マリン,いくつもの戦いがありました,수많은 싸움이 있었습니다
+SUB_0293,story/ac/story_ac_001,24,マリン,戦いの数だけ悲しみがありました,싸움의 수만큼 슬픔이 있었습니다
+SUB_0294,story/ac/story_ac_001,25,マリン,私が大好きだった人も / ライフストリームになってしまいました,내가 정말 좋아하던 사람도 / 라이프 스트림이 되어 버렸습니다
+SUB_0295,story/ac/story_ac_001,26,マリン,そして　あの日　運命の日,그리고 그날 운명의 날
+SUB_0296,story/ac/story_ac_001,27,マリン,すべての戦いを終わらせたのは星自身の力でした,모든 싸움을 끝낸 것은 별 자신의 힘이었습니다
+SUB_0297,story/ac/story_ac_001,28,マリン,星はライフストリームを武器として使いました,별은 라이프 스트림을 무기로 사용했습니다
+SUB_0298,story/ac/story_ac_001,29,マリン,地上に吹き出したライフストリームは,지상으로 뿜어져 나온 라이프 스트림은
+SUB_0299,story/ac/story_ac_001,30,マリン,争い　野望　悲しみ / 全てを飲み込んでしまいました,다툼 야망 슬픔 / 모든 것을 삼켜 버렸습니다
+SUB_0300,story/ac/story_ac_001,31,マリン,悲しみと引きかえに　全部終わったんだよ,슬픔과 맞바꿔서 전부 끝난 거야
+SUB_0301,story/ac/story_ac_001,32,マリン,そう言われたのは２年前でした,그런 말을 들은 것이 2년 전이었습니다
+SUB_0302,story/ac/story_ac_001,33,マリン,でも　星は,하지만 별은
+SUB_0303,story/ac/story_ac_001,34,マリン,わたしたちが思うより / ずっとずっと怒っているみたいです,우리가 생각하는 것보다 / 훨씬 더 화가 나 있는 것 같습니다
+SUB_0304,story/ac/story_ac_001,35,マリン,星痕症候群,성흔 증후군
+SUB_0305,story/ac/story_ac_001,36,デンゼル,なあ　マリン？　どうなってる？,저기 마린? 어떻게 돼 가고 있어?
+SUB_0306,story/ac/story_ac_001,37,ティファ,ヒーリンにいるレノから電話あったよ,힐렌에 있는 레노에게서 전화가 왔어
+SUB_0307,story/ac/story_ac_001,38,ティファ,仕事の依頼だって,일을 의뢰한대
+SUB_0308,story/ac/story_ac_001,39,ティファ,クラウド　元気にしてるの？,클라우드 잘 지내고 있어?
+SUB_0309,story/ac/story_ac_001,40,電話の声,メッセージは以上です,메시지는 이상입니다
+SUB_0310,story/ac/story_ac_001,41,ヤズー,なあ　カダージュ　あれが兄さんの街か？,저기 카다쥬 저게 형의 도시야?
+SUB_0311,story/ac/story_ac_001,42,カダージュ,ああ,응
+SUB_0312,story/ac/story_ac_001,43,ヤズー,歓迎してくれると思うか？,우릴 환영해 줄까?
+SUB_0313,story/ac/story_ac_001,44,カダージュ,無理　無理,절대 안 되지
+SUB_0314,story/ac/story_ac_001,45,ロッズ,泣くなよ　ヤズー,울지 마 야주
+SUB_0315,story/ac/story_ac_001,46,ヤズー,母さんも一緒なんだよな？,엄마도 같이 있는 거지?
+SUB_0316,story/ac/story_ac_001,47,カダージュ,どうかな,글쎄
+SUB_0317,story/ac/story_ac_001,48,ヤズー,泣くなよ　ロッズ,울지 마 로즈
+SUB_0318,story/ac/story_ac_001,49,カダージュ,ほら　兄さんだ,자 형이다
+SUB_0319,story/ac/story_ac_001,50,ロッズ,母さんはどこだ？,엄마는 어디 있어?
+SUB_0320,story/ac/story_ac_001,51,ヤズー,兄さんが隠してるんだろ？,형이 숨겼지?
+SUB_0321,story/ac/story_ac_002,1,クラウド,ルーファウスなのか？,루퍼스인가?
+SUB_0322,story/ac/story_ac_002,2,ルーファウス,おまえの力を借してくれ,네 힘을 빌려 줬으면 한다
+SUB_0323,story/ac/story_ac_002,3,ルーファウス,我ら神羅カンパニーは　世界に対して大きな借りがある,우리 신라 컴퍼니는 세계에 큰 빚을 지고 있다
+SUB_0324,story/ac/story_ac_002,4,ルーファウス,世界をこのようなみじめな状態にした責任は / 我々にあると言われても仕方がない,세계를 이런 비참한 상태로 만든 책임은 / 우리에게 있다는 말을 들어도 할 말이 없지
+SUB_0325,story/ac/story_ac_002,5,ルーファウス,よって　この負債はなんとしても返さねばならないのだ,따라서 이 부채는 어떻게든 갚아야 한다
+SUB_0326,story/ac/story_ac_002,6,ルーファウス,その第一歩として / 我々はセフィロスが残した影響の調査を始めた,그 첫걸음으로 / 우리는 세피로스가 남긴 영향의 조사를 시작했다
+SUB_0327,story/ac/story_ac_002,7,ルーファウス,あれから２年,그로부터 2년
+SUB_0328,story/ac/story_ac_002,8,ルーファウス,復興の道を歩み出した世界の　一番の脅威はなんだ？,부흥의 길을 걷기 시작한 세계의 가장 큰 위협이 무엇이지?
+SUB_0329,story/ac/story_ac_002,9,ルーファウス,そう　忌まわしき星痕症候群だ,그래 지긋지긋한 성흔 증후군이다
+SUB_0330,story/ac/story_ac_002,10,ルーファウス,我々はその原因がセフィロスにあると考えている,우리는 그 원인이 세피로스에게 있다고 보고 있다
+SUB_0331,story/ac/story_ac_002,11,クラウド,セフィロスは死んだ,세피로스는 죽었어
+SUB_0332,story/ac/story_ac_002,12,ルーファウス,やつの精神はどうだ？,녀석의 정신은 어떻지?
+SUB_0333,story/ac/story_ac_002,13,ルーファウス,ライフストリームに溶け / しかし拡散することなく星を巡っているとしたら？,라이프 스트림에 녹아 / 그러나 흩어지지 않고 별을 돌고 있다면 어떻겠나?
+SUB_0334,story/ac/story_ac_002,14,ルーファウス,もちろん　これは私の想像だ / しかし　可能性は捨てきれない,물론 이건 내 상상이다 / 하지만 가능성을 버릴 수는 없지
+SUB_0335,story/ac/story_ac_002,15,ルーファウス,真実を知ることが星痕の治療にもつながる,진실을 아는 것이 성흔 치료로도 이어질 것이다
+SUB_0336,story/ac/story_ac_002,16,ルーファウス,そこで我々はセフィロスの痕跡の調査を始めた,그래서 우리는 세피로스의 흔적 조사를 시작했다
+SUB_0337,story/ac/story_ac_002,17,ルーファウス,まずは　覚えているか？,우선 기억하나?
+SUB_0338,story/ac/story_ac_002,18,レノ,北の大空洞だぞ　と,북쪽 대공동이라고， 라고.
+SUB_0339,story/ac/story_ac_002,19,ルーファウス,何があったと思う？,거기서 뭐가 있었을 것 같나?
+SUB_0340,story/ac/story_ac_002,20,ルーファウス,安心しろ　あそこには何もなかった,안심해라 거기엔 아무것도 없었다
+SUB_0341,story/ac/story_ac_002,21,ルーファウス,しかし　予期せぬことがおこった / 奴らが　現れたのだ,하지만 예기치 못한 일이 일어났다 / 녀석들이 나타난 것이다
+SUB_0342,story/ac/story_ac_002,22,ルーファウス,カダージュの一味だ,카다쥬 일당이다
+SUB_0343,story/ac/story_ac_002,23,クラウド,カダージュ,카다쥬
+SUB_0344,story/ac/story_ac_002,24,ルーファウス,奴はおまえも狙ってくるぞ / もう接触があったのではないか？,녀석은 너도 노리고 올 것이다 / 이미 접촉이 있었던 것 아닌가?
+SUB_0345,story/ac/story_ac_002,25,クラウド,俺は関係ない,난 상관없어
+SUB_0346,story/ac/story_ac_002,26,カダージュ,必ず返してもらうからね,반드시 돌려받을 거야
+SUB_0347,story/ac/story_ac_002,27,ルーファウス,いや　おまえも我々同様　セフィロスと深く関わった者,아니 너도 우리와 마찬가지로 세피로스와 깊이 얽힌 자다
+SUB_0348,story/ac/story_ac_002,28,ルーファウス,カダージュの目的が　やがて来るその瞬間の準備だとしたら,카다쥬의 목적이 머지않아 올 그 순간의 준비라면
+SUB_0349,story/ac/story_ac_002,29,ルーファウス,我々ほど邪魔な存在はないだろう,우리만큼 방해되는 존재도 없겠지
+SUB_0350,story/ac/story_ac_002,30,クラウド,準備？,준비?
+SUB_0351,story/ac/story_ac_002,31,ルーファウス,セフィロス――復活,세피로스――부활
+SUB_0352,story/ac/story_ac_002,32,クラウド,話は終わりか？,얘기는 끝났나?
+SUB_0353,story/ac/story_ac_002,33,ルーファウス,では本題にはいる,그럼 본론으로 들어가지
+SUB_0354,story/ac/story_ac_002,34,ルーファウス,カダージュたちに対抗するには　おまえの力が必要なのだ,카다쥬 일당에 맞서려면 네 힘이 필요하다
+SUB_0355,story/ac/story_ac_002,35,ルーファウス,手を組まないか？　元ソルジャー・クラウド,손을 잡지 않겠나? 전 솔저 클라우드
+SUB_0356,story/ac/story_ac_002,36,クラウド,自称な,자칭이지
+SUB_0357,story/ac/story_ac_002,37,レノ,後は　主任とイリーナの捜索だな,남은 건 주임과 이리나의 수색이군
+SUB_0358,story/ac/story_ac_002,38,レノ,他の社員からの情報は？,다른 사원들한테서 정보는?
+SUB_0359,story/ac/story_ac_002,39,ルード,今のところは,지금까지는 없어
+SUB_0360,story/ac/story_ac_002,40,レノ,元社員　思ってたより集まって来てるよな,옛 사원들이 생각보다 많이 모여들고 있네
+SUB_0361,story/ac/story_ac_002,41,レノ,オレ感動したぜ / これなら　やりなおせるぞ　って,나 감동했다고 / 이거라면 다시 시작할 수 있겠어 싶었지
+SUB_0362,story/ac/story_ac_002,42,ルード,償いは　生き残った者の使命だ,속죄는 살아남은 자의 사명이다
+SUB_0363,story/ac/story_ac_002,43,レノ,あれからもう２年 / ん？　まだ　２年か？,벌써 2년 / 응? 아직 2년인가?
+SUB_0364,story/ac/story_ac_002,44,レノ,ありゃ悪夢だった,그건 악몽이었지
+SUB_0365,story/ac/story_ac_002,45,レノ,世界が無くなるところだったんだ / 俺ら神羅のせいでよ,세계가 없어질 뻔했으니까 / 우리 신라 탓에 말이야
+SUB_0366,story/ac/story_ac_002,46,レノ,真面目な話　どんだけ償えばいいんだろうな,진지하게 얼마나 속죄해야 하는 걸까
+SUB_0367,story/ac/story_ac_002,47,レノ,やっぱり　主任がいてくれないとなぁ,역시 주임이 있어 줘야 하는데 말이지
+SUB_0368,story/ac/story_ac_002,48,ルード,イリーナも,이리나도
+SUB_0369,story/ac/story_ac_002,49,レノ,生きててくれよ,살아 있어 줘라
+SUB_0370,story/ac/story_ac_002,50,ルード,だいじょうぶ　ツォンさんも社長と同じ / 一度死にかけた　悪運は強い,괜찮다 청 씨도 사장님과 같다 / 한 번 죽을 뻔했는데도 악운이 강하지
+SUB_0371,story/ac/story_ac_002,51,レノ,だよな～！,그렇지~!
+SUB_0372,story/ac/story_ac_002,52,カダージュ,見つけた,찾았다
+SUB_0373,story/ac/story_ac_003,1,ルーファウス,目的はなんだ？,목적이 뭐지?
+SUB_0374,story/ac/story_ac_003,2,カダージュ,母さんの力が必要なんだよ,엄마의 힘이 필요하거든
+SUB_0375,story/ac/story_ac_003,3,カダージュ,リユニオンには　どうしても,리유니온에는 꼭 필요해
+SUB_0376,story/ac/story_ac_003,4,ルーファウス,リユニオン,리유니온
+SUB_0377,story/ac/story_ac_003,5,カダージュ,母さんの細胞をもらった仲間が一箇所に集まるんだ,엄마의 세포를 받은 동료들이 한곳에 모이는 거야
+SUB_0378,story/ac/story_ac_003,6,カダージュ,そして星に復讐するんだよ,그리고 별에 복수하는 거지
+SUB_0379,story/ac/story_ac_003,7,カダージュ,準備は着々と進んでいるけど,준비는 착착 진행되고 있는데
+SUB_0380,story/ac/story_ac_003,8,カダージュ,ほら　誰かさんが母さんを隠しちゃったからさ,근데 누군가가 엄마를 숨겨 버렸단 말이지
+SUB_0381,story/ac/story_ac_003,9,ルーファウス,準備だと？,준비라고?
+SUB_0382,story/ac/story_ac_003,10,カダージュ,星痕,성흔
+SUB_0383,story/ac/story_ac_003,11,カダージュ,社長もよく知ってるよね,사장님도 잘 알잖아
+SUB_0384,story/ac/story_ac_003,12,カダージュ,ライフストリームの中で / 母さんの遺伝思念ががんばってるおかげなんだ,라이프 스트림 속에서 / 엄마의 유전 사념이 애써 주는 덕분이야
+SUB_0385,story/ac/story_ac_003,13,カダージュ,それなのに　僕たちは / 母さんの居場所すら知らない,그런데도 우린 / 엄마가 어디 있는지조차 몰라
+SUB_0386,story/ac/story_ac_003,14,カダージュ,情けないけど　仕方がないんだよ / 僕たちは思念体だからさ,한심하지만 어쩔 수 없어 / 우린 사념체니까
+SUB_0387,story/ac/story_ac_003,15,カダージュ,母さんを見つけて細胞を分けてもらうまで / 元通りにはなれない,엄마를 찾아 세포를 나눠 받을 때까지 / 원래대로 돌아갈 수 없어
+SUB_0388,story/ac/story_ac_003,16,カダージュ,思念と星痕だけじゃ足りないんだ / 本当のリユニオンにはね,사념과 성흔만으로는 부족해 / 진정한 리유니온에는
+SUB_0389,story/ac/story_ac_003,17,ロッズ,遊ぼうか,놀까?
+SUB_0390,story/ac/story_ac_003,18,ロッズ,そうか　いやか,그렇군 싫은가
+SUB_0391,story/ac/story_ac_003,19,ロッズ,母さんは？,엄마는?
+SUB_0392,story/ac/story_ac_003,20,ロッズ,くせえ,냄새나
+SUB_0393,story/ac/story_ac_003,21,ロッズ,なあ　母さんは？,이봐 엄마는?
+SUB_0394,story/ac/story_ac_003,22,ティファ,誰もいないわよ！,아무도 없어!
+SUB_0395,story/ac/story_ac_003,23,ロッズ,じゃあ　遊ぼう,그럼 놀자
+SUB_0396,story/ac/story_ac_003,24,ロッズ,こりゃ　楽しみだ,이거 기대되는데
+SUB_0397,story/ac/story_ac_004,1,マリン,ティファ！,티파!
+SUB_0398,story/ac/story_ac_004,2,ロッズ,ここじゃねえな,여기가 아니군
+SUB_0399,story/ac/story_ac_004,3,ロッズ,泣いてねえよ,안 울어
+SUB_0400,story/ac/story_ac_004,4,ロッズ,わかった　連れてく,알았어 데려갈게
+SUB_0401,story/ac/story_ac_004,5,ロッズ,続きだ,계속하자
+SUB_0402,story/ac/story_ac_005,1,カダージュ,家族で力を合わせて　星に仕返しするんだ,가족이 힘을 합쳐서 별에 앙갚음하는 거야
+SUB_0403,story/ac/story_ac_005,2,カダージュ,僕に続いて,나를 따라와
+SUB_0404,story/ac/story_ac_005,3,カダージュ,やっぱり来たね,역시 왔구나
+SUB_0405,story/ac/story_ac_005,4,クラウド,子供たちを迎えに来た,아이들을 데리러 왔다
+SUB_0406,story/ac/story_ac_005,5,カダージュ,この人はね　僕たちの兄さんだ　でもね,이 사람은 말이야 우리 형이야 하지만
+SUB_0407,story/ac/story_ac_005,6,カダージュ,残念だけど　裏切り者なんだよ,안타깝게도 배신자야
+SUB_0408,story/ac/story_ac_006,1,マリン,クラウド！,클라우드!
+SUB_0409,story/ac/story_ac_006,2,クラウド,本当に　誰も助けられないな,정말 아무도 구하지 못하는군
+SUB_0410,story/ac/story_ac_006,3,クラウド,ヴィンセント　何が起こってるんだ？,빈센트 무슨 일이 일어나고 있지?
+SUB_0411,story/ac/story_ac_006,4,ヴィンセント,私はここによく来る,나는 여기에 자주 온다
+SUB_0412,story/ac/story_ac_006,5,ヴィンセント,だからカダージュたちのことは見ていた,그래서 카다쥬 일당을 지켜봤다
+SUB_0413,story/ac/story_ac_006,6,ヴィンセント,星痕は　体内に巣食った異物を排除するシステムの / 過剰な働きが原因らしい,성흔은 몸속에 들어온 이물을 배제하는 시스템의 / 과잉 작용이 원인인 듯하다
+SUB_0414,story/ac/story_ac_006,7,ヴィンセント,身体の中にもライフストリームのような流れがあり / それが侵入してきた邪悪な物質と闘うわけだ,몸속에도 라이프 스트림 같은 흐름이 있어 / 그것이 침입해 온 사악한 물질과 싸우는 것이다
+SUB_0415,story/ac/story_ac_006,8,クラウド,邪悪な物質,사악한 물질
+SUB_0416,story/ac/story_ac_006,9,ヴィンセント,セフィロス因子　ジェノバの遺伝思念 / 好きに呼べ,세피로스 인자 제노바의 유전 사념 / 좋을 대로 불러라
+SUB_0417,story/ac/story_ac_006,10,クラウド,カダージュが探している母親というのは,카다쥬가 찾는 어머니라는 건
+SUB_0418,story/ac/story_ac_006,11,ヴィンセント,天が送りし　忌まわしき者　ジェノバ,하늘이 보낸 불길한 자 제노바
+SUB_0419,story/ac/story_ac_006,12,ヴィンセント,その気になれば再びセフィロスを作り出すことができる,마음만 먹으면 다시 세피로스를 만들어 낼 수 있다
+SUB_0420,story/ac/story_ac_006,13,クラウド,マリン！,마린!
+SUB_0421,story/ac/story_ac_006,14,マリン,クラウド！　デンゼルが！　ティファが！,클라우드! 덴젤이! 티파가!
+SUB_0422,story/ac/story_ac_006,15,クラウド,ティファは大丈夫だ,티파는 괜찮아
+SUB_0423,story/ac/story_ac_006,16,マリン,ティファと話したい！,티파랑 얘기하고 싶어!
+SUB_0424,story/ac/story_ac_006,17,クラウド,マリン　もう少し待ってくれ,마린 조금만 더 기다려 줘
+SUB_0425,story/ac/story_ac_006,18,クラウド,これから戦いが始まるはずだ / でも　ただ戦えばいいわけじゃない　わかるよな？,이제 싸움이 시작될 거야 / 하지만 그냥 싸우면 되는 게 아니야 알겠지?
+SUB_0426,story/ac/story_ac_006,19,マリン,わかりません！,몰라요!
+SUB_0427,story/ac/story_ac_006,20,ヴィンセント,クラウド　これは戦いの話か？,클라우드 이건 싸움 얘기인가?
+SUB_0428,story/ac/story_ac_006,21,クラウド,だって　見殺しにしたんだぞ？,하지만 내가 죽게 내버려 뒀잖아?
+SUB_0429,story/ac/story_ac_006,22,エアリス,ホント　ズルズルズルズル！ / ねえ　もう許してあげたら？,정말 질질 끄네! / 있잖아 이제 용서해 주면 어때?
+SUB_0430,story/ac/story_ac_006,23,クラウド,罪って　許されるのか？,죄가 용서받을 수 있어?
+SUB_0431,story/ac/story_ac_006,24,ヴィンセント,試したことはない,시도해 본 적은 없다
+SUB_0432,story/ac/story_ac_006,25,クラウド,試す？,시도?
+SUB_0433,story/ac/story_ac_006,26,クラウド,試す,시도……
+SUB_0434,story/ac/story_ac_006,27,クラウド,マリン　帰るぞ,마린 돌아가자
+SUB_0435,story/ac/story_ac_006,28,クラウド,やってみるよ,해 볼게
+SUB_0436,story/ac/story_ac_006,29,クラウド,結果は連絡する,결과는 연락할게
+SUB_0437,story/ac/story_ac_007,1,ルーファウス,なあ　カダージュ　ひとつ教えてくれ,이봐 카다쥬 하나 가르쳐 다오
+SUB_0438,story/ac/story_ac_007,2,カダージュ,ひとつだけだよ,하나만이야
+SUB_0439,story/ac/story_ac_007,3,ルーファウス,おまえは　ジェノバ細胞を手に入れて / 元通りになると言っていたが,너는 제노바 세포를 손에 넣으면 / 원래대로 돌아간다고 했는데
+SUB_0440,story/ac/story_ac_007,4,ルーファウス,あれはどういう意味だ？,그건 무슨 뜻이지?
+SUB_0441,story/ac/story_ac_007,5,カダージュ,彼が　帰ってくる,그가 돌아와
+SUB_0442,story/ac/story_ac_007,6,ルーファウス,セフィロス,세피로스
+SUB_0443,story/ac/story_ac_007,7,カダージュ,あんたたちがいる限り / 何度でも同じことが起こるのさ,당신들이 있는 한 / 몇 번이고 같은 일이 일어나는 거야
+SUB_0444,story/ac/story_ac_007,8,ルーファウス,星を巡るライフストリーム / 生と死の間を行きつ戻りつ,별을 도는 라이프 스트림 / 삶과 죽음 사이를 오가며
+SUB_0445,story/ac/story_ac_007,9,ルーファウス,その繰り返しこそが命の正体ならば / 歴史が繰り返されるのは必然,그 반복이야말로 생명의 정체라면 / 역사가 되풀이되는 건 필연
+SUB_0446,story/ac/story_ac_007,10,ルーファウス,ジェノバだかセフィロスだか知らないが / 何度でも事を起すがいい,제노바든 세피로스든 알 바 아니지만 / 몇 번이든 일을 벌이려무나
+SUB_0447,story/ac/story_ac_007,11,ルーファウス,我々は命のさだめに従い / その度におまえたちを阻止してみせる,우리는 생명의 정해진 이치에 따라 / 그때마다 너희를 저지해 보이겠다
+SUB_0448,story/ac/story_ac_007,12,カダージュ,社長　それは母さんを横取りした言い訳？,사장님 그건 엄마를 가로챈 변명이야?
+SUB_0449,story/ac/story_ac_007,13,カダージュ,本当は後悔してるんじゃない？,사실은 후회하고 있는 거 아냐?
+SUB_0450,story/ac/story_ac_007,14,ルーファウス,後悔？　私は　楽しくて仕方がない,후회? 나는 즐거워서 견딜 수가 없다
+SUB_0451,story/ac/story_ac_007,15,カダージュ,よかった　じゃあそろそろ　終わりにしようか,잘됐네 그럼 슬슬 끝내 볼까
+SUB_0452,story/ac/story_ac_008,1,バレット,おせえんだよ！,늦잖아!
+SUB_0453,story/ac/story_ac_009,1,バレット,行け　クラウド！,가라 클라우드!
+SUB_0454,story/ac/story_ac_009,2,シド,ほらよ！,자 받아라!
+SUB_0455,story/ac/story_ac_009,3,ケット・シー,はいなー！,알겠슴다~!
+SUB_0456,story/ac/story_ac_009,4,ユフィ,ぬお～,으아~
+SUB_0457,story/ac/story_ac_009,5,ヴィンセント,飛べ！,날아라!
+SUB_0458,story/ac/story_ac_009,6,ティファ,まだまだ！,아직 멀었어!
+SUB_0459,story/ac/story_ac_009,7,エアリス,はい！,자!
+SUB_0460,story/ac/story_ac_010,1,エアリス,行こう　クラウド,가자 클라우드
+SUB_0461,story/ac/story_ac_010,2,カダージュ,僕　やっと母さんに会えたんだ,나 드디어 엄마를 만났어
+SUB_0462,story/ac/story_ac_010,3,クラウド,何が始まるんだ？,뭐가 시작되는 거지?
+SUB_0463,story/ac/story_ac_010,4,カダージュ,母さんが教えてくれるさ,엄마가 가르쳐 줄 거야
+SUB_0464,story/ac/story_ac_010,5,クラウド,思念体は何も知らない　か,사념체는 아무것도 모르는 건가
+SUB_0465,story/ac/story_ac_010,6,カダージュ,どうせ僕は操り人形,어차피 난 꼭두각시
+SUB_0466,story/ac/story_ac_010,7,カダージュ,昔のあんたと,옛날의 당신과
+SUB_0467,story/ac/story_ac_010,8,カダージュ,同じだ,똑같아
+SUB_0468,story/ac/story_ac_010,9,カダージュ,僕のリユニオン,내 리유니온
+SUB_0469,story/ac/story_ac_010,10,カダージュ,見せてあげるよ,보여 줄게
+SUB_0470,story/ac/story_ac_010,11,セフィロス,久しぶりだな　クラウド,오랜만이군 클라우드
+SUB_0471,story/ac/story_ac_010,12,セフィロス,星痕をなくしたのか？,성흔이 사라졌나?
+SUB_0472,story/ac/story_ac_010,13,セフィロス,残念だ,유감이군
+SUB_0473,story/ac/story_ac_010,14,クラウド,いったい　何が望みなんだ？,도대체 뭘 원하는 거지?
+SUB_0474,story/ac/story_ac_010,15,セフィロス,星痕を宿した死者の思念,성흔을 품은 죽은 자들의 사념
+SUB_0475,story/ac/story_ac_010,16,セフィロス,それはライフストリームとともに星を巡り / やがて星を侵食する,그것은 라이프 스트림과 함께 별을 돌며 / 이윽고 별을 침식한다
+SUB_0476,story/ac/story_ac_010,17,セフィロス,私の望みはな　クラウド,내 소원은 말이다 클라우드
+SUB_0477,story/ac/story_ac_010,18,セフィロス,この星を船として宇宙の闇を旅することだ,이 별을 배 삼아 우주의 어둠을 여행하는 것이다
+SUB_0478,story/ac/story_ac_010,19,セフィロス,かつて母がそうしたようにな,일찍이 어머니가 그랬던 것처럼
+SUB_0479,story/ac/story_ac_010,20,セフィロス,やがて我らは新しい星を見いだし / その地で輝ける未来を創造する,머지않아 우리는 새로운 별을 찾아내 / 그곳에서 빛나는 미래를 창조하지
+SUB_0480,story/ac/story_ac_010,21,クラウド,この星はどうなる？,이 별은 어떻게 되지?
+SUB_0481,story/ac/story_ac_010,22,セフィロス,さあ　おまえ次第だな,글쎄 너 하기에 달렸다
+SUB_0482,story/ac/story_ac_011,1,セフィロス,ほう　何がおまえを強くした？,호오 무엇이 너를 강하게 만들었지?
+SUB_0483,story/ac/story_ac_011,2,クラウド,あんたには言いたくないね,당신에게는 말하고 싶지 않아
+SUB_0484,story/ac/story_ac_011,3,セフィロス,おまえへの贈り物を考えていた,너에게 줄 선물을 생각하고 있었다
+SUB_0485,story/ac/story_ac_011,4,セフィロス,絶望を贈ろうか？,절망을 선물할까?
+SUB_0486,story/ac/story_ac_011,5,セフィロス,ひざまずき　許しを請う姿を見せてくれ,무릎 꿇고 용서를 비는 모습을 보여 다오
+SUB_0487,story/ac/story_ac_012,1,セフィロス,おまえの最も大切なものは？,네게 가장 소중한 것은?
+SUB_0488,story/ac/story_ac_012,2,セフィロス,それを奪う喜びをくれないか？,그것을 빼앗는 기쁨을 내게 주지 않겠나?
+SUB_0489,story/ac/story_ac_012,3,ザックス,俺ならまだ諦めないぜ,나라면 아직 포기하지 않아
+SUB_0490,story/ac/story_ac_012,4,ザックス,たとえ絶望的な状況でもな,설령 절망적인 상황이라도 말이야
+SUB_0491,story/ac/story_ac_012,5,ザックス,夢を抱きしめろ,꿈을 끌어안아
+SUB_0492,story/ac/story_ac_012,6,ザックス,そして　どんな時でも / ソルジャーの誇りは手放すな,그리고 어떤 때라도 / 솔저의 자부심은 놓지 마
+SUB_0493,story/ac/story_ac_012,7,ザックス,ま　ソルジャーにはならなかったけど / ハートの問題だ　ハートの,뭐 솔저가 되지는 못했지만 / 마음의 문제야 마음의
+SUB_0494,story/ac/story_ac_012,8,ザックス,もう忘れるなよ,이제 잊지 마
+SUB_0495,story/ac/story_ac_012,9,クラウド,俺がおまえの生きた証だ,내가 네가 살았던 증거야
+SUB_0496,story/ac/story_ac_012,10,クラウド,思い出の中で　じっとしていてくれ,추억 속에 가만히 있어 줘
+SUB_0497,story/ac/story_ac_012,11,セフィロス,私は　思い出にはならないさ,나는 추억 따위는 되지 않는다
+SUB_0498,story/ac/story_ac_012,12,カダージュ,兄さん,형
+SUB_0499,story/ac/story_ac_012,13,エアリス,カダージュ？,카다쥬?
+SUB_0500,story/ac/story_ac_012,14,カダージュ,え？,어?
+SUB_0501,story/ac/story_ac_012,15,エアリス,もう　頑張るの　やめよう？,이제 애쓰는 거 그만하자?
+SUB_0502,story/ac/story_ac_012,16,カダージュ,母さん　なの？,엄마야?
+SUB_0503,story/ac/story_ac_012,17,エアリス,みんなのところ　帰ろう？,다 같이 있는 곳으로 돌아가자?
+SUB_0504,story/ac/story_ac_012,18,エアリス,もう　だいじょうぶ　だね,이제 괜찮지?
+SUB_0505,story/ac/story_ac_012,19,クラウド,うん,응
+SUB_0506,story/ac/story_ac_012,20,クラウド,俺は　一人じゃない,나는 혼자가 아니야
+SUB_0507,story/cc/story_cc_001,2,オペレーター,神羅列車ムカ九三〇弐をウータイ兵が占拠,신라 열차 MK93 II를 우타이군이 점거
+SUB_0508,story/cc/story_cc_001,3,オペレーター,列車はミッドガル八番街方面へ向かっている,열차는 미드가르 8번가 방면으로 향하고 있다
+SUB_0509,story/cc/story_cc_001,4,オペレーター,これより ソルジャーを投入し事態の収拾を図る,지금부터 솔저를 투입해 사태 수습을 도모한다
+SUB_0510,story/cc/story_cc_001,5,オペレーター,――作戦内容に変更なし 時計あわせ / 3･2･1･マーク　ミッションスタート,――작전 내용 변경 없음 시각 맞춰라 / 3･2･1･마크 미션 스타트
+SUB_0511,story/cc/story_cc_001,6,オペレーター,ソルジャーは降下準備よろし,솔저 강하 준비 완료
+SUB_0512,story/cc/story_cc_001,7,アンジール,列車はウータイ兵に占拠されている,열차는 우타이군에게 점거당했다
+SUB_0513,story/cc/story_cc_001,8,アンジール,速やかに排除し列車を奪還せよ,신속히 배제하고 열차를 탈환하라
+SUB_0514,story/cc/story_cc_001,9,ザックス,りょ～～か～い！,알~겠~슴~다~!
+SUB_0515,story/cc/story_cc_001,10,アンジール,まじめにやれ！,진지하게 해!
+SUB_0516,story/cc/story_cc_001,11,アンジール,ザックス,잭스
+SUB_0517,story/cc/story_cc_001,12,アンジール,ザックス　集中！,잭스 집중!
+SUB_0518,story/cc/story_cc_001,13,アンジール,この列車に神羅の兵士は乗っていない / 分かるな？,이 열차에 신라 병사는 타고 있지 않다 / 알겠나?
+SUB_0519,story/cc/story_cc_001,14,ザックス,手がこんでるねぇ,공들였네
+SUB_0520,story/cc/story_cc_001,15,ザックス,いらっしゃいませー！,어서 오세요~!
+SUB_0521,story/cc/story_cc_001,16,ザックス,ソルジャー・クラス2ND　ザックス参上！,솔저 클래스 세컨드 잭스 등장!
+SUB_0522,story/cc/story_cc_001,17,オペレーター,列車識別ナンバー　ムカ九三式○弐を / 壱番魔晄炉付近の壱番街ステーションへ誘導完了,열차 식별 번호 MK93 II를 / 1번 마황로 부근 1번가 역으로 유도 완료
+SUB_0523,story/cc/story_cc_001,18,オペレーター,作戦を第2フェーズへと移行し 監視権限をランク――,작전을 제2단계로 이행하고 감시 권한을 랭크――
+SUB_0524,story/cc/story_cc_002,1,ジェネシス,<i>『深淵のなぞ　それは女神の贈り物 / 　われらは求め　飛びたった』</i>,<i>『심연의 수수께끼 그것은 여신의 선물 / 우리는 구하여 날아올랐네』</i>
+SUB_0525,story/cc/story_cc_002,2,ジェネシス,<i>『彷徨いつづける心の水面に / 　かすかなさざなみを立てて』</i>,<i>『방황을 계속하는 마음의 수면에 / 희미한 잔물결을 일으키며』</i>
+SUB_0526,story/cc/story_cc_002,3,セフィロス,『LOVELESS』第１章,『LOVELESS』 제1장
+SUB_0527,story/cc/story_cc_002,4,ジェネシス,詳しいな,잘 아는군
+SUB_0528,story/cc/story_cc_002,5,セフィロス,毎日聞かされれば　いやでも覚える,매일 듣게 되면 싫어도 외우게 되지
+SUB_0529,story/cc/story_cc_002,6,アンジール,へらへらして剣をふるなよ,실실거리며 검을 휘두르지 마라
+SUB_0530,story/cc/story_cc_002,7,ジェネシス,どっちがだ,누가 할 소리를
+SUB_0531,story/cc/story_cc_002,8,セフィロス,さあ　おもちゃの剣は片づけろ,자 장난감 검은 치워라
+SUB_0532,story/cc/story_cc_002,9,アンジール,さすがはセフィロス　か,역시 세피로스로군
+SUB_0533,story/cc/story_cc_002,10,ジェネシス,アンジール　さがってくれ / セフィロスと勝負がしたい,앤질 물러나 줘 / 세피로스와 승부하고 싶어
+SUB_0534,story/cc/story_cc_002,11,アンジール,ジェネシス,제네시스
+SUB_0535,story/cc/story_cc_002,12,ジェネシス,俺も英雄になるんだ,나도 영웅이 될 거야
+SUB_0536,story/cc/story_cc_002,13,セフィロス,いいだろう,좋다
+SUB_0537,story/cc/story_cc_002,14,ジェネシス,その余裕　いつまで持つかな？,그 여유 언제까지 갈까?
+SUB_0538,story/cc/story_cc_002,15,アンジール,やめろ！　ビルを破壊する気か!?,그만둬! 빌딩을 부술 셈이냐!?
+SUB_0539,story/cc/story_cc_002,16,ジェネシス,英雄になりたいだけだ,영웅이 되고 싶을 뿐이야
+SUB_0540,story/cc/story_cc_002,17,アンジール,そこまでだ,거기까지다
+SUB_0541,story/cc/story_cc_002,18,セフィロス,アンジール,앤질
+SUB_0542,story/cc/story_cc_002,19,ジェネシス,じゃまだ,방해야
+SUB_0543,story/cc/story_cc_002,20,アンジール,ジェネシス!!,제네시스!!
+SUB_0544,story/cc/story_cc_002,21,ジェネシス,かすり傷だ,긁힌 상처야
+SUB_0545,story/cc/story_cc_002,22,ジェネシス,放っておいてもすぐ治る,내버려 둬도 금방 낫는다
+SUB_0546,story/cc/story_cc_002,23,ジェネシス,<i>『約束のない明日であろうと / 　君の立つ場所に　必ず舞い戻ろう』</i>,<i>『약속 없는 내일이라 해도 / 그대가 서 있는 곳으로 반드시 돌아가리』</i>
+SUB_0547,story/cc/story_cc_003,1,アンジール,それでもソルジャーか,그래도 솔저냐
+SUB_0548,story/cc/story_cc_003,2,アンジール,そんな情けないソルジャーはいらない,그렇게 한심한 솔저는 필요 없다
+SUB_0549,story/cc/story_cc_003,3,ザックス,アンジール！,앤질!
+SUB_0550,story/cc/story_cc_003,4,ザックス,待ってくれ！,기다려 줘!
+SUB_0551,story/cc/story_cc_003,5,ザックス,その翼――,그 날개――
+SUB_0552,story/cc/story_cc_003,6,ザックス,俺にもくれよ,나에게도 줘
+SUB_0553,story/cc/story_cc_003,7,ザックス,クラウド,클라우드
+SUB_0554,story/cc/story_cc_005,1,？？？,ボク達を出すなんて / よほど重要な任務なんでしょうね,우리를 내보내다니 / 꽤 중요한 임무인가 보군요
+SUB_0555,story/cc/story_cc_005,2,？？？,我らの兄となる存在らしい――,우리의 형이 될 존재라고 한다――
+SUB_0556,story/cc/story_cc_005,3,？？？,そうですか,그렇습니까
+SUB_0557,story/cc/story_cc_005,4,？？？,ただ　彼は――,다만 그는――
+SUB_0558,story/cc/story_cc_005,5,？？？,果たして受け入れるのか――,과연 받아들일까――
+SUB_0559,story/cc/story_cc_005,6,ジェネシス,<i>『約束のない明日であろうと / 君の立つ場所に必ず舞い戻ろう』</i>,<i>『약속 없는 내일이라 해도 / 그대가 서 있는 곳으로 반드시 돌아가리』</i>
+SUB_0560,story/cc/story_cc_005,7,ジェネシス,<i>『星の希望の雫となりて / 地の果て　空のかなた　はるかなる水面』</i>,<i>『별의 희망의 이슬이 되어 / 땅끝 하늘 너머 아득한 물가』</i>
+SUB_0561,story/cc/story_cc_005,8,ジェネシス,<i>『ひそかなる牲となろう』</i>,<i>『남몰래 제물이 되리라』</i>
+SUB_0562,story/cc/story_cc_006,1,,「もしも～し！」 / 「だいじょうぶ」,<i>여보세요~!</i> / <i>괜찮아</i>
+SUB_0563,story/cc/story_cc_006,2,,<size=26pix>「あたり！　聞く？」 / 「この空ならこわくない」 / 「お仕事？」</size>,<size=26pix><i>맞았어! 들어 볼래?</i> / <i>이런 하늘이라면 무섭지 않아</i> / <i>일 얘기?</i></size>
+SUB_0564,story/cc/story_cc_006,3,,「また　会えるよね？」,<i>또 만날 수 있지?</i>
+SUB_0565,story/cc/story_cc_006,4,エアリス,待ってる,기다릴게
+SUB_0566,story/cc/story_cc_006,5,クラウド,ザックス,잭스
+SUB_0567,story/cc/story_cc_006,6,ザックス,俺のぶんまで――,내 몫까지――
+SUB_0568,story/cc/story_cc_006,7,クラウド,あんたのぶん？,당신 몫?
+SUB_0569,story/cc/story_cc_006,8,ザックス,そうだ　おまえが――,그래 네가――
+SUB_0570,story/cc/story_cc_006,9,クラウド,おまえが？,내가?
+SUB_0571,story/cc/story_cc_006,10,ザックス,生きる,살아가는 거야
+SUB_0572,story/cc/story_cc_006,11,ザックス,おまえが――,네가――
+SUB_0573,story/cc/story_cc_006,12,ザックス,俺の生きた証,내가 살았던 증거야
+SUB_0574,story/cc/story_cc_006,13,ザックス,俺の誇りや夢,내 자부심과 꿈
+SUB_0575,story/cc/story_cc_006,14,ザックス,全部やる,전부 줄게
+SUB_0576,story/cc/story_cc_006,15,クラウド,俺が　おまえの生きた証,내가 당신이 살았던 증거
+SUB_0577,story/cc/story_cc_006,16,ザックス,夢を持て,꿈을 가져
+SUB_0578,story/cc/story_cc_006,17,ザックス,英雄になりたければ――,영웅이 되고 싶다면――
+SUB_0579,story/cc/story_cc_006,18,ザックス,夢を持つんだ,꿈을 가지는 거야
+SUB_0580,story/cc/story_cc_006,19,クラウド,ありがとう,고마워
+SUB_0581,story/cc/story_cc_006,20,クラウド,忘れない,잊지 않을게
+SUB_0582,story/cc/story_cc_006,21,クラウド,おやすみ――,잘 자――
+SUB_0583,story/cc/story_cc_006,22,クラウド,ザックス,잭스
+SUB_0584,story/cc/story_cc_006,23,ザックス,あの子――,그 아이――
+SUB_0585,story/cc/story_cc_006,24,ザックス,当たり前の空を　怖いと言ってたんだ,평범한 하늘을 무섭다고 했었지
+SUB_0586,story/cc/story_cc_006,25,ザックス,やっぱり　気持ちよさそうだな,역시 기분 좋아 보이는데
+SUB_0587,story/cc/story_cc_006,26,ザックス,その翼――,그 날개――
+SUB_0588,story/cc/story_cc_006,27,ザックス,俺にもくれよ,나에게도 줘
+SUB_0589,story/cc/story_cc_006,28,ザックス,なんだか　気持ちいいな,왠지 기분이 좋네
+SUB_0590,story/cc/story_cc_006,29,ザックス,エアリスにあったら　よろしくな,에어리스를 만나면 안부 전해 줘
+SUB_0591,story/cc/story_cc_006,30,ザックス,なぁ――,저기――
+SUB_0592,story/cc/story_cc_006,31,ザックス,俺　英雄になれたかな,나 영웅이 될 수 있었을까
+SUB_0593,story/cc/story_cc_006,32,クラウド,俺はクラウド,나는 클라우드
+SUB_0594,story/cc/story_cc_006,33,クラウド,ソルジャー　クラス1ST,솔저 클래스 퍼스트
+SUB_0595,story/cc/story_cc_501,9,ザックス,まだいやがったか！,아직 있었냐!
+SUB_0596,story/cc/story_cc_501,10,ザックス,急いでるんだって！,급하다고!
+SUB_0597,story/cc/story_cc_501,11,ザックス,マズった――,큰일 났다――
+SUB_0598,story/cc/story_cc_502,1,ザックス,アンジール……,앤질……
+SUB_0599,story/cc/story_cc_503,1,アンジール,俺はモンスターになってしまった,나는 괴물이 되어 버렸다
+SUB_0600,story/cc/story_cc_503,2,アンジール,モンスターの目的など / 復讐か世界征服くらいしか思いつかん,괴물의 목적 따위 / 복수나 세계 정복 정도밖에 떠오르지 않는다
+SUB_0601,story/cc/story_cc_503,3,ザックス,ちがう―― / 翼はモンスターの証じゃない,아니야―― / 날개는 괴물의 증거가 아니야
+SUB_0602,story/cc/story_cc_503,4,アンジール,では　これはなんだ？,그럼 이건 뭐지?
+SUB_0603,story/cc/story_cc_503,5,ザックス,天使の翼,천사의 날개
+SUB_0604,story/cc/story_cc_503,6,アンジール,なるほど,그렇군
+SUB_0605,story/cc/story_cc_503,7,アンジール,ならば天使は　どんな目的を持てばいいんだ？ / 俺はどんな夢を見ればいいんだ!?,그렇다면 천사는 어떤 목적을 가져야 하지? / 나는 어떤 꿈을 꾸어야 하는 거냐!?
+SUB_0606,story/cc/story_cc_503,8,ザックス,アンジール――,앤질――
+SUB_0607,story/cc/story_cc_503,9,アンジール,天使の夢はひとつだけ,천사의 꿈은 단 하나
+SUB_0608,story/cc/story_cc_503,10,ザックス,教えてくれ,가르쳐 줘
+SUB_0609,story/cc/story_cc_503,11,アンジール,人間になりたい,인간이 되고 싶다
+SUB_0610,story/cc/story_cc_503,12,アンジール,戦え！,싸워라!
+SUB_0611,story/dc/story_dc_001,1,ユフィ,急いで急いで！,서둘러 서둘러!
+SUB_0612,story/dc/story_dc_001,2,ユフィ,でも　ケガ人は大事にね！,하지만 부상자는 소중히 다뤄!
+SUB_0613,story/dc/story_dc_001,3,ユフィ,状況報告！,상황 보고!
+SUB_0614,story/dc/story_dc_001,4,救急隊員,すべて避難完了です / 負傷者も全員回収しました,전원 대피 완료했습니다 / 부상자도 전부 회수했습니다
+SUB_0615,story/dc/story_dc_001,5,ユフィ,おっけい！　てっしゅーー！,오케이! 철수~!
+SUB_0616,story/dc/story_dc_001,6,ユフィ,ヘリが安全区域に出るまで　まだまだ気を緩めないで,헬기가 안전 구역을 벗어날 때까지 방심하지 마
+SUB_0617,story/dc/story_dc_001,7,ユフィ,こっちは終わったよ / そっちどう!?,이쪽은 끝났어 / 그쪽은 어때!?
+SUB_0618,story/dc/story_dc_001,8,ヴィンセント,終了だ,끝났다
+SUB_0619,story/dc/story_dc_001,9,ヴィンセント,が　ユフィ / 魔晄キャノンのほうを見てくれ,그런데 유피 / 마황 캐논 쪽을 봐 줘
+SUB_0620,story/dc/story_dc_001,10,ユフィ,そこはもう　とっくに,거긴 벌써 한참 전에
+SUB_0621,story/dc/story_dc_001,11,ユフィ,あ　あれ？,어 어라?
+SUB_0622,story/dc/story_dc_001,12,ヴィンセント,やはりな,역시나
+SUB_0623,story/dc/story_dc_001,13,ユフィ,ま　待って待って　おかしいって,자 잠깐만 이상하잖아
+SUB_0624,story/dc/story_dc_001,14,ユフィ,そんなはずない,그럴 리 없어
+SUB_0625,story/dc/story_dc_001,15,ユフィ,この状況であそこに人がいるはずないよ！,이 상황에서 저기에 사람이 있을 리 없어!
+SUB_0626,story/dc/story_dc_001,16,ヴィンセント,ユフィ　先にクラウド達の所へもどれ,유피 먼저 클라우드 일행에게 돌아가라
+SUB_0627,story/dc/story_dc_001,17,ヴィンセント,私はまだ　やることがありそうだ,나는 아직 할 일이 있는 모양이다
+SUB_0628,story/dc/story_dc_001,18,ユフィ,ちょ　ちょっと！,자 잠깐!
+SUB_0629,story/dc/story_dc_001,19,ユフィ,ヴィンセントぉ,빈센트~
+SUB_0630,story/dc/story_dc_001,20,ユフィ,なんかやばそうだよ　戻ってきてよーー！,뭔가 위험할 것 같아 돌아와~!
+SUB_0631,story/dc/story_dc_001,21,ユフィ,ヴィンセントぉぉーーー！,빈센트~~~!
+SUB_0632,story/dc/story_dc_001,22,ユフィ,うぇぇーーー,우에에에~
+SUB_0633,story/dc/story_dc_001,23,,――３年後――,――3년 후――
+SUB_0634,story/dc/story_dc_001,24,ヴィンセント,また,또
+SUB_0635,story/dc/story_dc_001,25,ヴィンセント,また会えた,또 만났군
+SUB_0636,story/dc/story_dc_001,26,ヴィンセント,ルクレツィア,루크레치아
+SUB_0637,story/dc/story_dc_001,27,ルクレツィア,ごめんなさい,미안해요
+SUB_0638,story/dc/story_dc_001,28,ヴィンセント,なぜ？,왜?
+SUB_0639,story/dc/story_dc_001,29,ヴィンセント,謝るのは　私だ,사과해야 할 쪽은 나다
+SUB_0640,story/dc/story_dc_001,30,,『リーブがカームで開かれる復興祭に / ヴィンセントを誘うメール』,『리브가 캄에서 열리는 부흥제에 / 빈센트를 초대하는 메일』
+SUB_0641,story/dc/story_dc_001,31,キャスター,彼らの行方は　いまだわかりません,그들의 행방은 아직도 알 수 없습니다
+SUB_0642,story/dc/story_dc_001,32,キャスター,当番組スタッフが　ミッドガルで消息を絶ち / ３週間が経ちました,본 프로그램 스태프가 미드가르에서 소식이 끊긴 지 / 3주가 지났습니다
+SUB_0643,story/dc/story_dc_001,33,キャスター,いったい何が起こったのか？,도대체 무슨 일이 일어난 걸까요?
+SUB_0644,story/dc/story_dc_001,34,キャスター,本日は　彼らが最後に送信してきた / 映像をご覧ください,오늘은 그들이 마지막으로 송신해 온 / 영상을 보시겠습니다
+SUB_0645,story/dc/story_dc_001,35,,『行方不明から３週間』 / 『消えた38人のスタッフ』『真実の映像』,『실종 3주째』 / 『사라진 38명의 스태프』『진실의 영상』
+SUB_0646,story/dc/story_dc_001,36,リポーター,３年間　開かれなかった扉 / それが今　開かれようとしています,3년간 열리지 않았던 문이 / 그것이 지금 열리려 하고 있습니다
+SUB_0647,story/dc/story_dc_001,37,,『神羅ビル地下にある謎の場所からの映像』,『신라 빌딩 지하의 수수께끼의 장소에서 보낸 영상』
+SUB_0648,story/dc/story_dc_001,38,リポーター,ここは　今まで記録になかった場所 / 神羅ビル地下深くにある謎の施設です,이곳은 지금까지 기록에 없던 장소 / 신라 빌딩 깊숙한 지하에 있는 수수께끼의 시설입니다
+SUB_0649,story/dc/story_dc_001,39,リポーター,先ほど手に入れた情報によりますと / ここに数万人の人間が移送された形跡があり,방금 입수한 정보에 따르면 / 이곳에 수만 명의 인간이 이송된 흔적이 있으며
+SUB_0650,story/dc/story_dc_001,40,リポーター,神羅が人体実験をおこなっていたという噂の / 原点といったことも　考えられます,신라가 인체 실험을 했다는 소문의 / 원점일 가능성도 생각할 수 있습니다
+SUB_0651,story/dc/story_dc_001,41,リポーター,今回　この調査にあたり / 当テレビ局スタッフとボランティア団体による――,이번 조사에 있어 / 본 방송국 스태프와 자원봉사 단체에 의한――
+SUB_0652,story/dc/story_dc_001,42,リポーター,あれはなんでしょう!?,저건 뭘까요!?
+SUB_0653,story/dc/story_dc_001,43,ヴィンセント,なんだ　これは？,뭐지 이건?
+SUB_0654,story/dc/story_dc_001,44,？？？,見つけた,찾았다
+SUB_0655,story/dc/story_dc_003,1,ロッソ,死になさい！,죽어라!
+SUB_0656,story/dc/story_dc_004,1,ケット・シー,な!?,뭐!?
+SUB_0657,story/dc/story_dc_004,2,ケット・シー,な　なんちゅうこと！,이 이게 무슨 일이야!
+SUB_0658,story/dc/story_dc_004,3,ケット・シー,な　なんや！ / 何か生まれるっちゅうんか？,뭐 뭐야! / 뭔가 태어난다는 거야?
+SUB_0659,story/dc/story_dc_004,4,？？？,命を導くもの,생명을 인도하는 것
+SUB_0660,story/dc/story_dc_004,5,？？？,兄さんの――,형의――
+SUB_0661,story/dc/story_dc_004,6,？？？,オメガ,오메가
+SUB_0662,story/dc/story_dc_004,7,ケット・シー,漆黒の闇　ネロ,칠흑의 어둠 네로
+SUB_0663,story/dc/story_dc_006,1,ヴィンセント,シャルア！,샬루아!
+SUB_0664,story/dc/story_dc_006,2,シェルク,このシールドマテリアは――,이 실드 마테리아는――
+SUB_0665,story/dc/story_dc_006,3,シェルク,あなたの持つ防御結界と / 同程度の強度があります,당신이 가진 방어 결계와 / 같은 정도의 강도가 있습니다
+SUB_0666,story/dc/story_dc_007,1,ユフィ,うわ～～！,우와~~!
+SUB_0667,story/dc/story_dc_007,2,シド,おら！　何ボサッとしてんだ！,어이! 뭘 멍하니 서 있어!
+SUB_0668,story/dc/story_dc_007,3,シド,さっさと残りの戦力を集めろ!!,어서 남은 전력을 모아라!!
+SUB_0669,story/dc/story_dc_007,4,シド,ミッドガルにカチコムぞぉ!!,미드가르에 쳐들어간다아!!
+SUB_0670,story/dc/story_dc_008,1,シド,宇宙　かよ,우주냐
+SUB_0671,story/dc/story_dc_008,2,ユフィ,なに？　なに？,뭐야? 뭐야?
+SUB_0672,story/dc/story_dc_008,3,,人の命が星に還るように,사람의 생명이 별로 돌아가듯
+SUB_0673,story/dc/story_dc_008,4,,星は,별은
+SUB_0674,story/dc/story_dc_008,5,,宇宙へと　還る,우주로 돌아간다
+SUB_0675,story/dc/story_dc_008,6,,形あるものには,형태 있는 것에는
+SUB_0676,story/dc/story_dc_008,7,,いつしか　終わりが訪れる,언젠가 끝이 찾아온다
+SUB_0677,story/dc/story_dc_008,8,,星も　その例外ではない,별도 그 예외가 아니다
+SUB_0678,story/dc/story_dc_008,9,,星は　その命が尽きる前に,별은 그 생명이 다하기 전에
+SUB_0679,story/dc/story_dc_008,10,,清き命の流れ,맑은 생명의 흐름
+SUB_0680,story/dc/story_dc_008,11,,ライフストリームをひとつにする,라이프 스트림을 하나로 만든다
+SUB_0681,story/dc/story_dc_008,12,,それがオメガ　そのためのオメガ,그것이 오메가 그것을 위한 오메가
+SUB_0682,story/dc/story_dc_008,13,,すべての命を集める究極の生命,모든 생명을 모으는 궁극의 생명
+SUB_0683,story/dc/story_dc_008,14,,そして　命を集めしオメガは,그리고 생명을 모은 오메가는
+SUB_0684,story/dc/story_dc_008,15,,終わりを始まりへと導くため,끝을 시작으로 이끌기 위해
+SUB_0685,story/dc/story_dc_008,16,,星の海へと飛び去る,별의 바다로 날아간다
+SUB_0686,story/dc/story_dc_008,17,,オメガは命を宇宙へと還すための箱船,오메가는 생명을 우주로 돌려보내기 위한 방주
+SUB_0687,story/dc/story_dc_008,18,,そして,그리고
+SUB_0688,story/dc/story_dc_008,19,,すべての命がなくなった星は,모든 생명이 사라진 별은
+SUB_0689,story/dc/story_dc_008,20,,やがて静かな,이윽고 고요한
+SUB_0690,story/dc/story_dc_008,21,,死を迎える,죽음을 맞이한다
+SUB_0691,story/dc/story_dc_009,1,ティファ,見えてきたわ,보이기 시작했어
+SUB_0692,story/dc/story_dc_009,2,クラウド,行くぞ　フェンリル,가자 펜리르
+SUB_0693,story/dc/story_dc_009,3,バレット,行くぜぇー！,가자고~!
+SUB_0694,story/dc/story_dc_009,4,ティファ,はい！,응!
+SUB_0695,story/dc/story_dc_010,1,シド,んじゃあ,자 그럼
+SUB_0696,story/dc/story_dc_010,2,シド,行くぞ!!,가자!!
+SUB_0697,story/dc/story_dc_010,3,,ハッチオープン　先発隊降下準備,해치 오픈 선발대 강하 준비
+SUB_0698,story/dc/story_dc_010,4,ユフィ,おっさきぃー！,먼저 간다~!
+SUB_0699,story/dc/story_dc_010,5,ユフィ,いっくぞぉー！,간다~!
+SUB_0700,story/dc/story_dc_010,6,シェルク,先発隊降下　第２陣　降下準備,선발대 강하 제2진 강하 준비
+SUB_0701,story/dc/story_dc_010,7,ティファ,バレット！,바레트!
+SUB_0702,story/dc/story_dc_010,8,バレット,おう!!,그래!!
+SUB_0703,story/dc/story_dc_010,9,シェルク,No.9沈黙　シエラ号の損傷は軽微,No.9 침묵 시에라호의 손상은 경미
+SUB_0704,story/dc/story_dc_010,10,シド,ちくしょー！,젠장!
+SUB_0705,story/dc/story_dc_010,11,シド,1000倍にして返してやるぜ！,1000배로 갚아 주마!
+SUB_0706,story/dc/story_dc_012,1,ヴィンセント,ぐっ　うあぁーーーーーーー！,크윽 우아아아아아!
+SUB_0707,story/dc/story_dc_012,2,,だめ　それ以上カオスになっては,안 돼 더 이상 카오스가 되어서는
+SUB_0708,story/dc/story_dc_012,3,,あなたは　この闇に捕らわれないはず / 同じ闇より　生まれし命を持つから,너는 이 어둠에 사로잡히지 않을 터 / 같은 어둠에서 태어난 생명을 가졌으니까
+SUB_0709,story/dc/story_dc_012,4,,心を　細く　落ちつけて,마음을 가늘게 가라앉혀
+SUB_0710,story/dc/story_dc_013,1,ルクレツィア,ここが　そうなんですね？,여기가 그곳이죠?
+SUB_0711,story/dc/story_dc_013,2,グリモア,あぁ　この奥こそ / カオスが生まれる場所にちがいない,그래 이 안쪽이야말로 / 카오스가 태어나는 곳임에 틀림없다
+SUB_0712,story/dc/story_dc_013,3,グリモア,あ　おい！,아 이봐!
+SUB_0713,story/dc/story_dc_013,4,ルクレツィア,早く！　グリモア博士！,빨리요! 그리모어 박사님!
+SUB_0714,story/dc/story_dc_013,5,グリモア,泉は逃げないよ,샘이 도망가진 않아
+SUB_0715,story/dc/story_dc_013,6,グリモア,少し　急ぎすぎてるんじゃないか？,좀 너무 서두르는 것 아닌가?
+SUB_0716,story/dc/story_dc_013,7,ルクレツィア,急ぎますよ,서둘러야죠
+SUB_0717,story/dc/story_dc_013,8,ルクレツィア,私の論文を妄想だなんて言ってる奴らを / 見返さなきゃならないんですから,제 논문을 망상이라고 말하는 사람들을 / 보란 듯이 만회해야 하니까요
+SUB_0718,story/dc/story_dc_013,9,グリモア,急いては事を仕損じると言うがね,급할수록 돌아가라고 하지만 말이야
+SUB_0719,story/dc/story_dc_013,10,ルクレツィア,え？,네?
+SUB_0720,story/dc/story_dc_013,11,グリモア,あぶない！,위험해!
+SUB_0721,story/dc/story_dc_013,12,ルクレツィア,大丈夫ですか!?,괜찮으세요!?
+SUB_0722,story/dc/story_dc_013,13,グリモア,あ　あぁ　大丈夫だ,아 그래 괜찮다
+SUB_0723,story/dc/story_dc_013,14,グリモア,大丈夫,괜찮아
+SUB_0724,story/dc/story_dc_013,15,ルクレツィア,グリモア博士！,그리모어 박사님!
+SUB_0725,story/dc/story_dc_013,16,グリモア,息子に　ヴィンセントに / すまないと,아들에게 빈센트에게 / 미안하다고
+SUB_0726,story/dc/story_dc_013,17,ルクレツィア,ダメです！ / しっかりしてください！,안 돼요! / 정신 차리세요!
+SUB_0727,story/dc/story_dc_013,18,グリモア,じゃあ　ボクは / 先に　星へ　還るよ,그럼 나는 / 먼저 별로 돌아가겠네
+SUB_0728,story/dc/story_dc_013,19,ルクレツィア,いやぁーー!!,싫어~~!!
+SUB_0729,story/dc/story_dc_013,20,ルクレツィア,いや！　いや！　なんで？ / なんで　消えちゃうの？　なんで　あなたが,싫어! 싫어! 왜? / 왜 사라지는 거야? 왜 당신이
+SUB_0730,story/dc/story_dc_013,21,シェルク,大丈夫 / 星に　還っただけだから,괜찮아 / 별로 돌아갔을 뿐이니까
+SUB_0731,story/dc/story_dc_014,1,シェルク,終わり　ですかね,끝인가 보네요
+SUB_0732,story/dc/story_dc_014,2,シェルク,え？,어?
+SUB_0733,story/dc/story_dc_014,3,ヴィンセント,返しに来た,돌려주러 왔다
+SUB_0734,story/dc/story_dc_014,4,ヴィンセント,こんな居心地の悪い場所で / 話しこむこともないだろう,이런 불편한 곳에서 / 이야기를 나눌 필요도 없겠지
+SUB_0735,story/dc/story_dc_014,5,ヴィンセント,出るぞ,나가자
+SUB_0736,story/dc/story_dc_014,6,シェルク,はい,네
+SUB_0737,story/dc/story_dc_016,1,ネロ,兄さん,형
+SUB_0738,story/dc/story_dc_016,2,ネロ,兄さん　やっと　やっと,형 드디어 드디어
+SUB_0739,story/dc/story_dc_016,3,ヴァイス,ふっ　ふはははは！ / くははははははははははは！,후 후하하하하! / 크하하하하하하하하하하!
+SUB_0740,story/dc/story_dc_016,4,ネロ,あぁ　兄さん　ボクだけの / やっと　会えた　兄さん,아아 형 나만의 / 드디어 만났어 형
+SUB_0741,story/dc/story_dc_016,5,ネロ,うっ？,윽?
+SUB_0742,story/dc/story_dc_016,6,ネロ,に　兄さん？,혀 형?
+SUB_0743,story/dc/story_dc_016,7,ヴァイス,おまえは用済みだ,너는 쓸모가 다했다
+SUB_0744,story/dc/story_dc_018,1,シェルク,もう　少し,조금 더
+SUB_0745,story/dc/story_dc_018,2,ルクレツィア,これを――,이걸――
+SUB_0746,story/dc/story_dc_018,3,ルクレツィア,受け取って,받아 줘
+SUB_0747,story/dc/story_dc_018,4,ルクレツィア,ヴィンセント,빈센트
+SUB_0748,story/dc/story_dc_019,1,ルクレツィア,風　気持ちいいよね？,바람 기분 좋지?
+SUB_0749,story/dc/story_dc_019,2,ルクレツィア,ここも　今はないんだよね,여기도 지금은 없는 거지?
+SUB_0750,story/dc/story_dc_019,3,ルクレツィア,そうやって,그렇게
+SUB_0751,story/dc/story_dc_019,4,ルクレツィア,なくなっていくモノは多いけど,사라져 가는 것은 많지만
+SUB_0752,story/dc/story_dc_019,5,ルクレツィア,失くしちゃいけないものも / いっぱいあるんだよ　ね,잃어버려서는 안 되는 것도 / 많이 있어 그렇지
+SUB_0753,story/dc/story_dc_019,6,ルクレツィア,私は,나는
+SUB_0754,story/dc/story_dc_019,7,ルクレツィア,あなたに生きてほしかったんだ,당신이 살아 주길 바랐어
+SUB_0755,story/dc/story_dc_019,8,ルクレツィア,自分の気持ちに気づいてしまったから,내 마음을 깨달아 버렸으니까
+SUB_0756,story/dc/story_dc_019,9,ルクレツィア,まぁ　どうでもいいんですけど,뭐 상관없지만요
+SUB_0757,story/dc/story_dc_019,10,ルクレツィア,ふふ,후후
+SUB_0758,story/dc/story_dc_019,11,ルクレツィア,でも,하지만
+SUB_0759,story/dc/story_dc_019,12,ルクレツィア,こんなんじゃ　ちがうよね？,이래서는 아니지?
+SUB_0760,story/dc/story_dc_019,13,ルクレツィア,ごめんね / 私　失敗ばっかだね,미안해 / 나 실패만 하네
+SUB_0761,story/dc/story_dc_019,14,ルクレツィア,なんか　いっぱい苦しめちゃったね,많이 힘들게 했었네
+SUB_0762,story/dc/story_dc_019,15,ルクレツィア,あ～あ　何　やってんだか　だよね,아~ 나 뭘 한 건지 몰라
+SUB_0763,story/dc/story_dc_019,16,ルクレツィア,ごめんね,미안해
+SUB_0764,story/dc/story_dc_019,17,ルクレツィア,あなたが生きていて,당신이 살아 있어서
+SUB_0765,story/dc/story_dc_019,18,ルクレツィア,よかった,다행이야
+SUB_0766,story/dc/story_dc_019,19,ヴィンセント,ルクレツィア!!,루크레치아!!
+SUB_0767,story/dc/story_dc_021,1,クラウド,待たせたな,기다렸지
+SUB_0768,story/dc/story_dc_021,2,ティファ,こっちも　ぜんぶ片づいたわ,이쪽도 전부 정리됐어
+SUB_0769,story/dc/story_dc_021,3,バレット,うおぉぉおおぉぉー！,우오오오오오!
+SUB_0770,story/dc/story_dc_021,4,バレット,遠慮せずにブッ倒しちまえ！,사양 말고 쓰러뜨려 버려!
+SUB_0771,story/dc/story_dc_021,5,リーブ,点火,점화
+SUB_0772,story/dc/story_dc_021,6,ユフィ,おっしゃー!!,좋았어!!
+SUB_0773,story/dc/story_dc_021,7,リーブ,間に合いましたかね,시간에 맞았으려나요
+SUB_0774,story/dc/story_dc_021,8,シェルク,いつから私は　こんなお節介になったんでしょうね,내가 언제부터 이렇게 참견쟁이가 된 걸까요
+SUB_0775,story/dc/story_dc_021,9,シェルク,あとは任せました,나머지는 맡길게요
+SUB_0776,story/dc/story_dc_021,10,,ヴィンセント!!,빈센트!!
+SUB_0777,story/dc/story_dc_021,11,ヴィンセント,ふっ　仕方がない,후 어쩔 수 없군
+SUB_0778,story/dc/story_dc_021,12,ヴィンセント,世界を,세계를
+SUB_0779,story/dc/story_dc_021,13,ヴィンセント,救うとしよう,구해 보도록 하지
+SUB_0780,story/dc/story_dc_021,14,,行っけぇー!!,가라~~!!
+SUB_0781,story/dc/story_dc_024,1,リーブ,オメガが飛ぶ　これでは,오메가가 날아가요 이래서는
+SUB_0782,story/dc/story_dc_024,2,ユフィ,ヴィンセント？,빈센트?
+SUB_0783,story/dc/story_dc_024,3,シェルク,ヴィンセント,빈센트
+SUB_0784,story/dc/story_dc_024,4,シェルク,あれから　１週間が経ちました,그날로부터 1주일이 지났습니다
+SUB_0785,story/dc/story_dc_024,5,シェルク,ライフストリームは　星へ還り,라이프 스트림은 별로 돌아가
+SUB_0786,story/dc/story_dc_024,6,シェルク,命は今までどおり循環しています,생명은 이제까지처럼 순환하고 있습니다
+SUB_0787,story/dc/story_dc_024,7,シェルク,私は　少々戸惑いながらも,저는 조금 당황하면서도
+SUB_0788,story/dc/story_dc_024,8,シェルク,過ぎ去った10年を埋めてゆくことを始めました,지나가 버린 10년을 메워 가기 시작했습니다
+SUB_0789,story/dc/story_dc_024,9,シェルク,かけがえのないものを知ったから,소중한 것을 알았으니까
+SUB_0790,story/dc/story_dc_024,10,シェルク,ひとりじゃないって知ったから,혼자가 아니라는 걸 알았으니까
+SUB_0791,story/dc/story_dc_024,11,シェルク,前より少しだけ　強くなれた気がします,전보다 조금은 강해진 기분이 듭니다
+SUB_0792,story/dc/story_dc_024,12,ユフィ,クラウドから連絡あった？,클라우드한테서 연락 있었어?
+SUB_0793,story/dc/story_dc_024,13,ティファ,うん　でも　見つからないって,응 근데 못 찾았대
+SUB_0794,story/dc/story_dc_024,14,ユフィ,そっか　まったく　世話かかるなぁ,그렇구나 정말 손이 많이 가네
+SUB_0795,story/dc/story_dc_024,15,シェルク,ヴィンセント,빈센트
+SUB_0796,story/dc/story_dc_024,16,シェルク,覚えていますか？,기억하나요?
+SUB_0797,story/dc/story_dc_024,17,シェルク,あなたと最後に語りあったこと,당신과 마지막으로 나눈 이야기
+SUB_0798,story/dc/story_dc_024,18,シェルク,覚えていますか？,기억하나요?
+SUB_0799,story/dc/story_dc_024,19,シェルク,その時にした　約束を,그때 했던 약속을
+SUB_0800,story/dc/story_dc_024,20,シェルク,伝えてください,전해 주세요
+SUB_0801,story/dc/story_dc_024,21,シェルク,あなたの想いを,당신의 마음을
+SUB_0802,story/dc/story_dc_024,22,シェルク,彼女に,그녀에게
+SUB_0803,story/dc/story_dc_024,23,シェルク,届くかわからない便りを書くなんて,닿을지 알 수 없는 편지를 쓰다니
+SUB_0804,story/dc/story_dc_024,24,シェルク,私らしくないかも　ですね,저답지 않을지도 모르겠네요
+SUB_0805,story/dc/story_dc_024,25,シェルク,でも,하지만
+SUB_0806,story/dc/story_dc_024,26,シェルク,届くと信じてみます,닿는다고 믿어 보겠습니다
+SUB_0807,story/dc/story_dc_024,27,シェルク,きっと,분명
+SUB_0808,story/dc/story_dc_024,28,ヴィンセント,ルクレツィア,루크레치아
+SUB_0809,story/dc/story_dc_024,29,ヴィンセント,もう　大丈夫だ,이제 괜찮다
+SUB_0810,story/dc/story_dc_024,30,ヴィンセント,オメガとカオスは　再び　星に還った,오메가와 카오스는 다시 별로 돌아갔다
+SUB_0811,story/dc/story_dc_024,31,ヴィンセント,それと,그리고
+SUB_0812,story/dc/story_dc_024,32,ヴィンセント,ありがとう,고맙다
+SUB_0813,story/dc/story_dc_024,33,ヴィンセント,私は　まだ生きている,나는 아직 살아 있다
+SUB_0814,story/dc/story_dc_024,34,シェルク,皆が　待ちくたびれていますよ,다들 기다리다 지쳤어요
+SUB_0815,story/dc/story_dc_024,35,シェルク,なぜ　私が呼びに行かされてるのでしょう,왜 제가 부르러 가게 된 걸까요
+SUB_0816,story/dc/story_dc_024,36,シェルク,まぁ,뭐
+SUB_0817,story/dc/story_dc_024,37,シェルク,どうでも　いいですけど,상관없지만요
+SUB_0818,story/dc/story_dc_026,1,ルクレツィア,星の淀み生まれし魂　汚れ除き清き流れ / 終わり名を持つオメガへ導く,<size=26pix><i>『별의 앙금에서 태어난 혼 더러움을 지워 맑은 흐름으로 / 끝이라는 이름의 오메가를 향해 이끈다』</i></size>
+SUB_0819,story/dc/story_dc_026,2,ルクレツィア,その名はカオス / 星の海への導き手,<i>그 이름은 카오스 / 별의 바다로 이끄는 자</i>
+SUB_0820,story/dc/story_dc_026,3,ルクレツィア,これは　古代種のものと / 思しき遺跡にあった一文,이것은 고대종의 것으로 / 보이는 유적에 있던 한 구절
+SUB_0821,story/dc/story_dc_026,4,ルクレツィア,終末の物語,종말의 이야기
+SUB_0822,story/dc/story_dc_026,5,ルクレツィア,オメガ　終わりを示す名を持つそれは,오메가 끝을 나타내는 이름을 가진 그것은
+SUB_0823,story/dc/story_dc_026,6,ルクレツィア,あたかも他の命と同じように / ライフストリームから生まれる,마치 다른 생명과 똑같이 / 라이프 스트림에서 태어난다
+SUB_0824,story/dc/story_dc_026,7,ルクレツィア,ただし　星に存在する / すべての命を使い,다만 별에 존재하는 / 모든 생명을 사용해
+SUB_0825,story/dc/story_dc_026,8,ルクレツィア,そして　その命のすべてを終わりから / 始まりへと導くため　星の海へと飛び去っていく,그리고 그 생명 전부를 끝에서 / 시작으로 이끌기 위해 별의 바다로 날아간다
+SUB_0826,story/dc/story_dc_026,9,ルクレツィア,これは　この星で命が循環するように,이것은 이 별에서 생명이 순환하듯
+SUB_0827,story/dc/story_dc_026,10,ルクレツィア,宇宙でも同じように循環するという / システムのひとつなのかもしれない,우주에서도 똑같이 순환한다는 / 시스템의 하나일지도 모른다
+SUB_0828,story/dc/story_dc_026,11,ルクレツィア,わかることは　オメガが生まれれば / この星に生きるすべての命が終わること,알 수 있는 건 오메가가 태어나면 / 이 별에 사는 모든 생명이 끝난다는 것
+SUB_0829,story/dc/story_dc_026,12,ルクレツィア,オメガが飛び去ったあと / ここは死の世界へと変わること,오메가가 날아간 뒤 / 이곳은 죽음의 세계로 변한다는 것
+SUB_0830,story/dc/story_dc_027,1,ヴィンセント,それが罪,그것이 죄
+SUB_0831,story/dc/story_dc_027,2,ヴィンセント,だからこれは,그러므로 이것은
+SUB_0832,story/dc/story_dc_027,3,ヴィンセント,与えられし,내려진
+SUB_0833,story/dc/story_dc_027,4,ヴィンセント,罰,벌
+SUB_0834,story/dc/story_dc_028,1,ルクレツィア,ヴィンセント / もうすぐ　ここから出られるわ,빈센트 / 이제 곧 여기서 나갈 수 있어
+SUB_0835,story/dc/story_dc_028,2,ルクレツィア,あれ？　最近　多いな / やっぱり　疲れてるのかな,어라? 요즘 자주 이러네 / 역시 피곤한 걸까
+SUB_0836,story/dc/story_dc_028,3,宝条,はっ　何をコソコソしているのかと思えば,하 뭘 그렇게 몰래 하나 했더니
+SUB_0837,story/dc/story_dc_028,4,宝条,私の改造にも耐えられなかった男を使い / いったい何をしているんだ？,내 개조도 견디지 못한 남자를 써서 / 대체 뭘 하고 있는 거지?
+SUB_0838,story/dc/story_dc_028,5,ルクレツィア,!? / 出ていって！,!? / 나가요!
+SUB_0839,story/dc/story_dc_028,6,宝条,うるさい！　私に指図をするな！,시끄럽다! 나한테 지시하지 마라!
+SUB_0840,story/dc/story_dc_028,7,宝条,オメガにカオス　だと？,오메가와 카오스라고?
+SUB_0841,story/dc/story_dc_028,8,宝条,はっ　なるほどな / 実験か？,하 그렇군 / 실험인가?
+SUB_0842,story/dc/story_dc_028,9,宝条,おまえは　この男の身体を使い / 自分の理論を完成させようとしているんだな？,너는 이 남자의 몸을 써서 / 자기 이론을 완성시키려는 거로군?
+SUB_0843,story/dc/story_dc_028,10,ルクレツィア,ちがう!!,아니야!!
+SUB_0844,story/dc/story_dc_028,11,宝条,何がちがうものか / やはり　おまえも根っからの科学者だよ,뭐가 아니란 거냐 / 역시 너도 뼛속까지 과학자야
+SUB_0845,story/dc/story_dc_028,12,宝条,まぁ　死んでからも惚れた女の役に立っているんだ / その男も幸せだろう,뭐 죽고 나서도 반한 여자한테 도움이 되고 있으니 / 그 남자도 행복하겠지
+SUB_0846,story/dc/story_dc_028,13,宝条,くっ　かかかかかかか！,크 카카카카카카카!
+SUB_0847,story/dc/story_dc_028,14,ルクレツィア,ちがう / 実験なんかじゃ　私は,아니야 / 실험 같은 게 아니야 나는
+SUB_0848,story/eg/story_eg_001,1,,ここは学園都市として知られる / 『御土我留（みっどがる）』市,이곳은 학원 도시로 알려진 / '미드가르'시
+SUB_0849,story/eg/story_eg_001,2,,教師を目指すあなたは / 町外れの『市立第七高校』――,교사를 꿈꾸는 당신은 / 변두리의 '시립 제7고등학교'――
+SUB_0850,story/eg/story_eg_001,3,,通称『七高』に教育実習で / 一週間　通うことになった,통칭 '7고'에 교육 실습으로 / 일주일간 다니게 되었다
+SUB_0851,story/eg/story_eg_001,4,,見慣れない校舎を前にして / あなたは緊張しながら職員室へ足を踏み入れた,낯선 교정을 앞에 두고 / 당신은 긴장한 채 교무실에 들어섰다
+SUB_0852,story/eg/story_eg_001,5,バレット,おっ！ / 来たな　教育実習生！,오! / 왔구나 교육 실습생!
+SUB_0853,story/eg/story_eg_001,6,バレット,オレはバレット！ / おまえの指導教員だ　よろしくな！,나는 바레트! / 네 지도 교사다 잘 부탁한다!
+SUB_0854,story/eg/story_eg_001,7,バレット,うちの卒業生でもないのに / この高校に実習に来るなんて珍しいな,우리 졸업생도 아닌데 / 이 고등학교에 실습을 오다니 드문 일이군
+SUB_0855,story/eg/story_eg_001,8,バレット,オレがいるからか？ / な～んてな　冗談だ　ガッハッハ！,내가 있어서냐? / 농담이다 가하하!
+SUB_0856,story/eg/story_eg_001,9,バレット,うちは何かと大変な学校だから / 途中で投げ出すなよ,우리는 여러모로 힘든 학교니까 / 도중에 내팽개치지는 마라
+SUB_0857,story/eg/story_eg_001,10,バレット,そのぶん　オレがビシビシ指導してやる！ / 覚悟しとけ！,그만큼 내가 호되게 지도해 주마! / 각오해라!
+SUB_0858,story/eg/story_eg_001,11,バレット,……なんだ　びびってんのか？ / 冗談だ　冗談　ガッハッハ！,……뭐냐 쫄았냐? / 농담이다 농담 가하하!
+SUB_0859,story/eg/story_eg_001,12,バレット,それじゃ　授業に行くぞぉぉぉ！,그럼 수업하러 가자아아아!
+SUB_0860,story/eg/story_eg_001,13,バレット,おらぁぁぁぁ　チャイムがなったぞ！ / さっさと席につけー！,어라라라 종 쳤다! / 어서 자리에 앉아라~!
+SUB_0861,story/eg/story_eg_001,14,バレット,授業を始める前に　紹介しておく / 今日から教育実習生がしばらく参加するぞ,수업을 시작하기 전에 소개해 두겠다 / 오늘부터 교육 실습생이 한동안 함께한다
+SUB_0862,story/eg/story_eg_001,15,バレット,おまえら　余計なことして実習の邪魔すんなよ！,너희 쓸데없는 짓으로 실습 방해하지 마라!
+SUB_0863,story/eg/story_eg_001,16,バレット,委員長は　実習生を手伝ってやってくれ,반장은 실습생을 도와주도록
+SUB_0864,story/eg/story_eg_001,17,ティファ,はい　もちろんです,네 물론이죠
+SUB_0865,story/eg/story_eg_001,18,ティファ,はじめまして　クラス委員長のティファです！ / よろしくお願いします,처음 뵙겠습니다 반장 티파예요! / 잘 부탁드립니다
+SUB_0866,story/eg/story_eg_001,19,ティファ,困ったことがあれば　なんでも聞いてください,곤란한 일이 있으면 뭐든 물어보세요
+SUB_0867,story/eg/story_eg_001,20,,あなたは　ティファにあいさつした,당신은 티파에게 인사했다
+SUB_0868,story/eg/story_eg_001,21,バレット,ティファは真面目で優秀だから　オレより / ティファに聞いたほうが手っ取り早いかもな,티파는 성실하고 우수하니까 나보다 / 티파한테 묻는 게 빠를지도 모르겠군
+SUB_0869,story/eg/story_eg_001,22,ティファ,もう　丸投げじゃないですか,정말 다 떠넘기시는 거 아니에요
+SUB_0870,story/eg/story_eg_001,23,バレット,おい　クラウド！ / 寝てないで　ちゃんと起きてろよ！,어이 클라우드! / 자지 말고 제대로 일어나 있어라!
+SUB_0871,story/eg/story_eg_001,24,バレット,返事をしろ　返事を……,대답해라 대답을……
+SUB_0872,story/eg/story_eg_001,25,バレット,よし　授業をはじめるぞ / 教科書を開いて……,좋아 수업을 시작하겠다 / 교과서를 펴고……
+SUB_0873,story/eg/story_eg_001,26,ザックス,あっぶねー　セーフ！,아슬아슬하네 세이프!
+SUB_0874,story/eg/story_eg_001,27,バレット,ザァァァックス!!,잭~스~!!
+SUB_0875,story/eg/story_eg_001,28,バレット,セーフじゃない！ / 授業はもう始まってるぞ　さっさと座れ！,세이프가 아니야! / 수업은 이미 시작됐다 어서 앉아!
+SUB_0876,story/eg/story_eg_001,29,ザックス,あちゃ　バレット先生の授業か…… / 声デカくて耳が痛いんだよな……,아차 바레트 선생님 수업이구나…… / 목소리가 커서 귀가 아프단 말이야……
+SUB_0877,story/eg/story_eg_001,30,バレット,ああ？　なんだとぉ!?,어? 뭐라고?!
+SUB_0878,story/eg/story_eg_001,31,ザックス,あ！　俺　 / 急用を思いだしたんで早退しまーす！,앗! 나 / 급한 일이 생각나서 조퇴할게요~
+SUB_0879,story/eg/story_eg_001,32,バレット,待て　ザックス　戻ってこいっ！,기다려 잭스 돌아와라!
+SUB_0880,story/eg/story_eg_001,33,バレット,実習生　授業を進めておけ,실습생 수업을 진행하고 있어라
+SUB_0881,story/eg/story_eg_001,34,バレット,オレはザックスを連れ戻してくる！,나는 잭스를 데려오겠다!
+SUB_0882,story/eg/story_eg_001,35,,ふたりは　教室を飛び出していってしまった,두 사람은 교실을 뛰쳐나가 버렸다
+SUB_0883,story/eg/story_eg_001,36,,いきなりひとりでクラスを任されたあなたは / たどたどしくも授業を進めた,갑자기 혼자 반을 맡게 된 당신은 / 서툴게나마 수업을 진행했다
+SUB_0884,story/eg/story_eg_002,1,ティファ,なかなか戻ってきませんね　バレット先生……,좀처럼 안 돌아오네요 바레트 선생님……
+SUB_0885,story/eg/story_eg_002,2,ティファ,いつもは　もう少し早く戻ってくるんですけど……,평소엔 조금 더 빨리 돌아오시는데……
+SUB_0886,story/eg/story_eg_002,3,？？？,おい　新入り実習生　顔だしな!!,어이 신입 실습생 얼굴 내밀어!!
+SUB_0887,story/eg/story_eg_002,4,ティファ,この声　外から……!?,이 목소리 밖에서……!?
+SUB_0888,story/eg/story_eg_002,5,妹分E,今日から来てる実習生ってのは　どいつだい!?,오늘부터 왔다는 실습생이 어떤 놈이야!?
+SUB_0889,story/eg/story_eg_002,6,妹分C,ウチの姉御にあいさつしな！,우리 누님께 인사해라!
+SUB_0890,story/eg/story_eg_002,7,エアリス,……,……
+SUB_0891,story/eg/story_eg_002,8,,窓から校庭を見ると / 生徒達が仁王立ちで　あなたを呼び出していた,창문으로 운동장을 보니 / 학생들이 버티고 서서 당신을 불러내고 있었다
+SUB_0892,story/eg/story_eg_002,9,ティファ,やっぱり『チーム聖闘螺（せとら）』……,역시 '팀 세트라'……
+SUB_0893,story/eg/story_eg_002,10,ティファ,真ん中が総長のエアリスさん / わきを固めているのが妹分達です,한가운데가 총장 에어리스 씨 / 옆을 지키는 건 동생들이에요
+SUB_0894,story/eg/story_eg_002,11,ティファ,町中を恐怖で震え上がらせる不良チームで / 謎の組織がバックについてる　なんて言われてます,온 동네를 공포에 떨게 하는 불량 팀이고 / 수상한 조직이 뒤를 봐준다는 말도 있어요
+SUB_0895,story/eg/story_eg_002,12,ティファ,前にも新任の先生が呼び出されて / 翌日にやめてしまったことがあったんです……,전에도 신임 선생님이 불려 나가서 / 다음 날 그만두신 적이 있어요……
+SUB_0896,story/eg/story_eg_002,13,ティファ,でも　私は悪い人達とは思えないんです / だって――,하지만 저는 나쁜 사람들이라고는 생각되지 않아요 / 왜냐면――
+SUB_0897,story/eg/story_eg_002,14,妹分E&C,おらぁ！　実習生！ / さっさと顔　出しな！,어이! 실습생! / 어서 얼굴 내밀어!
+SUB_0898,story/eg/story_eg_002,15,ティファ,バレット先生を探してきます！,바레트 선생님을 찾아올게요!
+SUB_0899,story/eg/story_eg_002,16,ザックス,はいはい　そこまでにしときな,자자 거기까지만 해
+SUB_0900,story/eg/story_eg_002,17,エアリス,ザックス……口出し無用　だよ,잭스…… 참견 사양이야
+SUB_0901,story/eg/story_eg_002,18,ザックス,今日から来たばっかりの実習生を / からかうなんてやめとけって,오늘 막 온 실습생을 / 놀리는 건 그만두라고
+SUB_0902,story/eg/story_eg_002,19,エアリス,相変わらず　おせっかいだね……,여전히 참견쟁이네……
+SUB_0903,story/eg/story_eg_002,20,ザックス,遊び相手を探してるなら　他あたれよ,놀 상대를 찾는 거라면 다른 데 알아봐
+SUB_0904,story/eg/story_eg_002,21,エアリス,だったら　ザックスが相手して！,그럼 잭스가 상대해 줘!
+SUB_0905,story/eg/story_eg_002,22,ザックス,竹刀を出されたら / 俺も本気（マジ）でいくしかねーな,죽도를 꺼내면 / 나도 진심(마지)으로 갈 수밖에 없지
+SUB_0906,story/eg/story_eg_002,23,バレット,ごっらぁぁぁぁ！ / 見つけたぞ……ザァァァックスっ!!,이노오오옴! / 찾았다……잭~스!!
+SUB_0907,story/eg/story_eg_002,24,ザックス,あちゃ　見つかっちゃったか,아차 들켰나
+SUB_0908,story/eg/story_eg_002,25,エアリス,チッ　邪魔が入った,쳇 방해가 들어왔네
+SUB_0909,story/eg/story_eg_002,26,バレット,おまえら　喧嘩か!?,너희 싸움이냐!?
+SUB_0910,story/eg/story_eg_002,27,エアリス,そんなんじゃない,그런 거 아니야
+SUB_0911,story/eg/story_eg_002,28,バレット,喧嘩なんてやめて　野球しろ　野球！,싸움 같은 건 그만두고 야구해라 야구!
+SUB_0912,story/eg/story_eg_002,29,エアリス,おまえら行くよ,얘들아 가자
+SUB_0913,story/eg/story_eg_002,30,妹分E&C,姉御　いいんですか……？,누님 괜찮겠어요……?
+SUB_0914,story/eg/story_eg_002,31,バレット,おい　コラ　どこに行く!!,어이 이놈들 어디 가!!
+SUB_0915,story/eg/story_eg_002,32,ザックス,んじゃ　俺も退散～！,그럼 나도 퇴각~!
+SUB_0916,story/eg/story_eg_002,33,バレット,逃げるな / ザァァァックスっ!!,도망치지 마 / 잭~스!!
+SUB_0917,story/eg/story_eg_002,34,バレット,どいつもこいつも喧嘩ばかりしやがって……,하나같이 싸움만 하고……
+SUB_0918,story/eg/story_eg_002,35,バレット,力があまってるなら　野球をやれ　野球を!!,힘이 남아돌면 야구를 해라 야구를!!
+SUB_0919,story/eg/story_eg_002,36,バレット,野球はいいぞ～　身も心も成長できる！,야구는 좋다고~ 몸도 마음도 성장할 수 있어!
+SUB_0920,story/eg/story_eg_002,37,バレット,打倒『神羅学院高等部』！ / そして全国制覇だぁぁぁ!!,타도 '신라 학원 고등부'! / 그리고 전국 제패다아아아!!
+SUB_0921,story/eg/story_eg_002,38,バレット,特にクラウド！ / おまえはぜったいに野球部に入れ！,특히 클라우드! / 너는 무조건 야구부에 들어와라!
+SUB_0922,story/eg/story_eg_002,39,バレット,部室で待ってるぞ！,부실에서 기다리고 있겠다!
+SUB_0923,story/eg/story_eg_002,40,クラウド,興味ないね……,관심 없어
+SUB_0924,story/eg/story_eg_002,41,,こうして　教育実習の初日は慌ただしく過ぎ去った,이렇게 교육 실습 첫날은 정신없이 지나갔다
+SUB_0925,story/eg/story_eg_002,42,,個性的な生徒達を相手に / 無事に実習を終わらせることができるのか……,개성적인 학생들을 상대로 / 무사히 실습을 마칠 수 있을까……
+SUB_0926,story/eg/story_eg_003,1,,そんな不安を抱きながらの帰宅途中 / あなたは商店街にさしかかった,그런 불안을 안고 귀가하던 길에 / 당신은 상점가에 접어들었다
+SUB_0927,story/eg/story_eg_003,2,ティファ,あ　センセイ / 買い物ですか？,아 선생님 / 장 보세요?
+SUB_0928,story/eg/story_eg_003,3,,声をかけられ　振りかえると / ティファが立っていた,부르는 소리에 돌아보니 / 티파가 서 있었다
+SUB_0929,story/eg/story_eg_003,4,,あなたはうなずくと　ティファに / 何をしているのかとたずねた,당신은 고개를 끄덕이고 티파에게 / 뭘 하고 있는지 물었다
+SUB_0930,story/eg/story_eg_003,5,ティファ,……うち　あそこの / 『ナナテン』っていう喫茶店なんです,……저희 집 저기 / '나나텐'이라는 찻집이에요
+SUB_0931,story/eg/story_eg_003,6,ティファ,コーヒーがおいしいんで　いつでも来てくださいね,커피가 맛있으니까 언제든 오세요
+SUB_0932,story/eg/story_eg_003,7,ティファ,バレット先生もマリンちゃん…… / お子さんを連れてよく来るんですよ,바레트 선생님도 마린이를…… / 데리고 자주 오세요
+SUB_0933,story/eg/story_eg_003,8,ティファ,実習の初日から　大変でしたね / うちの学校　荒っぽい人が多くって,실습 첫날부터 힘드셨죠 / 우리 학교는 거친 사람이 많아서
+SUB_0934,story/eg/story_eg_003,9,ティファ,喧嘩なんて　何が面白いんだろう……,싸움이 뭐가 재밌는 걸까……
+SUB_0935,story/eg/story_eg_004,1,ティファ,なんとなくそんな気はしました　ふふ,왠지 그러실 것 같았어요 후후
+SUB_0936,story/eg/story_eg_004,2,ティファ,クラウドも　不良に憧れてるし……,클라우드도 불량한 애들을 동경하고……
+SUB_0937,story/eg/story_eg_004,3,ティファ,あ　クラウドとは幼馴染なんです,아 클라우드와는 소꿉친구예요
+SUB_0938,story/eg/story_eg_004,4,ティファ,昔は　野球ばっかりで / 喧嘩なんて見向きもしなかったのに,옛날엔 야구만 하고 / 싸움엔 눈길도 주지 않았는데
+SUB_0939,story/eg/story_eg_004,5,ティファ,高校に入ったとたんに喧嘩で / 最強の1STを目指すなんて言いはじめたんです,고등학교에 들어오자마자 싸움으로 / 최강의 퍼스트를 노리겠다고 하기 시작했어요
+SUB_0940,story/eg/story_eg_004,6,ティファ,危ないことなんて　やめてほしいのに……,위험한 일은 그만뒀으면 좋겠는데……
+SUB_0941,story/eg/story_eg_004,7,ティファ,そうだセンセイ　クラウドが不良を / やめるように手伝ってくれませんか!?,맞다 선생님 클라우드가 불량을 / 그만두도록 도와주실 수 없을까요!?
+SUB_0942,story/eg/story_eg_004,8,ティファ,バレット先生の話は聞かないけど / センセイなら聞いてくれるかもしれないから,바레트 선생님 말은 안 듣지만 / 선생님이라면 들어줄지도 모르니까
+SUB_0943,story/eg/story_eg_004,9,ティファ,お願いします　センセイ！,부탁드려요 선생님!
+SUB_0944,story/eg/story_eg_005,1,ティファ,センセイは意外と強いんですね,선생님은 의외로 강하시네요
+SUB_0945,story/eg/story_eg_005,2,ティファ,クラウドも　不良に憧れてるし……,클라우드도 불량한 애들을 동경하고……
+SUB_0946,story/eg/story_eg_005,3,ティファ,あ　クラウドとは幼馴染なんです,아 클라우드와는 소꿉친구예요
+SUB_0947,story/eg/story_eg_005,4,ティファ,昔は　野球ばっかりで / 喧嘩なんて見向きもしなかったのに,옛날엔 야구만 하고 / 싸움엔 눈길도 주지 않았는데
+SUB_0948,story/eg/story_eg_005,5,ティファ,高校に入ったとたんに喧嘩で / 最強の1STを目指すなんて言いはじめたんです,고등학교에 들어오자마자 싸움으로 / 최강의 퍼스트를 노리겠다고 하기 시작했어요
+SUB_0949,story/eg/story_eg_005,6,ティファ,危ないことなんて　やめてほしいのに……,위험한 일은 그만뒀으면 좋겠는데……
+SUB_0950,story/eg/story_eg_005,7,ティファ,そうだセンセイ　クラウドが不良を / やめるように手伝ってくれませんか!?,맞다 선생님 클라우드가 불량을 / 그만두도록 도와주실 수 없을까요!?
+SUB_0951,story/eg/story_eg_005,8,ティファ,バレット先生の話は聞かないけど / センセイなら聞いてくれるかもしれないから,바레트 선생님 말은 안 듣지만 / 선생님이라면 들어줄지도 모르니까
+SUB_0952,story/eg/story_eg_005,9,ティファ,お願いします　センセイ！,부탁드려요 선생님!
+SUB_0953,story/eg/story_eg_010,1,,教育実習　二日目――,교육 실습 이튿날――
+SUB_0954,story/eg/story_eg_010,2,,昨日とは打って変わって / 朝から穏やかに授業は進んでいた,어제와는 달리 / 아침부터 평온하게 수업이 진행되고 있었다
+SUB_0955,story/eg/story_eg_010,3,バレット,よし　一限の授業は以上だ / 実習生　教材を片づけておいてくれ,좋아 1교시 수업은 여기까지다 / 실습생 교재를 정리해 두게
+SUB_0956,story/eg/story_eg_010,4,ティファ,あ　センセイ　私も手伝います！,아 선생님 저도 도울게요!
+SUB_0957,story/eg/story_eg_010,5,ティファ,結構　多いですね……,꽤 많네요……
+SUB_0958,story/eg/story_eg_010,6,ティファ,ねえ　クラウド / 手伝って！,저기 클라우드 / 도와줘!
+SUB_0959,story/eg/story_eg_010,7,クラウド,どうして俺が……,왜 내가……
+SUB_0960,story/eg/story_eg_010,8,ティファ,クラス委員のご指名 / ねっ　お願い,반장의 지명이야 / 응 부탁해
+SUB_0961,story/eg/story_eg_010,9,クラウド,興味ないね,관심 없어
+SUB_0962,story/eg/story_eg_010,10,ティファ,はあ…… / 昔は頼んだら　なんでもしてくれたのにな……,하아…… / 옛날엔 부탁하면 뭐든 해 줬는데……
+SUB_0963,story/eg/story_eg_010,11,ティファ,しかたないですね,어쩔 수 없네요
+SUB_0964,story/eg/story_eg_010,12,ティファ,ちょっと多いですけど / ふたりで運びましょう　センセイ,조금 많지만 / 둘이서 옮겨요 선생님
+SUB_0965,story/eg/story_eg_011,1,,次の授業までの空き時間に / あなたは資料の確認をしようと屋上にやって来た,다음 수업까지 비는 시간에 / 당신은 자료를 확인하려고 옥상으로 올라왔다
+SUB_0966,story/eg/story_eg_011,2,,目の前に　花びらが舞う / 抜けるような青い空が広がった　その時――,눈앞에 꽃잎이 흩날리고 / 탁 트인 푸른 하늘이 펼쳐졌다 그때――
+SUB_0967,story/eg/story_eg_011,3,,繰り返し　バットが空を裂く音が聞こえた,반복해서 배트가 허공을 가르는 소리가 들렸다
+SUB_0968,story/eg/story_eg_011,4,クラウド,実習生……？,실습생……?
+SUB_0969,story/eg/story_eg_011,5,クラウド,――それで / なんで　こんな所に？,――그런데 / 왜 이런 곳에?
+SUB_0970,story/eg/story_eg_011,6,,あなたは気分転換だと答えた,당신은 기분 전환이라고 대답했다
+SUB_0971,story/eg/story_eg_011,7,クラウド,……気分転換？　なるほど,……기분 전환? 그렇군
+SUB_0972,story/eg/story_eg_011,8,,あなたは　素振りを続けるクラウドに / サボりを注意した,당신은 계속 스윙 연습을 하는 클라우드에게 / 땡땡이를 주의했다
+SUB_0973,story/eg/story_eg_011,9,クラウド,……サボりじゃない　気分転換だ,……땡땡이 아니야 기분 전환이다
+SUB_0974,story/eg/story_eg_011,10,クラウド,センセイと同じだ / 文句を言われる筋合いはない,선생님과 같아 / 불평 들을 이유는 없어
+SUB_0975,story/eg/story_eg_011,11,,素振りをやめないクラウドを見て　あなたは / 昨日 ティファに頼まれたことを思い出した,스윙을 멈추지 않는 클라우드를 보며 당신은 / 어제 티파에게 부탁받은 일이 떠올랐다
+SUB_0976,story/eg/story_eg_011,12,,クラウドとの会話をつなぐために / 野球が好きなのかと問いかけた,클라우드와의 대화를 이어 가려고 / 야구를 좋아하느냐고 물었다
+SUB_0977,story/eg/story_eg_011,13,クラウド,……いや　この素振りは野球の練習じゃない,……아니 이 스윙은 야구 연습이 아니야
+SUB_0978,story/eg/story_eg_011,14,クラウド,強くなって　勝たなきゃいけない相手がいる,강해져서 이겨야 할 상대가 있어
+SUB_0979,story/eg/story_eg_011,15,クラウド,まだ勝てる気がしないけど / いつかは追いつき　追い越す！,아직 이길 자신은 없지만 / 언젠가는 따라잡고 앞지를 거야!
+SUB_0980,story/eg/story_eg_011,16,クラウド,そのための素振りだ,그러기 위한 스윙이야
+SUB_0981,story/eg/story_eg_011,17,,クラウドが勝ちたがっている相手が気になり / あなたは　それが誰なのかと問いかけた,클라우드가 이기고 싶어 하는 상대가 궁금해 / 당신은 그게 누구냐고 물었다
+SUB_0982,story/eg/story_eg_011,18,クラウド,……誰に勝ちたいのかって？ / 質問が多いな　センセイは,……누구를 이기고 싶냐고? / 질문이 많네 선생님은
+SUB_0983,story/eg/story_eg_011,19,クラウド,俺の目標　それは御土我留市で / 最強の『喧嘩1ST』ザックスだ,내 목표 그건 미드가르시에서 / 최강의 '싸움 퍼스트' 잭스야
+SUB_0984,story/eg/story_eg_011,20,クラウド,喧嘩でテッペンを目指すなら / 避けては通れない存在,싸움으로 정점을 노린다면 / 피해 갈 수 없는 존재
+SUB_0985,story/eg/story_eg_011,21,クラウド,そんな人が留年して　同じ教室にいる……,그런 사람이 유급해서 같은 교실에 있어……
+SUB_0986,story/eg/story_eg_011,22,クラウド,これは　大チャンスだ！,이건 엄청난 기회야!
+SUB_0987,story/eg/story_eg_011,23,クラウド,ザックスを倒して　最強になる / その夢がすぐそこまできてる,잭스를 쓰러뜨리고 최강이 되는 / 그 꿈이 바로 코앞까지 왔어
+SUB_0988,story/eg/story_eg_011,24,クラウド,とにかく　俺は集中したいんだ / センセイは　あっちに行ってくれ,아무튼 난 집중하고 싶어 / 선생님은 저쪽으로 가 줘
+SUB_0989,story/eg/story_eg_011,25,,クラウドが振り払った手が / 運悪く　あなたにあたった,클라우드가 뿌리친 손이 / 운 나쁘게 당신에게 맞았다
+SUB_0990,story/eg/story_eg_011,26,,その拍子に　あなたが手に持っていた / 大事な資料が校庭へと舞い散った――,그 바람에 당신이 들고 있던 / 중요한 자료가 운동장으로 흩날렸다――
+SUB_0991,story/eg/story_eg_011,27,クラウド,すまない　わざとじゃないんだ,미안 일부러 그런 게 아니야
+SUB_0992,story/eg/story_eg_011,28,クラウド,俺　拾ってくる！,내가 주워 올게!
+SUB_0993,story/eg/story_eg_011,29,,あなたは資料を探すために / クラウドを追って校庭へ走り出した,당신은 자료를 찾으려고 / 클라우드를 쫓아 운동장으로 달려갔다
+SUB_0994,story/eg/story_eg_012,1,クラウド,たしか　こっちの方へ……,분명 이쪽으로……
+SUB_0995,story/eg/story_eg_012,2,クラウド,あった　もう一枚見つけたぞ,있다 한 장 더 찾았어
+SUB_0996,story/eg/story_eg_012,3,,校庭のあちこちに散らばった資料を / クラウドは見逃さずに集めてくれた,운동장 여기저기 흩어진 자료를 / 클라우드는 놓치지 않고 모아 주었다
+SUB_0997,story/eg/story_eg_012,4,クラウド,それでセンセイ / 資料はどれくらい足りないんだ？,그래서 선생님 / 자료는 얼마나 모자라?
+SUB_0998,story/eg/story_eg_012,5,,あなたは集まった資料を数えると / まだ何枚か足りないことを伝えた,당신은 모은 자료를 세어 보고 / 아직 몇 장 모자란다고 알렸다
+SUB_0999,story/eg/story_eg_012,6,クラウド,……あと数枚か / 残りは校舎裏のほうへ風で流されたかもしれない,……몇 장 남았군 / 나머지는 건물 뒤쪽으로 바람에 날려 갔을지도 몰라
+SUB_1000,story/eg/story_eg_012,7,ザックス,あれ～,어라~
+SUB_1001,story/eg/story_eg_012,8,ザックス,クラウドとセンセイ？ / 珍しい組み合わせだな,클라우드와 선생님? / 별난 조합이네
+SUB_1002,story/eg/story_eg_012,9,クラウド,ざ……ザックス……,자 잭스……
+SUB_1003,story/eg/story_eg_012,10,ザックス,ふたりしてサボり？,둘이서 땡땡이?
+SUB_1004,story/eg/story_eg_012,11,クラウド,いや　俺がセンセイの資料をぶちまけてしまって……,아니 내가 선생님의 자료를 쏟아 버려서……
+SUB_1005,story/eg/story_eg_012,12,ザックス,それで　探し回ってるってワケか？,그래서 찾아다니는 거야?
+SUB_1006,story/eg/story_eg_012,13,クラウド,あ……ああ / じゃあ　俺は向こうを探してくる,아…… 응 / 그럼 난 저쪽을 찾아볼게
+SUB_1007,story/eg/story_eg_012,14,ザックス,待て　クラウド！ / そっちはまずいって……！,기다려 클라우드! / 그쪽은 위험하다고……!
+SUB_1008,story/eg/story_eg_012,15,ザックス,ああ　行っちまった……,아아 가 버렸네……
+SUB_1009,story/eg/story_eg_012,16,ザックス,なあ　センセイ,있잖아 선생님
+SUB_1010,story/eg/story_eg_012,17,ザックス,ひとつだけ大事なことを教えるよ,한 가지만 중요한 걸 가르쳐 줄게
+SUB_1011,story/eg/story_eg_012,18,ザックス,校舎裏の倉庫の先には　絶対に行かないで,건물 뒤 창고 너머에는 절대 가지 마
+SUB_1012,story/eg/story_eg_012,19,ザックス,クラウドにも伝えてくれ！ / じゃあな！,클라우드한테도 전해 줘! / 그럼 이만!
+SUB_1013,story/eg/story_eg_012,20,,……,……
+SUB_1014,story/eg/story_eg_012,21,,…………,…………
+SUB_1015,story/eg/story_eg_012,22,,………………,………………
+SUB_1016,story/eg/story_eg_012,23,クラウド,センセイ　最後の一枚はきっとこの奥だ,선생님 마지막 한 장은 분명 이 안쪽이야
+SUB_1017,story/eg/story_eg_012,24,,あなたは　ザックスの言葉を思い出し / それ以上先へ行かないよう伝えた,당신은 잭스의 말이 떠올라 / 더 이상 가지 말라고 전했다
+SUB_1018,story/eg/story_eg_012,25,クラウド,でも　資料がないと困るんだろ？,하지만 자료가 없으면 곤란하잖아?
+SUB_1019,story/eg/story_eg_012,26,クラウド,じゃあ　センセイはそこで待ってて / 俺が　すぐにとって戻ってくるよ,그럼 선생님은 거기서 기다려 / 내가 금방 가져올게
+SUB_1020,story/eg/story_eg_012,27,,倉庫の先へ走りだしたクラウドを止めようと / あなたはあとを追った,창고 너머로 달려가는 클라우드를 막으려고 / 당신은 뒤를 쫓았다
+SUB_1021,story/eg/story_eg_012,28,,狭い隙間を通り抜けると　突然　目の前に / 色とりどりの花が咲く花壇があらわれた――,좁은 틈을 빠져나가자 갑자기 눈앞에 / 형형색색의 꽃이 핀 화단이 나타났다――
+SUB_1022,story/eg/story_eg_012,29,クラウド,お　最後の一枚　あったぞ！,오 마지막 한 장 있다!
+SUB_1023,story/eg/story_eg_012,30,妹分E,なんだ　おまえらぁっ!!,뭐야 너희!!
+SUB_1024,story/eg/story_eg_012,31,妹分C,誰に許可とって　ここに入ってきた!?,누구 허락받고 여기 들어왔어!?
+SUB_1025,story/eg/story_eg_012,32,クラウド,わ　悪い……飛ばされた資料をとりにきただけだ / すぐに出ていく,미 미안…… 날아간 자료를 가지러 왔을 뿐이야 / 바로 나갈게
+SUB_1026,story/eg/story_eg_012,33,クラウド,センセイ　行こう,선생님 가자
+SUB_1027,story/eg/story_eg_012,34,エアリス,ま　待てっ……,기 기다려……
+SUB_1028,story/eg/story_eg_012,35,,あなたはクラウドから手渡された資料を握りしめ / 全速力でその場を立ち去った,당신은 클라우드가 건넨 자료를 꽉 쥐고 / 전속력으로 그곳을 떠났다
+SUB_1029,story/eg/story_eg_012,36,エアリス,花が……,꽃이……
+SUB_1030,story/eg/story_eg_012,37,エアリス,花壇を踏み荒らされた……,화단을 밟아 놨어……
+SUB_1031,story/eg/story_eg_012,38,妹分E,姉御……今のは例の教育実習生と / クラウドとかいうヤツです,누님…… 방금 그건 그 교육 실습생이랑 / 클라우드라는 녀석이에요
+SUB_1032,story/eg/story_eg_012,39,エアリス,この落とし前　キッチリつけるよ……,이 값은 확실히 치르게 해 주겠어……
+SUB_1033,story/eg/story_eg_020,1,,教育実習　三日目――,교육 실습 사흘째――
+SUB_1034,story/eg/story_eg_020,2,ティファ,クラウドが無断欠席だなんて / 何かあったのかな……,클라우드가 무단결석이라니 / 무슨 일 있나……
+SUB_1035,story/eg/story_eg_020,3,,あなたは　昨日の出来事を思い返し / 何か問題が起きたのだろうかと心配していた,당신은 어제 일을 되짚어 보며 / 무슨 문제라도 생긴 건 아닐까 걱정했다
+SUB_1036,story/eg/story_eg_020,4,ティファ,センセイ……実は昨日の放課後 / 公園でクラウドに会ったんです,선생님…… 사실 어제 방과 후에 / 공원에서 클라우드를 만났어요
+SUB_1037,story/eg/story_eg_020,5,ティファ,いつものようにバットを振っていたんですけど / ちょっと様子がおかしくて,평소처럼 배트를 휘두르고 있었는데 / 좀 모습이 이상했어요
+SUB_1038,story/eg/story_eg_020,6,ザックス,心配性だねえ　ティファは,걱정이 많네 티파는
+SUB_1039,story/eg/story_eg_020,7,ティファ,そんなことありません,그렇지 않아요
+SUB_1040,story/eg/story_eg_020,8,ティファ,クラウドは　不良の真似をしてても / 無断欠席をするのは初めてだから,클라우드는 불량 흉내를 내도 / 무단결석은 처음이니까요
+SUB_1041,story/eg/story_eg_020,9,ザックス,無断欠席なんて　誰でもするさ,무단결석 정도는 누구나 하지
+SUB_1042,story/eg/story_eg_020,10,ザックス,俺を見ろよ　出席しているほうが珍しいだろ？,날 봐 출석하는 게 더 드물잖아?
+SUB_1043,story/eg/story_eg_020,11,ティファ,だからです / ザックスさんみたいに留年したら困ります,그래서예요 / 잭스 씨처럼 유급하면 곤란해요
+SUB_1044,story/eg/story_eg_020,12,ザックス,それもそうか　あははは！,그것도 그렇네 아하하!
+SUB_1045,story/eg/story_eg_020,13,バレット,おまえら　授業を始めるぞ,너희 수업 시작한다
+SUB_1046,story/eg/story_eg_020,14,バレット,よし　前回の続きだ / 教科書の57ページを……,좋아 지난번에 이어서 / 교과서 57페이지를……
+SUB_1047,story/eg/story_eg_020,15,エアリス,昨日　校舎裏に来たヤツ　顔貸しな！,어제 건물 뒤에 온 놈들 얼굴 좀 보자!
+SUB_1048,story/eg/story_eg_020,16,ザックス,騒がしいな　エアリス,시끄럽네 에어리스
+SUB_1049,story/eg/story_eg_020,17,エアリス,ザックス…… / 真面目に授業に出ているなんて　珍しいね,잭스…… / 착실하게 수업에 나오다니 별일이네
+SUB_1050,story/eg/story_eg_020,18,ザックス,これ以上　留年するわけにはいかないからね,더 이상 유급할 수는 없으니까
+SUB_1051,story/eg/story_eg_020,19,エアリス,だったら　最初から留年しなきゃいいのに,그럼 처음부터 유급하지 말았어야지
+SUB_1052,story/eg/story_eg_020,20,エアリス,フン　まあいい…… / そこの新入り　屋上で待ってるよ,흥 뭐 됐어…… 거기 신입 / 옥상에서 기다릴게
+SUB_1053,story/eg/story_eg_020,21,ザックス,もしかしてセンセイ / 結局　校舎裏の奥に行っちゃった？,혹시 선생님 / 결국 건물 뒤쪽 안으로 가 버렸어?
+SUB_1054,story/eg/story_eg_020,22,,あなたは　申しわけなさそうに / うなずき返した,당신은 미안한 듯이 / 고개를 끄덕였다
+SUB_1055,story/eg/story_eg_020,23,ザックス,……やっぱりか……忠告したのに / まあ　行っちゃったなら仕方ない……,……역시나…… 충고했는데 / 뭐 간 거면 어쩔 수 없지……
+SUB_1056,story/eg/story_eg_020,24,ザックス,俺が　なんとかするしかないな……,내가 어떻게든 하는 수밖에 없겠네……
+SUB_1057,story/eg/story_eg_020,25,バレット,おいこら　ザックス　どこにいく!? / 授業中だぞ　戻ってこい!!,이봐 잭스 어디 가!? / 수업 중이다 돌아와!!
+SUB_1058,story/eg/story_eg_020,26,バレット,実習生　何か事情を知ってそうだな？,실습생 뭔가 사정을 아는 모양이군?
+SUB_1059,story/eg/story_eg_020,27,バレット,今すぐ　ザックスを連れ戻してくれ,지금 당장 잭스를 데려와 주게
+SUB_1060,story/eg/story_eg_021,1,,……,……
+SUB_1061,story/eg/story_eg_021,2,,…………,…………
+SUB_1062,story/eg/story_eg_021,3,,………………,………………
+SUB_1063,story/eg/story_eg_021,4,ザックス,あ　センセイ……来たのか,아 선생님…… 왔어?
+SUB_1064,story/eg/story_eg_021,5,ザックス,エアリスは　まだ来てないよ,에어리스는 아직 안 왔어
+SUB_1065,story/eg/story_eg_021,6,,気になったあなたは　ザックスに / エアリスと知り合いなのかと質問した,궁금해진 당신은 잭스에게 / 에어리스와 아는 사이냐고 물었다
+SUB_1066,story/eg/story_eg_021,7,ザックス,うん　まあちょっと複雑だけどね,응 뭐 좀 복잡하지만
+SUB_1067,story/eg/story_eg_021,8,ザックス,エアリスとは同級生で　小学校から一緒だった,에어리스와는 동급생이고 초등학교 때부터 같이였어
+SUB_1068,story/eg/story_eg_021,9,ザックス,あいつは少し特殊な生い立ちだったから / 俺みたいなのと気があったのかも,걔는 좀 특수한 성장 과정이었거든 / 나 같은 녀석과 마음이 맞았는지도 몰라
+SUB_1069,story/eg/story_eg_021,10,ザックス,『チーム聖闘螺』の総長になったのも / 俺の『喧嘩1ST』に対抗するためなんだ,'팀 세트라' 총장이 된 것도 / 내 '싸움 퍼스트'에 대항하기 위해서야
+SUB_1070,story/eg/story_eg_021,11,ザックス,それなのに俺が留年しちまって　ヘソ曲げてんだ,그런데 내가 유급해 버려서 삐져 있어
+SUB_1071,story/eg/story_eg_021,12,ザックス,ああ見えて　寂しがり屋で / 花を大切に育てるヤツなんだ,저래 보여도 외로움을 타고 / 꽃을 소중히 키우는 녀석이야
+SUB_1072,story/eg/story_eg_021,13,ザックス,どうしたら素直になれるのかな……,어떻게 하면 솔직해질 수 있을까……
+SUB_1073,story/eg/story_eg_021,14,エアリス,逃げずに来たんだね　新入り,도망치지 않고 왔구나 신입
+SUB_1074,story/eg/story_eg_021,15,エアリス,昨日の落とし前　つけようか,어제 일의 값을 치르게 해 줄까
+SUB_1075,story/eg/story_eg_021,16,妹分E,姉御の聖域を荒らしたからには / ただじゃおかないよ,누님의 성역을 어지럽혔으니 / 그냥은 안 넘어가
+SUB_1076,story/eg/story_eg_021,17,妹分C,覚悟しな　新入り！,각오해라 신입!
+SUB_1077,story/eg/story_eg_021,18,エアリス,来ないなら……こっちから行くよ,안 오면…… 이쪽에서 간다
+SUB_1078,story/eg/story_eg_021,19,,あなたが花を踏み荒らしたことを謝罪したくても / エアリス達は聞く耳を持たなかった,당신이 꽃을 밟은 것을 사과하려 해도 / 에어리스 일행은 들으려 하지 않았다
+SUB_1079,story/eg/story_eg_021,20,ザックス,今回の責任は俺にもある,이번 일은 나한테도 책임이 있어
+SUB_1080,story/eg/story_eg_021,21,ザックス,ふたりがエアリスの花壇に行くのを / 止めきれなかった,두 사람이 에어리스의 화단에 가는 것을 / 막지 못했어
+SUB_1081,story/eg/story_eg_021,22,ザックス,その勝負　代わりに俺が受けて立つ！,그 승부 대신 내가 받아 주겠어!
+SUB_1082,story/eg/story_eg_021,23,エアリス,なんだって!?,뭐라고!?
+SUB_1083,story/eg/story_eg_021,24,妹分E,ザックスは　ひっこんでな！,잭스는 빠져!
+SUB_1084,story/eg/story_eg_021,25,妹分C,余計な手出しはするんじゃないよ！,쓸데없이 끼어들지 마!
+SUB_1085,story/eg/story_eg_021,26,ザックス,じゃあエアリス　賭け勝負といこう,그럼 에어리스 내기 승부로 하자
+SUB_1086,story/eg/story_eg_021,27,ザックス,エアリスが勝ったら　エアリスの好きにする,에어리스가 이기면 에어리스 마음대로 해
+SUB_1087,story/eg/story_eg_021,28,ザックス,俺が勝ったら　エアリスは俺の言うことを聞く / どうだ？,내가 이기면 에어리스는 내 말을 들어 / 어때?
+SUB_1088,story/eg/story_eg_021,29,エアリス,ふんっ　面白い,흥 재밌네
+SUB_1089,story/eg/story_eg_021,30,エアリス,あとで吠え面かくんじゃないよ！,나중에 울상 짓지나 마!
+SUB_1090,story/eg/story_eg_022,1,妹分E,つ……強い……,강 강해……
+SUB_1091,story/eg/story_eg_022,2,妹分C,これが『喧嘩1ST』の実力……,이게 '싸움 퍼스트'의 실력……
+SUB_1092,story/eg/story_eg_022,3,エアリス,ザックス　やっと本気で来たね……完敗だ,잭스 드디어 진심으로 왔구나…… 완패야
+SUB_1093,story/eg/story_eg_022,4,ザックス,ああ　負けられない戦いだからね,응 질 수 없는 싸움이니까
+SUB_1094,story/eg/story_eg_022,5,ザックス,さあエアリス　約束通り俺の言うこときいてもらうよ,자 에어리스 약속대로 내 말을 들어 줘야겠어
+SUB_1095,story/eg/story_eg_022,6,ザックス,エアリス　無理してないで不良なんかやめろよ……,에어리스 무리하지 말고 불량 같은 건 그만둬……
+SUB_1096,story/eg/story_eg_022,7,エアリス,断る！　無理なんてしてない！ / だからザックスの言う通りにはできない！,거절한다! 무리 같은 거 안 해! / 그러니까 잭스 말대로는 못 해!
+SUB_1097,story/eg/story_eg_022,8,ザックス,花を育ててること　カッコ悪いと思ってんだろ？,꽃을 키우는 게 창피하다고 생각하지?
+SUB_1098,story/eg/story_eg_022,9,ザックス,本当は花が大好きなくせに,사실은 꽃을 엄청 좋아하면서
+SUB_1099,story/eg/story_eg_022,10,エアリス,当然だよ　総長の示し　つかないからね,당연하지 총장 체면이 안 서잖아
+SUB_1100,story/eg/story_eg_022,11,ザックス,示しも何も　七高の生徒ならみんな知ってるぜ / エアリスは花が好きだってな,체면이고 뭐고 7고 학생이면 다 알아 / 에어리스는 꽃을 좋아한다는 걸
+SUB_1101,story/eg/story_eg_022,12,エアリス,どういう……意味？,무슨…… 뜻이야?
+SUB_1102,story/eg/story_eg_022,13,エアリス,わたしが花を育ててること…… / 学校のみんな　知ってるの……？,내가 꽃을 키운다는 거…… / 학교 애들 다 아는 거야……?
+SUB_1103,story/eg/story_eg_022,14,妹分E,……すみません　姉御,……죄송해요 누님
+SUB_1104,story/eg/story_eg_022,15,妹分C,あたしらでも広がる噂は　止められなくて,저희도 퍼지는 소문은 막을 수 없었어요
+SUB_1105,story/eg/story_eg_022,16,妹分E&C,姉御が気づかないように　今まで黙ってました!!,누님이 눈치채지 못하게 지금까지 말 안 했어요!!
+SUB_1106,story/eg/story_eg_022,17,エアリス,そんな……,그런……
+SUB_1107,story/eg/story_eg_022,18,ザックス,だから　無理しても意味ないってこと,그러니까 무리해 봤자 의미 없다는 거지
+SUB_1108,story/eg/story_eg_022,19,ザックス,みんな　本当のエアリス…… / 花を大切に育てるエアリスに会いたがってるぜ,다들 진짜 에어리스…… / 꽃을 소중히 키우는 에어리스를 만나고 싶어 해
+SUB_1109,story/eg/story_eg_022,20,エアリス,そういうザックスはどうなの？,그러는 잭스는 어떤데?
+SUB_1110,story/eg/story_eg_022,21,エアリス,ザックスだって　もう喧嘩に飽きてるでしょ？,잭스도 이제 싸움에 질렸잖아?
+SUB_1111,story/eg/story_eg_022,22,ザックス,まあ……ね,뭐…… 그렇지
+SUB_1112,story/eg/story_eg_022,23,バレット,こぉらぁぁぁぁ!!,이노오오옴들!!
+SUB_1113,story/eg/story_eg_022,24,バレット,おまえら　さっさと授業に戻れ!!,너희 어서 수업으로 돌아가!!
+SUB_1114,story/eg/story_eg_022,25,バレット,授業をサボるなら　野球をしろ　野球を!!,수업을 땡땡이칠 거면 야구를 해라 야구를!!
+SUB_1115,story/eg/story_eg_022,26,ザックス,野球……？,야구……?
+SUB_1116,story/eg/story_eg_022,27,ザックス,野球っていや　御土我留市の最強は / 神羅学院高等部だな……よし！,야구라고 하면 미드가르시 최강은 / 신라 학원 고등부지…… 좋아!
+SUB_1117,story/eg/story_eg_022,28,バレット,おいザックス　授業に戻れ！ / こら　逃げるな!!,어이 잭스 수업으로 돌아와라! / 이놈 도망치지 마!!
+SUB_1118,story/eg/story_eg_022,29,,何かをひらめいた様子のザックスはそのまま下校し / あなたとエアリスが屋上にとり残された,뭔가 번뜩인 듯한 잭스는 그대로 하교했고 / 당신과 에어리스가 옥상에 남겨졌다
+SUB_1119,story/eg/story_eg_022,30,,ようやく　あなたは / エアリスに謝るチャンスをつかんだ,마침내 당신은 / 에어리스에게 사과할 기회를 잡았다
+SUB_1120,story/eg/story_eg_023,1,エアリス,……花壇に入ったの　わざとじゃなかったのか / その言葉　信じるよ,……화단에 들어간 건 일부러가 아니었구나 / 그 말 믿을게
+SUB_1121,story/eg/story_eg_023,2,エアリス,わたしらも　付け回すようなことして悪かった,우리도 따라붙고 그러는 짓을 해서 미안했어
+SUB_1122,story/eg/story_eg_023,3,エアリス,だから　お互い様ってことにしよう,그러니까 피장파장이라고 하자
+SUB_1123,story/eg/story_eg_023,4,妹分E,姉御はただ　新入りと話したかっただけなんだ,누님은 그냥 신입이랑 얘기하고 싶었던 것뿐이야
+SUB_1124,story/eg/story_eg_023,5,妹分C,拳で語り合って　わかり合いたかったんだよ,주먹으로 대화해서 서로를 알고 싶었던 거야
+SUB_1125,story/eg/story_eg_023,6,エアリス,ふたりとも　しゃべりすぎだよ！,둘 다 말이 너무 많아!
+SUB_1126,story/eg/story_eg_023,7,妹分E&C,す　すいません！,죄 죄송합니다!
+SUB_1127,story/eg/story_eg_023,8,エアリス,さあ　みんな　行くよ,자 다들 가자
+SUB_1128,story/eg/story_eg_023,9,妹分E,承知です　姉御！,알겠습니다 누님!
+SUB_1129,story/eg/story_eg_023,10,妹分C,ずっと姉御についていきます！,영원히 누님을 따르겠습니다!
+SUB_1130,story/eg/story_eg_024,1,エアリス,……それはもういいよ / 学校のみんなにもバレてたし……,……그건 이제 됐어 / 학교 애들한테도 들켰고……
+SUB_1131,story/eg/story_eg_024,2,エアリス,わたしらも　付け回すようなことして悪かった,우리도 따라붙고 그러는 짓을 해서 미안했어
+SUB_1132,story/eg/story_eg_024,3,エアリス,だから　お互い様ってことにしよう,그러니까 피장파장이라고 하자
+SUB_1133,story/eg/story_eg_024,4,妹分E,姉御はただ　新入りと話したかっただけなんだ,누님은 그냥 신입이랑 얘기하고 싶었던 것뿐이야
+SUB_1134,story/eg/story_eg_024,5,妹分C,拳で語り合って　わかり合いたかったんだよ,주먹으로 대화해서 서로를 알고 싶었던 거야
+SUB_1135,story/eg/story_eg_024,6,エアリス,ふたりとも　しゃべりすぎだよ！,둘 다 말이 너무 많아!
+SUB_1136,story/eg/story_eg_024,7,妹分E&C,す　すいません！,죄 죄송합니다!
+SUB_1137,story/eg/story_eg_024,8,エアリス,さあ　みんな　行くよ,자 다들 가자
+SUB_1138,story/eg/story_eg_024,9,妹分E,承知です　姉御！,알겠습니다 누님!
+SUB_1139,story/eg/story_eg_024,10,妹分C,ずっと姉御についていきます！,영원히 누님을 따르겠습니다!
+SUB_1140,story/eg/story_eg_030,1,,教育実習　四日目――,교육 실습 나흘째――
+SUB_1141,story/eg/story_eg_030,2,,これまでのトラブルが嘘のように平和な一日だった,지금까지의 소동이 거짓말 같은 평화로운 하루였다
+SUB_1142,story/eg/story_eg_030,3,,あなたは　この三日間でたまった報告書を片づけ / 疲れた足取りで帰路についた,당신은 이 사흘간 쌓인 보고서를 처리하고 / 지친 발걸음으로 귀갓길에 올랐다
+SUB_1143,story/eg/story_eg_030,4,ティファ,あ　センセイ,아 선생님
+SUB_1144,story/eg/story_eg_030,5,,声を掛けられたあなたが / 振り返るとティファがいた,부르는 소리에 당신이 / 돌아보니 티파가 있었다
+SUB_1145,story/eg/story_eg_030,6,ティファ,クラウド　見かけませんでしたか？,클라우드 못 보셨어요?
+SUB_1146,story/eg/story_eg_030,7,ティファ,昨日も今日も無断欠席で　心配で……,어제도 오늘도 무단결석이라 걱정돼서……
+SUB_1147,story/eg/story_eg_030,8,ティファ,家に行ってみたんですけど　いなかったんです,집에 가 봤는데 없었어요
+SUB_1148,story/eg/story_eg_030,9,ティファ,いつもなら公園で素振りをしてるんで / 来てみたんですけど……,평소라면 공원에서 스윙을 하고 있어서 / 와 봤는데……
+SUB_1149,story/eg/story_eg_030,10,ティファ,残念　空振りでした,아쉽게도 헛걸음이었네요
+SUB_1150,story/eg/story_eg_030,11,,……,……
+SUB_1151,story/eg/story_eg_030,12,,…………,…………
+SUB_1152,story/eg/story_eg_030,13,,………………,………………
+SUB_1153,story/eg/story_eg_030,14,ティファ,クラウドが不良に憧れるようになったのは / たぶん　私のせいなんです,클라우드가 불량에 동경을 갖게 된 건 / 아마 저 때문이에요
+SUB_1154,story/eg/story_eg_030,15,ティファ,中学を卒業した春休みに / 私が河川敷で不良に絡まれたことがあったんです,중학교를 졸업한 봄방학에 / 제가 강변에서 불량배들에게 시비를 당한 적이 있어요
+SUB_1155,story/eg/story_eg_030,16,ティファ,一緒にいたクラウドが助けてくれたんですが / ボコボコにされてしまって,같이 있던 클라우드가 도와줬는데 / 흠씬 두들겨 맞고 말았어요
+SUB_1156,story/eg/story_eg_030,17,ティファ,高校に入ったら / 『喧嘩1ST』を目指すって言いだして,고등학교에 들어가면 / '싸움 퍼스트'를 노리겠다고 말하기 시작했어요
+SUB_1157,story/eg/story_eg_030,18,ティファ,野球もやめてひとりで黙々と / 素振りするようになったんです,야구도 그만두고 혼자 묵묵히 / 스윙을 하게 됐어요
+SUB_1158,story/eg/story_eg_030,19,ティファ,そんなクラウドを見てられなくて…… / ただ　昔のようなクラウドに戻ってほしいんです,그런 클라우드를 지켜볼 수가 없어서…… / 그냥 옛날의 클라우드로 돌아왔으면 해요
+SUB_1159,story/eg/story_eg_030,20,ティファ,センセイには無理なお願いをしたと思ってます / でも　もう少しだけ力を貸してください！,선생님께 무리한 부탁을 했다고 생각해요 / 하지만 조금만 더 힘을 빌려주세요!
+SUB_1160,story/eg/story_eg_030,21,ティファ,それじゃ　私は帰ります / センセイ　また明日！,그럼 전 돌아갈게요 / 선생님 내일 또 봬요!
+SUB_1161,story/eg/story_eg_030,22,,……,……
+SUB_1162,story/eg/story_eg_030,23,,…………,…………
+SUB_1163,story/eg/story_eg_030,24,,………………,………………
+SUB_1164,story/eg/story_eg_030,25,クラウド,ティファは　帰ったか？,티파는 갔어?
+SUB_1165,story/eg/story_eg_030,26,,タイミングよく現れたクラウドに / あなたはうなずいてみせた,때마침 나타난 클라우드에게 / 당신은 고개를 끄덕여 보였다
+SUB_1166,story/eg/story_eg_030,27,クラウド,……そ　そうか,……그 그런가
+SUB_1167,story/eg/story_eg_030,28,クラウド,ふぅ,후
+SUB_1168,story/eg/story_eg_030,29,,あなたはクラウドが隠れていた理由を聞いた,당신은 클라우드가 숨어 있던 이유를 물었다
+SUB_1169,story/eg/story_eg_030,30,クラウド,別に……隠れていたわけじゃ　ない,딱히…… 숨어 있던 게 아니야
+SUB_1170,story/eg/story_eg_030,31,クラウド,ただ　茂みの中にいると落ち着くんだ,그냥 수풀 속에 있으면 마음이 편해져서
+SUB_1171,story/eg/story_eg_030,32,,見え透いた嘘をつくクラウドに　あなたは言葉を / 掛けようとするが　いい言葉が思いつかなかった,뻔한 거짓말을 하는 클라우드에게 당신은 말을 / 걸려 했지만 좋은 말이 떠오르지 않았다
+SUB_1172,story/eg/story_eg_030,33,エアリス,いつまで　にらめっこしてるの!?,언제까지 서로 노려보고 있을 거야!?
+SUB_1173,story/eg/story_eg_030,34,クラウド,あんた……『チーム聖闘螺』の総長……エアリス,당신…… '팀 세트라'의 총장…… 에어리스
+SUB_1174,story/eg/story_eg_030,35,エアリス,ちゃんと話すのは初めてだったね　クラウド,제대로 얘기하는 건 처음이네 클라우드
+SUB_1175,story/eg/story_eg_030,36,クラウド,あ　ああ,아 응
+SUB_1176,story/eg/story_eg_031,1,エアリス,……なんで公園にいるのかって？,……왜 공원에 있느냐고?
+SUB_1177,story/eg/story_eg_031,2,エアリス,べ　別におまえの話を / 立ち聞きしにきたわけじゃないよ！,딱 딱히 네 이야기를 / 엿들으러 온 게 아니야!
+SUB_1178,story/eg/story_eg_031,3,エアリス,公園の花　見に来ただけ / そしたら　おまえらが話しこみはじめたんだ,공원 꽃을 보러 온 것뿐이야 / 그랬더니 너희가 얘기를 시작한 거야
+SUB_1179,story/eg/story_eg_031,4,,ザックスとエアリスの会話を思い出して / あなたの口元は自然と緩んだ,잭스와 에어리스의 대화를 떠올리자 / 당신의 입가가 저절로 풀어졌다
+SUB_1180,story/eg/story_eg_031,5,エアリス,おい　新入り / 何をニヤついてるんだ？,이봐 신입 / 뭘 실실 웃어?
+SUB_1181,story/eg/story_eg_031,6,エアリス,だって　ザックスと約束したからね / 自分の気持ちに素直になるって,그야 잭스랑 약속했으니까 / 내 마음에 솔직해지겠다고
+SUB_1182,story/eg/story_eg_031,7,エアリス,それより　クラウドに話があったんだ,그보다 클라우드에게 할 얘기가 있었어
+SUB_1183,story/eg/story_eg_031,8,クラウド,お　俺に？,나 나한테?
+SUB_1184,story/eg/story_eg_031,9,エアリス,新入りとは話がついたけど / おまえとは　まだだ,신입과는 얘기가 끝났지만 / 너와는 아직이야
+SUB_1185,story/eg/story_eg_031,10,エアリス,クラウド　明日　屋上に来な！ / キッチリ落とし前をつけるよ,클라우드 내일 옥상으로 와! / 확실히 결판을 내 주겠어
+SUB_1186,story/eg/story_eg_031,11,クラウド,あんたが　俺と喧嘩勝負するっていうのか？,당신이 나랑 싸움 승부를 하겠다는 거야?
+SUB_1187,story/eg/story_eg_031,12,エアリス,『喧嘩1ST』を目指してるんでしょ？　だったら / 『喧嘩2ND』のわたしに勝ってもらわないと,'싸움 퍼스트'를 노리고 있잖아? 그렇다면 / '싸움 세컨드'인 나를 이겨야지
+SUB_1188,story/eg/story_eg_031,13,エアリス,ザックスも呼んでおいたよ / 憧れのザックスの前で　倒してあげる,잭스도 불러 놨어 / 동경하는 잭스 앞에서 쓰러뜨려 줄게
+SUB_1189,story/eg/story_eg_031,14,,あなたはクラウドと歩きながら / ティファが喧嘩に反対していることを伝えた,당신은 클라우드와 걸으며 / 티파가 싸움에 반대하고 있다고 전했다
+SUB_1190,story/eg/story_eg_031,15,クラウド,でもザックスが来るなら　行かなきゃ……,하지만 잭스가 온다면 가야만 해……
+SUB_1191,story/eg/story_eg_031,16,クラウド,俺　ザックスに証明しないといけないんだ,나 잭스에게 증명해야 해
+SUB_1192,story/eg/story_eg_031,17,クラウド,センセイ……無断欠席して悪かった,선생님…… 무단결석해서 미안
+SUB_1193,story/eg/story_eg_031,18,クラウド,でもこの二日で　自分なりに何かつかめた / これで明日の喧嘩にはきっと勝てる！,하지만 이 이틀 동안 나름대로 뭔가 잡았어 / 이제 내일 싸움은 분명 이길 수 있어!
+SUB_1194,story/eg/story_eg_032,1,エアリス,……竹刀を振るために来たのかって？ / そんなの　公園じゃなくてもできるでしょ？,……죽도를 휘두르러 왔느냐고? / 그런 건 공원이 아니어도 할 수 있잖아?
+SUB_1195,story/eg/story_eg_032,2,エアリス,公園の花　見に来ただけ / そしたら　おまえらが話しこみはじめたんだ,공원 꽃을 보러 온 것뿐이야 / 그랬더니 너희가 얘기를 시작한 거야
+SUB_1196,story/eg/story_eg_032,3,,ザックスとエアリスの会話を思い出して / あなたの口元は自然と緩んだ,잭스와 에어리스의 대화를 떠올리자 / 당신의 입가가 저절로 풀어졌다
+SUB_1197,story/eg/story_eg_032,4,エアリス,おい　新入り / 何をニヤついてるんだ？,이봐 신입 / 뭘 실실 웃어?
+SUB_1198,story/eg/story_eg_032,5,エアリス,だって　ザックスと約束したからね / 自分の気持ちに素直になるって,그야 잭스랑 약속했으니까 / 내 마음에 솔직해지겠다고
+SUB_1199,story/eg/story_eg_032,6,エアリス,それより　クラウドに話があったんだ,그보다 클라우드에게 할 얘기가 있었어
+SUB_1200,story/eg/story_eg_032,7,クラウド,お　俺に？,나 나한테?
+SUB_1201,story/eg/story_eg_032,8,エアリス,新入りとは話がついたけど / おまえとは　まだだ,신입과는 얘기가 끝났지만 / 너와는 아직이야
+SUB_1202,story/eg/story_eg_032,9,エアリス,クラウド　明日　屋上に来な！ / キッチリ落とし前をつけるよ,클라우드 내일 옥상으로 와! / 확실히 결판을 내 주겠어
+SUB_1203,story/eg/story_eg_032,10,クラウド,あんたが　俺と喧嘩勝負するっていうのか？,당신이 나랑 싸움 승부를 하겠다는 거야?
+SUB_1204,story/eg/story_eg_032,11,エアリス,『喧嘩1ST』を目指してるんでしょ？　だったら / 『喧嘩2ND』のわたしに勝ってもらわないと,'싸움 퍼스트'를 노리고 있잖아? 그렇다면 / '싸움 세컨드'인 나를 이겨야지
+SUB_1205,story/eg/story_eg_032,12,エアリス,ザックスも呼んでおいたよ / 憧れのザックスの前で　倒してあげる,잭스도 불러 놨어 / 동경하는 잭스 앞에서 쓰러뜨려 줄게
+SUB_1206,story/eg/story_eg_032,13,,あなたはクラウドと歩きながら / ティファが喧嘩に反対していることを伝えた,당신은 클라우드와 걸으며 / 티파가 싸움에 반대하고 있다고 전했다
+SUB_1207,story/eg/story_eg_032,14,クラウド,でもザックスが来るなら　行かなきゃ……,하지만 잭스가 온다면 가야만 해……
+SUB_1208,story/eg/story_eg_032,15,クラウド,俺　ザックスに証明しないといけないんだ,나 잭스에게 증명해야 해
+SUB_1209,story/eg/story_eg_032,16,クラウド,センセイ……無断欠席して悪かった,선생님…… 무단결석해서 미안
+SUB_1210,story/eg/story_eg_032,17,クラウド,でもこの二日で　自分なりに何かつかめた / これで明日の喧嘩にはきっと勝てる！,하지만 이 이틀 동안 나름대로 뭔가 잡았어 / 이제 내일 싸움은 분명 이길 수 있어!
+SUB_1211,story/eg/story_eg_034,1,,教育実習　五日目――,교육 실습 닷새째――
+SUB_1212,story/eg/story_eg_034,2,,屋上では　クラウドとエアリスがにらみ合っていた,옥상에서는 클라우드와 에어리스가 노려보고 있었다
+SUB_1213,story/eg/story_eg_034,3,,騒ぎを知って駆けつけた多くの生徒の中には / ティファとザックスの姿もあった,소동을 알고 달려온 많은 학생들 중에는 / 티파와 잭스의 모습도 있었다
+SUB_1214,story/eg/story_eg_034,4,,喧嘩を止められなかったあなたは / ただ　ふたりを見守ることしかできなかった――,싸움을 막지 못한 당신은 / 그저 두 사람을 지켜볼 수밖에 없었다――
+SUB_1215,story/eg/story_eg_034,5,クラウド,……,……
+SUB_1216,story/eg/story_eg_034,6,エアリス,……,……
+SUB_1217,story/eg/story_eg_034,7,ティファ,クラウド　やめて！ / やっと学校に来たと思ったら　喧嘩だなんて……,클라우드 그만해! / 겨우 학교에 왔나 했더니 싸움이라니……
+SUB_1218,story/eg/story_eg_034,8,ティファ,センセイも止めてください　お願いします！,선생님도 말려 주세요 부탁드려요!
+SUB_1219,story/eg/story_eg_034,9,,あなたは頼まれたものの / クラウドを説得できそうになかった,당신은 부탁을 받았지만 / 클라우드를 설득할 수 있을 것 같지 않았다
+SUB_1220,story/eg/story_eg_034,10,クラウド,ティファ　これだけは譲れないんだ,티파 이것만은 양보할 수 없어
+SUB_1221,story/eg/story_eg_034,11,ティファ,そんな……,그런……
+SUB_1222,story/eg/story_eg_034,12,ザックス,……,……
+SUB_1223,story/eg/story_eg_034,13,,その時　扉が勢いよく開き / 屋上に怒声が鳴り響いた,그때 문이 세차게 열리며 / 옥상에 고함이 울려 퍼졌다
+SUB_1224,story/eg/story_eg_034,14,バレット,こぉぉらぁぁぁぁ　おまえら何をしているんだ!!,이놈들아아아 너희 뭐 하는 짓이냐!!
+SUB_1225,story/eg/story_eg_034,15,ティファ,バレット先生!! / ふたりを止めてください！,바레트 선생님!! / 두 사람을 말려 주세요!
+SUB_1226,story/eg/story_eg_034,16,バレット,問題ばかり起こしやがって！ / こうなったら　オレがまとめて相手してやる,문제만 일으키고! / 이렇게 된 이상 내가 한꺼번에 상대해 주겠다
+SUB_1227,story/eg/story_eg_034,17,ティファ,バ　バレット先生!? / 何を言いだすんですか!?,바 바레트 선생님!? / 무슨 말씀을 하시는 거예요!?
+SUB_1228,story/eg/story_eg_034,18,バレット,オレも昔は　喧嘩でちょっと名が知れてたんだ / おまえら　ひよっこには負けねえぞ！,나도 옛날엔 싸움으로 좀 이름이 알려졌었다 / 너희 병아리들한테는 안 진다!
+SUB_1229,story/eg/story_eg_034,19,バレット,その代わり　オレが勝ったら / 全員　野球部に入ってもらう！,그 대신 내가 이기면 / 전원 야구부에 들어와라!
+SUB_1230,story/eg/story_eg_034,20,エアリス,かまわないよ　どうせ勝つのはわたしだから,상관없어 어차피 이기는 건 나니까
+SUB_1231,story/eg/story_eg_034,21,バレット,野球で鍛えてたこのオレが / おまえごときに負けねえよ！,야구로 단련한 이 몸이 / 네깟 것에게 질 리 없지!
+SUB_1232,story/eg/story_eg_034,22,ザックス,バレット先生　本当に空気を読まないねえ,바레트 선생님 정말 분위기 파악 못 하시네
+SUB_1233,story/eg/story_eg_034,23,バレット,うるさい　オレが読むのは球種だけだ！,시끄럽다! 내가 읽는 건 구종뿐이다!
+SUB_1234,story/eg/story_eg_034,24,バレット,クラウド　まずはおまえが相手だ,클라우드 우선 네가 상대다
+SUB_1235,story/eg/story_eg_034,25,クラウド,なんでだよ……,왜 그런 거야……
+SUB_1236,story/eg/story_eg_034,26,バレット,ふん　おまえは野球のほうが合っている,흥 너는 야구가 더 어울린다
+SUB_1237,story/eg/story_eg_034,27,バレット,さあ　クラウド　かかってこい!!,자 클라우드 덤벼라!!
+SUB_1238,story/eg/story_eg_034,28,クラウド,仕方ない……,어쩔 수 없군……
+SUB_1239,story/eg/story_eg_035,1,バレット,くそっ　このオレが負けるだと……！,젠장 내가 지다니……!
+SUB_1240,story/eg/story_eg_035,2,クラウド,当然だ……,당연하지……
+SUB_1241,story/eg/story_eg_035,3,バレット,クラウドを野球部に入れたかったのに……,클라우드를 야구부에 넣고 싶었는데……
+SUB_1242,story/eg/story_eg_035,4,バレット,いや　オレはあきらめないぞ　うぉぉぉ！,아니 난 포기하지 않는다 우오오!
+SUB_1243,story/eg/story_eg_035,5,バレット,なんとしても　おまえに野球をやらせる！,어떻게든 너한테 야구를 시키겠다!
+SUB_1244,story/eg/story_eg_035,6,バレット,おまえの優れた力を最大限に活かせるのは / 野球部だけだ,너의 뛰어난 힘을 최대한 살릴 수 있는 건 / 야구부뿐이다
+SUB_1245,story/eg/story_eg_035,7,バレット,そして御土我留市最強の神羅学院を倒して / 全国制覇するんだ！,그리고 미드가르시 최강 신라 학원을 쓰러뜨리고 / 전국을 제패하는 거다!
+SUB_1246,story/eg/story_eg_035,8,ティファ,バレット先生……野球の事しか考えてない……,바레트 선생님…… 야구 생각밖에 안 하시네……
+SUB_1247,story/eg/story_eg_035,9,ザックス,なんでそんなに野球に夢中なんだ　バレット先生？,왜 그렇게 야구에 푹 빠져 계세요 바레트 선생님?
+SUB_1248,story/eg/story_eg_035,10,バレット,野球は奥が深いからな！ / 勝敗には　いろんな要素が複雑に絡みあってるんだ,야구는 깊이가 있으니까! / 승패에는 여러 요소가 복잡하게 얽혀 있다
+SUB_1249,story/eg/story_eg_035,11,バレット,守備なら　戦況やバッターの性格から / いかに配球を組み立てるか……,수비라면 전황과 타자의 성격에서 / 어떻게 볼 배합을 짜느냐……
+SUB_1250,story/eg/story_eg_035,12,バレット,打者なら　状況に応じて / いかにボールを打ちまわすか……,타자라면 상황에 따라 / 어떻게 공을 쳐서 보내느냐……
+SUB_1251,story/eg/story_eg_035,13,バレット,天才の個人プレーだけじゃ　試合には勝てない,천재의 개인 플레이만으로는 시합에 이길 수 없다
+SUB_1252,story/eg/story_eg_035,14,バレット,メンバー同士で得手と不得手 / ミスを補いあって　初めて勝てる！,멤버끼리 장단점을 / 실수를 서로 메워야 비로소 이긴다!
+SUB_1253,story/eg/story_eg_035,15,ザックス,へえ～　よくわかんないけど / 熱意だけはよくわかった……,헤~ 잘 모르겠지만 / 열정만큼은 잘 알겠네……
+SUB_1254,story/eg/story_eg_035,16,ザックス,そんなに熱くなれたら / 退屈なんてしないだろうな……,그렇게 뜨거워질 수 있다면 / 지루할 틈은 없겠네……
+SUB_1255,story/eg/story_eg_035,17,バレット,そう　野球ってのは人生そのものなんだ！,그래 야구란 인생 그 자체다!
+SUB_1256,story/eg/story_eg_035,18,バレット,クラウド　おまえも野球をやれ！ / やればわかる！,클라우드 너도 야구를 해라! / 해 보면 안다!
+SUB_1257,story/eg/story_eg_035,19,クラウド,……どうしてそうなる？,……왜 그렇게 되는 거야?
+SUB_1258,story/eg/story_eg_035,20,クラウド,野球はしない / 俺は……ザックスに勝たないといけないから,야구는 안 해 / 나는…… 잭스를 이겨야 하니까
+SUB_1259,story/eg/story_eg_035,21,クラウド,ティファに　俺の強さを見せたいんだ,티파에게 내 강함을 보여 주고 싶어
+SUB_1260,story/eg/story_eg_035,22,ティファ,クラウド……,클라우드……
+SUB_1261,story/eg/story_eg_036,1,クラウド,ティファが不良達に絡まれた時　俺はティファを / 守れず　通りがかりのザックスに助けられた,티파가 불량배들에게 시비를 당했을 때 나는 티파를 / 지키지 못하고 지나가던 잭스가 도와줬어
+SUB_1262,story/eg/story_eg_036,2,クラウド,その日から　ザックスが俺の目標になった,그날부터 잭스가 내 목표가 됐어
+SUB_1263,story/eg/story_eg_036,3,クラウド,だから　ザックスから『喧嘩1ST』を奪って / 俺の強さを証明するんだ,그러니까 잭스에게서 '싸움 퍼스트'를 빼앗아 / 내 강함을 증명할 거야
+SUB_1264,story/eg/story_eg_036,4,クラウド,あの日　河川敷でかなわなかった俺の願いを / かなえるために……！,그날 강변에서 이루지 못한 내 소원을 / 이루기 위해……!
+SUB_1265,story/eg/story_eg_036,5,ティファ,私はあの時　クラウドに助けてもらったと思ってる！ / だから喧嘩なんてやめて！,난 그때 클라우드가 도와줬다고 생각해! / 그러니까 싸움 같은 건 그만둬!
+SUB_1266,story/eg/story_eg_036,6,クラウド,ザックスに勝たないと / 俺が俺に納得できない……,잭스를 이기지 못하면 / 내가 나 자신을 납득할 수 없어……
+SUB_1267,story/eg/story_eg_036,7,エアリス,その前に　わたしがここで叩きのめす,그 전에 내가 여기서 때려눕힐게
+SUB_1268,story/eg/story_eg_036,8,ザックス,エアリス　その勝負　俺に譲ってくれ,에어리스 그 승부 나한테 양보해 줘
+SUB_1269,story/eg/story_eg_036,9,エアリス,これはわたしとクラウドの決闘だよ,이건 나랑 클라우드의 결투야
+SUB_1270,story/eg/story_eg_036,10,ザックス,わりぃ　ちょっと事情が変わった,미안 좀 사정이 바뀌었어
+SUB_1271,story/eg/story_eg_036,11,エアリス,そこまで言うなら　仕方ない……,그렇게까지 말한다면 어쩔 수 없지……
+SUB_1272,story/eg/story_eg_036,12,クラウド,勝負してくれるのか　ザックス？,승부해 주는 거야 잭스?
+SUB_1273,story/eg/story_eg_036,13,ザックス,ああ　放課後　あの河川敷で待ってるぜ,응 방과 후에 그 강변에서 기다릴게
+SUB_1274,story/eg/story_eg_036,14,クラウド,……わかった,……알았어
+SUB_1275,story/eg/story_eg_036,15,ティファ,バレット先生　ふたりを止めてください！,바레트 선생님 두 사람을 말려 주세요!
+SUB_1276,story/eg/story_eg_036,16,バレット,う　ううむ……,우 우음……
+SUB_1277,story/eg/story_eg_036,17,バレット,ティファ　この喧嘩は止められない,티파 이 싸움은 말릴 수 없다
+SUB_1278,story/eg/story_eg_036,18,ティファ,どうして　ですか？,어째서요?
+SUB_1279,story/eg/story_eg_036,19,エアリス,覚悟が決まった不良ってのは / 拳で語り合うもんなんだ,각오를 다진 불량은 / 주먹으로 대화하는 법이야
+SUB_1280,story/eg/story_eg_036,20,エアリス,ティファはクラウドの幼馴染なんだろ？ / だったらヤツの本気　応援してあげな,티파는 클라우드의 소꿉친구지? / 그럼 그 녀석의 진심을 응원해 줘
+SUB_1281,story/eg/story_eg_036,21,ティファ,……,……
+SUB_1282,story/eg/story_eg_036,22,クラウド,この喧嘩　遠慮はしない,이 싸움 사양하지 않겠어
+SUB_1283,story/eg/story_eg_040,1,,放課後――,방과 후――
+SUB_1284,story/eg/story_eg_040,2,,クラウドとザックスの決闘を見とどけるために / あなた達は河川敷に集まった,클라우드와 잭스의 결투를 지켜보기 위해 / 당신들은 강변에 모였다
+SUB_1285,story/eg/story_eg_040,3,ザックス,よっ　来たか,여 왔냐
+SUB_1286,story/eg/story_eg_040,4,クラウド,準備はできている,준비는 됐어
+SUB_1287,story/eg/story_eg_040,5,ティファ,クラウド……,클라우드……
+SUB_1288,story/eg/story_eg_040,6,妹分E,これはすごい喧嘩になりそうっすね　姉御！,엄청난 싸움이 될 것 같네요 누님!
+SUB_1289,story/eg/story_eg_040,7,妹分C,こっちまで手に汗を　にぎっちまう……！,이쪽까지 손에 땀이 나네……!
+SUB_1290,story/eg/story_eg_040,8,エアリス,ああ　しっかり目に焼きつけよう / 『喧嘩1ST』を賭けたふたりの戦いを　ね,그래 똑똑히 눈에 새겨 두자 / '싸움 퍼스트'를 건 두 사람의 싸움을 말이야
+SUB_1291,story/eg/story_eg_040,9,ティファ,クラウドの本気……見とどけるよ,클라우드의 진심…… 지켜볼게
+SUB_1292,story/eg/story_eg_040,10,バレット,待て待て！,잠깐 잠깐!
+SUB_1293,story/eg/story_eg_040,11,バレット,喧嘩には立会人が必要だろ!?,싸움에는 입회인이 필요하잖아!?
+SUB_1294,story/eg/story_eg_040,12,バレット,『チーム暴乱散（あばらんち）』 / 元リーダーのオレが引き受けるぜ！,'팀 아발란치' / 전 리더인 내가 맡겠다!
+SUB_1295,story/eg/story_eg_040,13,ザックス,バレット先生　頼む！,바레트 선생님 부탁해요!
+SUB_1296,story/eg/story_eg_040,14,クラウド,ザックス　全力で行くぞ,잭스 전력으로 간다
+SUB_1297,story/eg/story_eg_040,15,ザックス,よっしゃあ！ / かかってこい　クラウド!!,좋았어! / 덤벼라 클라우드!!
+SUB_1298,story/eg/story_eg_040,16,バレット,勝負……,승부……
+SUB_1299,story/eg/story_eg_040,17,バレット,はじめっ!!,시작!!
+SUB_1300,story/eg/story_eg_041,1,クラウド,先に手を打つ！,선수를 치겠다!
+SUB_1301,story/eg/story_eg_041,2,ザックス,こわいもの知らずだな！,무서운 줄을 모르는구나!
+SUB_1302,story/eg/story_eg_041,3,クラウド,好きにはさせない!!,네 마음대로는 안 돼!!
+SUB_1303,story/eg/story_eg_041,4,ザックス,こりゃ　骨が折れそうだ！,이거 뼈 좀 부러지겠는데!
+SUB_1304,story/eg/story_eg_041,5,クラウド,殲滅する！,섬멸한다!
+SUB_1305,story/eg/story_eg_041,6,ザックス,げぇっ！　マジ!?,으엑! 진짜!?
+SUB_1306,story/eg/story_eg_041,7,クラウド,やったか？,해치웠나?
+SUB_1307,story/eg/story_eg_041,8,ザックス,甘いねぇ……,물러 터졌네……
+SUB_1308,story/eg/story_eg_041,9,ザックス,限界突破ッ！,한계 돌파!
+SUB_1309,story/eg/story_eg_041,10,クラウド,ぐはっ……,크헉……
+SUB_1310,story/eg/story_eg_041,11,クラウド,これが俺の限界か……,이게 내 한계인가……
+SUB_1311,story/eg/story_eg_041,12,ザックス,ふぅ　あぶない,후 위험했다
+SUB_1312,story/eg/story_eg_041,13,ザックス,俺をここまで追いつめるなんて / 素質あるぜ　クラ……ウ……,나를 여기까지 몰아붙이다니 / 소질 있어 클라……우……
+SUB_1313,story/eg/story_eg_042,1,ティファ,ふたりとも起き上がれなくなるまで殴り合うなんて / ホント世話が焼けちゃう……,둘 다 일어나지 못할 때까지 치고받다니 / 정말 손이 많이 가네……
+SUB_1314,story/eg/story_eg_042,2,エアリス,不良ってのはそういうものだよ,불량이란 게 그런 법이야
+SUB_1315,story/eg/story_eg_042,3,ティファ,不器用なんですね　不良って,서투르네요 불량이란
+SUB_1316,story/eg/story_eg_042,4,エアリス,自分の魂の声に忠実なのさ,자기 영혼의 목소리에 충실한 거야
+SUB_1317,story/eg/story_eg_042,5,妹分E,さすがは姉御！,역시 누님!
+SUB_1318,story/eg/story_eg_042,6,妹分C,姉御の言う通りです！,누님 말씀이 맞아요!
+SUB_1319,story/eg/story_eg_042,7,ティファ,はあ　これから先　思いやられるな…… / ちゃんと卒業できるかな　あのふたり……,하아 앞날이 걱정되네…… / 제대로 졸업할 수 있을까 저 둘……
+SUB_1320,story/eg/story_eg_042,8,クラウド,完敗だ / 俺の力はザックスに及ばなかった……,완패야 / 내 힘은 잭스에게 미치지 못했어……
+SUB_1321,story/eg/story_eg_042,9,ザックス,そうか？　俺をここまで追い詰めたのは / クラウドが初めてだぜ,그래? 나를 여기까지 몰아붙인 건 / 클라우드가 처음이야
+SUB_1322,story/eg/story_eg_042,10,クラウド,そうなのか……？ / 本当なら　うれしいな,그런가……? / 사실이라면 기쁜데
+SUB_1323,story/eg/story_eg_042,11,クラウド,ザックス　俺はもっと力をつけて / 次こそ『喧嘩1ST』の座を奪う,잭스 난 더 힘을 길러서 / 다음엔 꼭 '싸움 퍼스트'의 자리를 빼앗을 거야
+SUB_1324,story/eg/story_eg_042,12,バレット,その前にオレと戦え　クラウド！ / そしてオレが勝ったら野球をしろ！,그 전에 나랑 싸워라 클라우드! / 그리고 내가 이기면 야구를 해라!
+SUB_1325,story/eg/story_eg_042,13,クラウド,また野球か…… / もう野球はしないと言ったはずだ,또 야구야…… / 이제 야구는 안 한다고 했을 텐데
+SUB_1326,story/eg/story_eg_042,14,バレット,ぐぬぬ……,으으윽……
+SUB_1327,story/eg/story_eg_042,15,ザックス,だったら　俺が野球部に入るよ！,그럼 내가 야구부에 들어갈게!
+SUB_1328,story/eg/story_eg_042,16,バレット,おい……おい！　ザックス！ / 野球の素晴らしさに気づいてくれたか！,어 어이! 잭스! / 야구의 훌륭함을 깨달았구나!
+SUB_1329,story/eg/story_eg_042,17,バレット,歓迎するぞ　うぉぉぉーーー！,환영한다 우오오오!
+SUB_1330,story/eg/story_eg_042,18,ザックス,俺　熱くなりたくて喧嘩に明け暮れたんだ,나 뜨거워지고 싶어서 싸움에 매달렸어
+SUB_1331,story/eg/story_eg_042,19,ザックス,でも　あっというまに『喧嘩1ST』になって / 手ごたえのない相手ばかりで退屈で……,하지만 순식간에 '싸움 퍼스트'가 되고 / 상대가 하나같이 시시해서 지루했어……
+SUB_1332,story/eg/story_eg_042,20,ザックス,気づいたら留年してた,정신 차리니 유급이었어
+SUB_1333,story/eg/story_eg_042,21,ザックス,喧嘩じゃ　熱くなれなかったんだ,싸움으로는 뜨거워질 수 없었어
+SUB_1334,story/eg/story_eg_042,22,ザックス,でも　バレット先生が熱く語る野球にピンときた,그런데 바레트 선생님이 열정적으로 말하는 야구에 꽂혔어
+SUB_1335,story/eg/story_eg_042,23,バレット,おう　一緒に熱い夢見ようぜ！,그래 같이 뜨거운 꿈을 꾸자!
+SUB_1336,story/eg/story_eg_042,24,ザックス,なあ　エアリス　俺と一緒に野球やろうぜ？ / 俺の言うことをきくっていう約束だったろ？,있잖아 에어리스 나랑 같이 야구하자? / 내 말을 듣는다는 약속이었잖아?
+SUB_1337,story/eg/story_eg_042,25,エアリス,わ　わたしが野球!? / やったことないけど……,내 내가 야구!? / 해 본 적 없는데……
+SUB_1338,story/eg/story_eg_042,26,ザックス,だから面白い　だろ？,그래서 재밌는 거지?
+SUB_1339,story/eg/story_eg_042,27,エアリス,うん　そうだね / わたしも入る　野球部,응 그러네 / 나도 들어갈게 야구부
+SUB_1340,story/eg/story_eg_042,28,妹分E,私も姉御についていきます！,저도 누님을 따라갈게요!
+SUB_1341,story/eg/story_eg_042,29,妹分C,私は肩に自信があります / 一緒に外野を守りましょう！,저는 어깨에 자신 있어요 / 같이 외야를 지켜요!
+SUB_1342,story/eg/story_eg_042,30,エアリス,七高の外野は『チーム聖闘螺』が守る！,7고 외야는 '팀 세트라'가 지킨다!
+SUB_1343,story/eg/story_eg_042,31,ザックス,はは　楽しくなってきた！,하하 재밌어졌다!
+SUB_1344,story/eg/story_eg_042,32,バレット,うぉぉぉ……ひさしぶりに野球の試合ができる……！,우오오…… 오랜만에 야구 시합을 할 수 있어……!
+SUB_1345,story/eg/story_eg_042,33,バレット,オレは　オレはうれしいぞぉぉぉぉ!!,나는 나는 기쁘다아아아!!
+SUB_1346,story/eg/story_eg_042,34,クラウド,ザックス……もう喧嘩はしないのか？,잭스…… 이제 싸움은 안 하는 거야?
+SUB_1347,story/eg/story_eg_042,35,ティファ,クラウドもザックスさんとしたいんでしょ　野球,클라우드도 잭스 씨랑 하고 싶잖아 야구
+SUB_1348,story/eg/story_eg_042,36,クラウド,お　俺が？ / 俺は『喧嘩1ST』を目指してて……,내 내가? / 난 '싸움 퍼스트'를 노리고 있는데……
+SUB_1349,story/eg/story_eg_042,37,ティファ,ザックスさんが言っていたでしょ / 喧嘩は退屈だって,잭스 씨가 말했잖아 / 싸움은 지루하다고
+SUB_1350,story/eg/story_eg_042,38,ティファ,クラウドは　私を守りたいって / 言ってくれたよね？,클라우드는 나를 지키고 싶다고 / 말해 줬었지?
+SUB_1351,story/eg/story_eg_042,39,ティファ,私が安心するのは / 好きなことをしてるクラウドを見てる時だよ,내가 안심하는 건 / 좋아하는 일을 하는 클라우드를 볼 때야
+SUB_1352,story/eg/story_eg_042,40,クラウド,……,……
+SUB_1353,story/eg/story_eg_042,41,ザックス,なあ　クラウド　俺と一緒に目指そうぜ？ / 野球のてっぺん……『野球1ST』をさ！,있잖아 클라우드 나랑 같이 노려 보자? / 야구의 정점…… '야구 퍼스트'를 말이야!
+SUB_1354,story/eg/story_eg_042,42,クラウド,一緒に『野球1ST』……,같이 '야구 퍼스트'……
+SUB_1355,story/eg/story_eg_042,43,クラウド,うん……よろしく　ザックス！,응…… 잘 부탁해 잭스!
+SUB_1356,story/eg/story_eg_042,44,ティファ,クラウド　本当に!?,클라우드 정말!?
+SUB_1357,story/eg/story_eg_042,45,クラウド,ああ / 野球なら　俺の方ができる,응 / 야구라면 내가 더 잘해
+SUB_1358,story/eg/story_eg_042,46,クラウド,『野球1ST』目指して　たっぷりしごいてやるよ,'야구 퍼스트'를 노리고 실컷 단련시켜 줄게
+SUB_1359,story/eg/story_eg_042,47,ザックス,そうこなくっちゃ！ / 次からはホームラン対決だ！,그래야지! / 다음부턴 홈런 대결이다!
+SUB_1360,story/eg/story_eg_042,48,バレット,来たぜ来たぜ来たぜ！ / 七高野球部　完全勝利の予感って奴がよ！,왔다 왔다 왔다! / 7고 야구부 완전 승리의 예감이라는 놈이!
+SUB_1361,story/eg/story_eg_042,49,バレット,クラウド　ザックス　エアリス達…… / 七高野球部の可能性は無限大だ！,클라우드 잭스 에어리스 일행…… / 7고 야구부의 가능성은 무한대다!
+SUB_1362,story/eg/story_eg_042,50,バレット,打倒　神羅学院高等部！ / 目指せ　全国大会優勝だ!!,타도 신라 학원 고등부! / 노려라 전국 대회 우승이다!!
+SUB_1363,story/eg/story_eg_042,51,,野球部に加入したクラウド達は / 同じ目標を目指して団結した,야구부에 가입한 클라우드 일행은 / 같은 목표를 향해 단결했다
+SUB_1364,story/eg/story_eg_042,52,,クラスの雰囲気まで明るくなり / 教室には楽し気な声が響き渡った――,반 분위기까지 밝아져 / 교실에는 즐거운 목소리가 울려 퍼졌다――
+SUB_1365,story/eg/story_eg_042,53,ザックス,ホームランってどうやって打つんだ？,홈런은 어떻게 치는 거야?
+SUB_1366,story/eg/story_eg_042,54,クラウド,右手をグッと強く握り込んで / こう　引きつけるようにグググッと……,오른손을 꽉 쥐고 / 이렇게 끌어당기듯이 으으윽 하고……
+SUB_1367,story/eg/story_eg_042,55,ザックス,もっと　わかりやすく教えてくれよ……,좀 더 알기 쉽게 가르쳐 줘……
+SUB_1368,story/eg/story_eg_042,56,クラウド,……そういわれても / 勝手に体が動くから……,……그렇게 말해도 / 몸이 멋대로 움직이니까……
+SUB_1369,story/eg/story_eg_042,57,ザックス,天才だな　クラウド……,천재네 클라우드……
+SUB_1370,story/eg/story_eg_042,58,ティファ,お菓子　どうぞ / 今度　ウチの喫茶店で出す新作の試食です,과자 드세요 / 이번에 우리 찻집에서 내놓을 신제품 시식이에요
+SUB_1371,story/eg/story_eg_042,59,エアリス,おいしい……！ / 妹分二人と　野球部の練習あがりに寄るよ！,맛있다……! / 동생 둘이랑 야구부 연습 끝나고 들를게!
+SUB_1372,story/eg/story_eg_042,60,バレット,さあ　おまえら　さっさと校庭に集まれ！ / 野球の練習を始めるぞ！,자 너희 어서 운동장에 모여라! / 야구 연습을 시작한다!
+SUB_1373,story/eg/story_eg_043,1,,教育実習　最終日――,교육 실습 마지막 날――
+SUB_1374,story/eg/story_eg_043,2,,あなたは　別れを惜しみながら / 七高のみんなへ挨拶をしてまわった,당신은 이별을 아쉬워하며 / 7고의 모두에게 인사하고 돌아다녔다
+SUB_1375,story/eg/story_eg_043,3,バレット,実習　お疲れさん,실습 수고했다
+SUB_1376,story/eg/story_eg_043,4,バレット,想像以上に根性があったな / きっと　いい教師になるぞ,상상 이상으로 근성이 있더군 / 분명 좋은 교사가 될 거다
+SUB_1377,story/eg/story_eg_043,5,バレット,そういえば　たしかおまえは / 神羅学院の出身だったよな？,그러고 보니 분명 너는 / 신라 학원 출신이었지?
+SUB_1378,story/eg/story_eg_043,6,バレット,これを母校の野球部に渡してくれ,이걸 모교 야구부에 전해 주게
+SUB_1379,story/eg/story_eg_043,7,,手渡された手紙を二度見して / バレットにこれは何かと聞いた,건네받은 편지를 다시 보고 / 바레트에게 이게 뭐냐고 물었다
+SUB_1380,story/eg/story_eg_043,8,バレット,七高野球部からの挑・戦・状だーーーッ！,7고 야구부가 보내는 도·전·장이다아아아!
+SUB_1381,story/eg/story_eg_043,9,ザックス,今日でお別れだな　センセイ,오늘로 작별이네 선생님
+SUB_1382,story/eg/story_eg_043,10,ザックス,センセイのおかげもあって　野球を見つけられたよ,선생님 덕분도 있어서 야구를 찾았어
+SUB_1383,story/eg/story_eg_043,11,ザックス,俺達が全国大会に出るの　楽しみにしててくれよな！,우리가 전국 대회에 나가는 거 기대해 줘!
+SUB_1384,story/eg/story_eg_043,12,妹分E,おう　新入り！　って　今日で最後か,오 신입! 아 오늘이 마지막이라며
+SUB_1385,story/eg/story_eg_043,13,妹分C,次に会う時は……なんて呼べばいいんだ？,다음에 만날 땐…… 뭐라고 불러야 해?
+SUB_1386,story/eg/story_eg_043,14,エアリス,『先生』　でしょ？ / 七高に赴任したら　いつでも花壇に遊びに来て,'선생님'이지? / 7고에 부임하면 언제든 화단에 놀러 와
+SUB_1387,story/eg/story_eg_043,15,エアリス,お花　たくさん育てておくから,꽃 많이 키워 놓을 테니까
+SUB_1388,story/eg/story_eg_043,16,ティファ,センセイ……クラウドのこと / ありがとうございました！,선생님…… 클라우드 일 / 감사했어요!
+SUB_1389,story/eg/story_eg_043,17,ティファ,クラウドが楽しそうだから / 私も野球部に入りました！,클라우드가 즐거워 보여서 / 저도 야구부에 들어갔어요!
+SUB_1390,story/eg/story_eg_043,18,ティファ,立派なピッチャーになって / 全国大会のマウンドに立ちます！,훌륭한 투수가 되어서 / 전국 대회 마운드에 서겠어요!
+SUB_1391,story/eg/story_eg_043,19,クラウド,センセイ,선생님
+SUB_1392,story/eg/story_eg_043,20,クラウド,その　いろいろと迷惑をかけた,저 여러모로 폐를 끼쳤어요
+SUB_1393,story/eg/story_eg_043,21,クラウド,……野球は楽しいかって？,……야구가 즐거우냐고?
+SUB_1394,story/eg/story_eg_043,22,クラウド,やっぱりバットは　ボールを打ったほうがいい,역시 배트는 공을 치는 게 좋아
+SUB_1395,story/eg/story_eg_043,23,クラウド,センセイが七高に戻って来たら / 一緒に野球しようぜ！,선생님이 7고에 돌아오면 / 같이 야구하자!
+SUB_1396,story/eg/story_eg_043,24,,こうして　あなたの教育実習は無事に幕を閉じた,이렇게 당신의 교육 실습은 무사히 막을 내렸다
+SUB_1397,story/eg/story_eg_043,25,,御土我留市立第七高校で過ごしたこの数日間は / あなたの心にしっかりと刻み込まれたのだった,미드가르 시립 제7고등학교에서 보낸 이 며칠은 / 당신의 마음에 깊이 새겨졌다
+SUB_1398,story/eg/story_eg_050,1,,数日後――,며칠 후――
+SUB_1399,story/eg/story_eg_050,2,,神羅学院付属高等部　職員室,신라 학원 부속 고등부 교무실
+SUB_1400,story/eg/story_eg_050,3,セフィロス,資本の流れを完全にデータ化すれば / 政府にも大きな利点がありますよね,자본의 흐름을 완전히 데이터화하면 / 정부에도 큰 이점이 있겠지요
+SUB_1401,story/eg/story_eg_050,4,セフィロス,例えば仮想通貨を普及させるとしたら / どんな利点があるのでしょうか？,예를 들어 가상 통화를 보급한다면 / 어떤 이점이 있을까요?
+SUB_1402,story/eg/story_eg_050,5,マット,資金の流れを把握できるのでマネーフローを / 詳細にコントロールできるようになる,자금의 흐름을 파악할 수 있으니 머니 플로를 / 상세히 통제할 수 있게 된다
+SUB_1403,story/eg/story_eg_050,6,マット,一方で　システムの組み方次第では / 中央集権的な管理から脱却をはかる動きもある,한편으로 시스템 구성에 따라서는 / 중앙 집권적 관리에서 벗어나려는 움직임도 있다
+SUB_1404,story/eg/story_eg_050,7,セフィロス,分散型金融ですか,분산형 금융 말씀이군요
+SUB_1405,story/eg/story_eg_050,8,マット,その場合　金融活動の監視体制を / 強化する必要がある,그 경우 금융 활동의 감시 체제를 / 강화할 필요가 있다
+SUB_1406,story/eg/story_eg_050,9,アンジール,つまり　今後は政府と企業　そして新しい技術との / バランスが重要になるってことですね,즉 앞으로는 정부와 기업 그리고 신기술 사이의 / 균형이 중요해진다는 말이군요
+SUB_1407,story/eg/story_eg_050,10,セフィロス,アンジール先輩……,앤질 선배……
+SUB_1408,story/eg/story_eg_050,11,セフィロス,俺がマット先生と議論していたんです / 割り込まないでください,제가 매트 선생님과 논의하고 있었습니다 / 끼어들지 마세요
+SUB_1409,story/eg/story_eg_050,12,アンジール,俺だって興味があるんだ / 仲間に入れてくれてもいいだろ？,나도 관심이 있어 / 끼워 줘도 되잖아?
+SUB_1410,story/eg/story_eg_050,13,マット,人が多いほど　議論が有意義になるものだよ,사람이 많을수록 논의는 더 유의미해지는 법이지
+SUB_1411,story/eg/story_eg_050,14,セフィロス,それは否定しませんが　アンジール先輩の関心は / 農業の発展についてですよね？,그건 부정하지 않지만 앤질 선배의 관심은 / 농업 발전에 대한 거죠?
+SUB_1412,story/eg/story_eg_050,15,アンジール,だからといって　俺が経済について / 議論してはいけない理由はない,그렇다고 해서 내가 경제에 대해 / 논의하면 안 될 이유는 없다
+SUB_1413,story/eg/story_eg_050,16,アンジール,経済は　農業の発展にも必要な要素だしな,경제는 농업 발전에도 필요한 요소이기도 하니까
+SUB_1414,story/eg/story_eg_050,17,マット,社会問題は　単体で存在しているわけじゃなく / 互いに関係しあい影響を及ぼしている,사회 문제는 단독으로 존재하는 게 아니라 / 서로 관계하며 영향을 미치지
+SUB_1415,story/eg/story_eg_050,18,アンジール,生徒会の施策だって　想定通りにはいかないだろ？ / 興味は広く持つべきなのさ,학생회 시책도 예상대로는 안 되잖아? / 관심은 넓게 가져야 하는 거야
+SUB_1416,story/eg/story_eg_050,19,セフィロス,わかりました　善処します,알겠습니다 선처하죠
+SUB_1417,story/eg/story_eg_050,20,ルティア,ちょっと　私の話　聞いてる!? / 寝坊で遅刻って　今月で何回目？,잠깐 내 말 듣고 있어!? / 늦잠으로 지각한 게 이번 달에 몇 번째야?
+SUB_1418,story/eg/story_eg_050,21,グレン,８回…… / 一限の授業がない日ばかりだ　問題ないだろ？,8번…… / 1교시 수업이 없는 날뿐이다 문제없잖아?
+SUB_1419,story/eg/story_eg_050,22,ルティア,職員の朝礼があるでしょ!? / 重要な申し送りがあったらどうするつもり!?,직원 조례가 있잖아!? / 중요한 전달 사항이 있으면 어쩔 셈이야!?
+SUB_1420,story/eg/story_eg_050,23,グレン,でも最強の目覚まし『俺の靴下』は / 自分には効かないからな……,하지만 최강의 자명종 '내 양말'도 / 나한테는 안 듣거든……
+SUB_1421,story/eg/story_eg_050,24,ルティア,ふざけたことばっかり言って　少しは反省して！,장난스러운 소리만 하고! 조금은 반성해!
+SUB_1422,story/eg/story_eg_050,25,グレン,おお　こわっ……,어이쿠 무서워……
+SUB_1423,story/eg/story_eg_050,26,グレン,そういや今日　俺の後輩が面会に来るんだ,그러고 보니 오늘 내 후배가 면회를 올 거야
+SUB_1424,story/eg/story_eg_050,27,ルティア,そんなこと言って　ごまかそうとしてる？,그런 말로 얼버무리려는 거야?
+SUB_1425,story/eg/story_eg_050,28,グレン,ちがうって！ / 大事な相談があるらしい,아니라니까! / 중요한 상담이 있대
+SUB_1426,story/eg/story_eg_050,29,ルティア,グレンに相談……それ大丈夫なの？,글렌에게 상담……그거 괜찮은 거야?
+SUB_1427,story/eg/story_eg_050,30,グレン,こう見えて / 俺は後輩や友達からの信用はあるんだぜ,이래 봬도 / 나는 후배나 친구들한테 신뢰받는다고
+SUB_1428,story/eg/story_eg_050,31,マット,後輩……誰だ？,후배…… 누구지?
+SUB_1429,story/eg/story_eg_050,32,グレン,部活の後輩で　今は教師を目指していてな / それで俺に話を聞きたいってさ,동아리 후배인데 지금은 교사를 목표로 하고 있어서 / 그래서 나한테 이야기를 듣고 싶대
+SUB_1430,story/eg/story_eg_050,33,ルティア,グレンの後輩なら / 私達の後輩でもあるってことでしょ？,글렌의 후배라면 / 우리의 후배이기도 하다는 거지?
+SUB_1431,story/eg/story_eg_050,34,グレン,そういうこと　神羅学院の卒業生だ / セフィロス達の先輩ってことだな,그런 거지 신라 학원 졸업생이야 / 세피로스 일행의 선배인 셈이지
+SUB_1432,story/eg/story_eg_050,35,アンジール,俺達の先輩……？,우리의 선배……?
+SUB_1433,story/eg/story_eg_050,36,セフィロス,ってことは……グレン先生も神羅学院の卒業生!?,그렇다는 건…… 글렌 선생님도 신라 학원 졸업생!?
+SUB_1434,story/eg/story_eg_050,37,グレン,そうだ　なんか文句あるか？ / おまえは俺の後輩だ　わかったか　ははははは！,그래 불만 있냐? / 너는 내 후배다 알겠냐 하하하하!
+SUB_1435,story/eg/story_eg_050,38,グレン,おっと　噂をすれば　だな,어이쿠 호랑이도 제 말 하면 온다더니
+SUB_1436,story/eg/story_eg_050,39,グレン,よく来たな！ / それで　なんの用なんだ？,잘 왔다! / 그래서 무슨 일이냐?
+SUB_1437,story/eg/story_eg_050,40,,あなたは　バレットから託された手紙を / グレンに手渡した,당신은 바레트에게 부탁받은 편지를 / 글렌에게 건넸다
+SUB_1438,story/eg/story_eg_050,41,グレン,……手紙!?,……편지!?
+SUB_1439,story/eg/story_eg_050,42,グレン,教育実習先だった第七高校の教師から / 預かってきたって？　どれどれ……,교육 실습을 했던 제7고등학교 교사에게 / 받아 왔다고? 어디 보자……
+SUB_1440,story/eg/story_eg_050,43,グレン,なんだって!? / なるほど　こりゃ面白いな！,뭐라고!? / 과연 이거 재밌군!
+SUB_1441,story/eg/story_eg_050,44,グレン,おまえら　喜べ / エキサイティングな祭りだぞ！,너희 기뻐해라 / 짜릿한 축제다!
+SUB_1442,story/eg/story_eg_050,45,セフィロス,嫌な予感しかしませんね……,불길한 예감밖에 안 드는군요……
+SUB_1443,story/eg/story_eg_050,46,グレン,そう言うなって / 七高から　神羅学院の野球部に挑戦状が届いたぞ！,그러지 마라 / 7고에서 신라 학원 야구부에 도전장이 날아왔다!
+SUB_1444,story/eg/story_eg_050,47,マット,うちの野球部が強豪だったのは去年までだろ,우리 야구부가 강호였던 건 작년까지잖아
+SUB_1445,story/eg/story_eg_050,48,ルティア,そうそう　顧問のグレンが生徒から / 愛想つかされて今は廃部寸前でしょ,맞아 고문인 글렌이 학생들한테 / 정이 떨어져서 지금은 폐부 직전이잖아
+SUB_1446,story/eg/story_eg_050,49,グレン,いいや　野球部は華麗に復活する！,아니 야구부는 화려하게 부활한다!
+SUB_1447,story/eg/story_eg_050,50,グレン,なぜなら　我が野球部には / マット　ルティア　セフィロス　アンジールがいる！,왜냐하면 우리 야구부에는 / 매트 루티아 세피로스 앤질이 있으니까!
+SUB_1448,story/eg/story_eg_050,51,アンジール,待ってください / 俺もセフィロスも野球なんてしたことありません,잠깐만요 / 저도 세피로스도 야구는 해 본 적이 없어요
+SUB_1449,story/eg/story_eg_050,52,マット,俺とルティアもだ,나와 루티아도 마찬가지다
+SUB_1450,story/eg/story_eg_050,53,グレン,問題ない！,문제없다!
+SUB_1451,story/eg/story_eg_050,54,グレン,おまえらなら　頭脳プレーで / 七高なんぞ簡単にひねり潰せる！,너희라면 두뇌 플레이로 / 7고쯤은 간단히 짓밟을 수 있다!
+SUB_1452,story/eg/story_eg_050,55,アンジール,素人の俺達では　七高に失礼では？,초보인 우리가 7고에 실례 아닌가요?
+SUB_1453,story/eg/story_eg_050,56,グレン,失礼にならないように / 俺がおまえらを仕上げてやる！,실례가 되지 않도록 / 내가 너희를 완성시켜 주겠다!
+SUB_1454,story/eg/story_eg_050,57,アンジール,短期間で可能でしょうか……？,단기간에 가능할까요……?
+SUB_1455,story/eg/story_eg_050,58,セフィロス,アンジール先輩　やりましょう,앤질 선배 해 봐요
+SUB_1456,story/eg/story_eg_050,59,セフィロス,どうせグレン先生は一度言いだしたら / 人の話なんて聞きませんから,어차피 글렌 선생님은 한번 말을 꺼내면 / 남의 말은 안 들으니까요
+SUB_1457,story/eg/story_eg_050,60,セフィロス,それに興味は広く持つべき　でしょ？,게다가 관심은 넓게 가져야 한다 아닌가요?
+SUB_1458,story/eg/story_eg_050,61,アンジール,……それもそうだな,……그것도 그렇군
+SUB_1459,story/eg/story_eg_050,62,グレン,よし,좋아
+SUB_1460,story/eg/story_eg_050,63,グレン,おまえもメンバーだ！,너도 멤버다!
+SUB_1461,story/eg/story_eg_050,64,,グレンはそう言って / あなたの両肩をしっかりとつかんだのだった――,글렌은 그렇게 말하며 / 당신의 양 어깨를 꽉 붙잡았다――
+SUB_1462,story/eg/story_eg_051,1,マット,まったく　困ったヤツだ / 毎回巻きこまれる俺達の身にもなってほしい,정말 곤란한 녀석이야 / 매번 휘말리는 우리 입장도 생각해 줬으면 좋겠군
+SUB_1463,story/eg/story_eg_051,2,ルティア,でも　予想もしない方法で / 生徒達の未知の可能性を引き出してくれる,하지만 예상치 못한 방법으로 / 학생들의 미지의 가능성을 끌어내 주잖아
+SUB_1464,story/eg/story_eg_051,3,マット,ああ……だからつい　乗ってしまうんだよな / グレンの思いつきに……,그래…… 그래서 그만 넘어가고 마는 거지 / 글렌의 즉흥적인 생각에……
+SUB_1465,story/eg/story_eg_051,4,アンジール,セフィロスがやる気なら　俺も本気を出さないとな,세피로스가 의욕이라면 나도 진지하게 해야겠군
+SUB_1466,story/eg/story_eg_051,5,セフィロス,他の選手の面倒を見すぎて　自分の練習が / おろそかにならないようにしてください,다른 선수를 너무 돌보다 자기 연습이 / 소홀해지지 않도록 하세요
+SUB_1467,story/eg/story_eg_051,6,セフィロス,野球に関しては　先輩は素人なんですから,야구에 관해서는 선배는 초보니까요
+SUB_1468,story/eg/story_eg_051,7,アンジール,セフィロスこそ / 他の選手をおいてけぼりにするなよ,세피로스야말로 / 다른 선수를 내버려 두고 앞서가지 마라
+SUB_1469,story/eg/story_eg_051,8,アンジール,何をやっても / すぐに　うまくなってしまうんだから,뭘 하든 / 금방 능숙해져 버리니까
+SUB_1470,story/eg/story_eg_051,9,セフィロス,……善処します,……선처하겠습니다
+SUB_1471,story/eg/story_eg_051,10,アンジール,はは　そう気負うな / 力をあわせてチームを勝利に導こう,하하 그렇게 부담 갖지 마 / 힘을 합쳐 팀을 승리로 이끌자
+SUB_1472,story/eg/story_eg_051,11,セフィロス,先輩が言うと　できそうな気がしてきます,선배가 말하면 할 수 있을 것 같은 기분이 듭니다
+SUB_1473,story/eg/story_eg_051,12,グレン,おっ　おまえら準備いいか？ / 勝利に向けて　練習を始めるぞ！,오 너희 준비됐나? / 승리를 향해 연습을 시작한다!
+SUB_1474,story/eg/story_eg_051,13,,こうして七高からの挑戦状をきっかけに / 御土我留市は野球戦国時代へ突入するのであった――,이렇게 7고의 도전장을 계기로 / 미드가르시는 야구 전국시대에 돌입했다――
+SUB_1475,story/eg/story_eg_051,14,,『野球1ST』を目指し / 全国制覇するのは果たしてどの高校か!?,'야구 퍼스트'를 노리고 / 전국을 제패할 고등학교는 과연 어디일까!?
+SUB_1476,story/eg/story_eg_051,15,,次回　『熱闘野球編』へ続く,다음 편 '열투 야구편'에 계속
+SUB_1477,story/eg/story_eg_051,16,,……かも？,……일지도?
+SUB_1478,story/eg/story_eg_051,17,,エバクラ学園セブン　激闘喧嘩編 / END,에버크라 학원 세븐 격투 싸움편 / END
+SUB_1479,story/ev/story_ev_001,1,,一同はようやく魔晄炉にたどりついた,일행은 마침내 마황로에 도착했다
+SUB_1480,story/ev/story_ev_001,2,,セフィロスとクラウドは兵士とティファを外に残し / 魔晄炉の中に足を踏み入れた,세피로스와 클라우드는 병사와 티파를 밖에 남겨 두고 / 마황로 안으로 발을 들였다
+SUB_1481,story/ev/story_ev_001,3,,内部の様子を目の当たりにしたセフィロスは / 突然　目つきを変えて刀を振りかざした――,내부 모습을 목격한 세피로스는 / 갑자기 눈빛이 변하더니 칼을 치켜들었다――
+SUB_1482,story/ev/story_ev_001,4,クラウド,セフィロス？,세피로스?
+SUB_1483,story/ev/story_ev_001,5,セフィロス,ここにあるのは　人工マテリアの生成装置だ,여기 있는 건 인공 마테리아 생성 장치다
+SUB_1484,story/ev/story_ev_001,6,セフィロス,だが　宝条はこの中に動物を入れ / 魔晄とともに凝縮した,하지만 호조는 이 안에 동물을 넣어 / 마황과 함께 응축시켰다
+SUB_1485,story/ev/story_ev_001,7,セフィロス,それが　新種のモンスターの正体だ,그것이 신종 몬스터의 정체다
+SUB_1486,story/ev/story_ev_001,8,セフィロス,そして　宝条が装置に入れたのは / 動物だけではない,그리고 호조가 장치에 넣은 건 / 동물만이 아니다
+SUB_1487,story/ev/story_ev_001,9,セフィロス,中を見ろ,안을 봐라
+SUB_1488,story/ev/story_ev_001,10,セフィロス,母の名は　ジェノバ,어머니의 이름은 제노바
+SUB_1489,story/ev/story_ev_001,11,セフィロス,俺は　人間なのか？,나는 인간인가?
+SUB_1490,story/ev/story_ev_002,1,,取り乱したセフィロスは魔晄炉から / ひとりで帰還し　神羅屋敷にひきこもった――,이성을 잃은 세피로스는 마황로에서 / 혼자 돌아와 신라 저택에 틀어박혔다――
+SUB_1491,story/ev/story_ev_002,2,セフィロス,２０００年前の地層から見つかった / 仮死状態の生物,2000년 전의 지층에서 발견된 / 가사 상태의 생물
+SUB_1492,story/ev/story_ev_002,3,セフィロス,その生物を　ガスト博士は『ジェノバ』と命名した,그 생물을 가스트 박사는 '제노바'라고 명명했다
+SUB_1493,story/ev/story_ev_002,4,セフィロス,［μ］-εγλ　１９７７年７月７日 / ジェノバを古代種と確認,[μ]-εγλ 1977년 7월 7일 / 제노바를 고대종으로 확인
+SUB_1494,story/ev/story_ev_002,5,セフィロス,［μ］-εγλ　１９７７年９月１３日 / ジェノバ・プロジェクト承認,[μ]-εγλ 1977년 9월 13일 / 제노바 프로젝트 승인
+SUB_1495,story/ev/story_ev_002,6,セフィロス,その生物を　ジェノバと命名,그 생물을 제노바라고 명명
+SUB_1496,story/ev/story_ev_002,7,セフィロス,ジェノバを　古代種と確認,제노바를 고대종으로 확인
+SUB_1497,story/ev/story_ev_002,8,セフィロス,ジェノバ・プロジェクト承認,제노바 프로젝트 승인
+SUB_1498,story/ev/story_ev_002,9,クラウド,セフィロス　なにしてるんだ？,세피로스 뭐 하고 있어?
+SUB_1499,story/ev/story_ev_002,10,セフィロス,ひとりにしてくれ,혼자 있게 해 줘
+SUB_1500,story/ev/story_ev_002,11,<i>クラウド</i>,<i>それから　セフィロスは / 地下室にこもりきりになって</i>,<i>그 후로 세피로스는 / 지하실에 틀어박혀서</i>
+SUB_1501,story/ev/story_ev_002,12,<i>クラウド</i>,<i>なにかに取り憑かれたみたいに　資料を読んでいた</i>,<i>뭔가에 홀린 듯이 자료를 읽고 있었어</i>
+SUB_1502,story/ev/story_ev_003,1,,そして　7日後,그리고 7일 후
+SUB_1503,story/ev/story_ev_003,2,,真実にたどりついたセフィロスが / 動いた――,진실에 다다른 세피로스가 / 움직였다――
+SUB_1504,story/ev/story_ev_003,3,セフィロス,いま　迎えにいくよ,지금 맞으러 갈게
+SUB_1505,story/ev/story_ev_003,4,クラウド,セフィロス！,세피로스!
+SUB_1506,story/ev/story_ev_004,1,エアリス,寝てたでしょ / 枕のあと　ついてる,졸았지? / 베개 자국 나 있어
+SUB_1507,story/ev/story_ev_004,2,エアリス,ねえ　もうすぐ / 『LOVELESS』が始まるんだって,있잖아 이제 곧 / 'LOVELESS'가 시작한대
+SUB_1508,story/ev/story_ev_004,3,エアリス,チケット手に入ったんだ　観に行ってみない？,티켓을 구했어 보러 가 볼래?
+SUB_1509,story/ev/story_ev_004,4,エアリス,あと　いまね / ゴンドラがカップルタイムなんだって！,그리고 지금 말이야 / 곤돌라가 커플 타임이래!
+SUB_1510,story/ev/story_ev_004,5,クラウド,カップルって……あのカップルか？,커플이라니…… 그 커플 말이야?
+SUB_1511,story/ev/story_ev_004,6,エアリス,はてさて　どのカップルでしょ～？,글쎄 어떤 커플일까~?
+SUB_1512,story/ev/story_ev_004,7,クラウド,ほかの連中は？,다른 녀석들은?
+SUB_1513,story/ev/story_ev_004,8,エアリス,ちょっとだけ　忘れる？,잠깐만 잊어 볼까?
+SUB_1514,story/ev/story_ev_004,9,エアリス,いこ！,가자!
+SUB_1515,story/ev/story_ev_004,10,アナウンス,お客様のお呼び出しをいたします,손님을 호출하겠습니다
+SUB_1516,story/ev/story_ev_004,11,アナウンス,フラワー・キーパー様 / フラワー・キーパー様,플라워 키퍼 님 / 플라워 키퍼 님
+SUB_1517,story/ev/story_ev_004,12,アナウンス,いらっしゃいましたら / お近くの劇場スタッフまで　お声がけください,계시면 / 가까운 극장 스태프에게 말씀해 주세요
+SUB_1518,story/ev/story_ev_004,13,スタッフ,おめでとうございます,축하드립니다
+SUB_1519,story/ev/story_ev_004,14,スタッフ,ご自分で歌われますか？,직접 부르시겠습니까?
+SUB_1520,story/ev/story_ev_005,1,アルフリード,翼は断たれた　深淵で安らかに眠れ,날개는 끊어졌다 심연에서 편히 잠들어라
+SUB_1521,story/ev/story_ev_005,2,ルーザ,かっこよかったよ　勇者さん,멋있었어 용사님
+SUB_1522,story/ev/story_ev_005,3,ルーザ,真実の愛　見せつけちゃった　かな？,진실한 사랑 보여 준 걸까?
+SUB_1523,story/ev/story_ev_005,4,ヴァルヴァドス,おまえの行く先に待ち受けているのは / 女神の贈り物か,네가 가는 길 끝에 기다리는 것은 / 여신의 선물인가
+SUB_1524,story/ev/story_ev_005,5,ヴァルヴァドス,はたまた復讐の業火か,아니면 복수의 업화인가
+SUB_1525,story/ev/story_ev_005,6,ヴァルヴァドス,せいぜい踊り続けることだ　勇者アルフリードよ,실컷 춤추고 있거라 용사 알프리드여
+SUB_1526,story/ev/story_ev_005,7,ヴァルヴァドス,運命の糸が切れる　その時まで,운명의 실이 끊어지는 그때까지
+SUB_1527,story/ev/story_ev_005,8,ルーザ,ねえ　見て,있잖아 봐
+SUB_1528,story/ev/story_ev_005,9,ルーザ,どうしても行くの？,꼭 가야 해?
+SUB_1529,story/ev/story_ev_005,10,アルフリード,大好きな人たちが待ってるんだ,정말 좋아하는 사람들이 기다리고 있어
+SUB_1530,story/ev/story_ev_005,11,ルーザ,わからない / わからないけど……でも,모르겠어 / 모르겠지만…… 하지만
+SUB_1531,story/ev/story_ev_005,12,ルーザ,絶対に　死なないで,절대 죽지 마
+SUB_1532,story/ev/story_ev_005,13,アルフリード,もちろん　ここに帰ってくるよ,물론 여기로 돌아올게
+SUB_1533,story/ev/story_ev_005,14,アルフリード,約束なんかなくても / 待っていてくれる人がいること　俺は知ってるから,약속 같은 게 없어도 / 기다려 주는 사람이 있다는 걸 나는 아니까
+SUB_1534,story/ev/story_ev_005,15,エアリス,こんな体験　人生変わっちゃうね,이런 체험 인생이 바뀌겠네
+SUB_1535,story/ev/story_ev_005,16,クラウド,だろうな　歌手になるのも悪くない,그렇겠지 가수가 되는 것도 나쁘지 않겠다
+SUB_1536,story/ev/story_ev_005,17,エアリス,うん　いいかも！,응 좋을지도!
+SUB_1537,story/ev/story_ev_005,18,スタッフ,本日のゴンドラの運転は　まもなく終了しまーす / チケットをお持ちの方はお急ぎくださーい,오늘의 곤돌라 운행은 곧 종료됩니다~ / 티켓을 가지신 분은 서둘러 주세요~
+SUB_1538,story/ff7/story_ff7_004,1,バレット,おお　こいつはすげえな,오 이거 굉장한데
+SUB_1539,story/ff7/story_ff7_004,2,エアリス,キレイ　ホントの宇宙みたい / ね　クラウド？,예쁘다 진짜 우주 같아 / 그렇지 클라우드?
+SUB_1540,story/ff7/story_ff7_004,3,ブーゲンハーゲン,ホホ　そうじゃろう / これがワシ自慢の実験室じゃ,호호 그렇지? / 이것이 내 자랑스러운 실험실이란다
+SUB_1541,story/ff7/story_ff7_004,4,ブーゲンハーゲン,この宇宙のしくみがすべて / 立体ホログラフィシステムにインプットされておる,이 우주의 구조가 모두 / 입체 홀로그래피 시스템에 입력되어 있지
+SUB_1542,story/ff7/story_ff7_004,5,ブーゲンハーゲン,精神エネルギーのおかげで / 木や鳥や人間は――,정신 에너지 덕분에 / 나무와 새와 인간은――
+SUB_1543,story/ff7/story_ff7_004,6,ブーゲンハーゲン,いやいや　生き物だけではない,아니 아니 생물뿐만이 아니지
+SUB_1544,story/ff7/story_ff7_004,7,ブーゲンハーゲン,星が星であるためには / 精神エネルギーが必要なんじゃ,별이 별이기 위해서는 / 정신 에너지가 필요하단다
+SUB_1545,story/ff7/story_ff7_004,8,ブーゲンハーゲン,その精神エネルギーがなくなったら　どうなる？,그 정신 에너지가 없어지면 어떻게 될까?
+SUB_1546,story/ff7/story_ff7_004,9,ブーゲンハーゲン,……これが星命学の基本じゃな,……이것이 성명학의 기본이란다
+SUB_1547,story/ff7/story_ff7_505,1,ティファ,どこに向かって撃ってるの？,어디를 향해 쏘고 있는 거야?
+SUB_1548,story/ff7/story_ff7_505,2,レッドXIII,ミッドガルだ！,미드가르다!
+SUB_1549,story/ff7/story_ff7_505,3,バレット,マリーーーン!!,마린~~~!!
+SUB_1550,story/ff7/story_ff7_505,4,バレット,すげえ,굉장해
+SUB_1551,story/ff7/story_ff7_505,5,レッドXIII,ウェポンを突き抜けた,웨폰을 꿰뚫었어
+SUB_1552,story/ff7/story_ff7_505,6,クラウド,そうか！ / 狙いはセフィロス！,그렇군! / 노리는 건 세피로스야!
+SUB_1553,story/ff7/story_ff7_505,7,クラウド,北の果てのクレーターだ！,북쪽 끝의 크레이터다!
+SUB_1554,story/ff7/story_ff7_507,1,マリン,お花のおねえちゃん？,꽃 누나?
+SUB_1555,story/ff7/story_ff7_507,2,バレット,おいおいおい！ / ミッドガルはどうなるんだ？,어이어이어이! / 미드가르는 어떻게 되는 거야?
+SUB_1556,story/ff7/story_ff7_507,3,バレット,まずいんじゃねえのか？,위험한 거 아니냐?
+SUB_1557,story/ff7/story_ff7_507,4,ケット・シー,みんなスラムに　避難してもろたんやけど,다들 슬럼으로 피난시켰는데
+SUB_1558,story/ff7/story_ff7_507,5,ケット・シー,このままやったら　もう,이대로라면 이젠
+SUB_1559,story/ff7/story_ff7_507,6,レッドXIII,きっとホーリーが遅すぎたんだ,분명 홀리가 너무 늦은 거야
+SUB_1560,story/ff7/story_ff7_507,7,レッドXIII,メテオが星に近づきすぎてる / これじゃせっかくのホーリーも逆効果だ,메테오가 별에 너무 가까워졌어 / 이래서는 모처럼의 홀리도 역효과야
+SUB_1561,story/ff7/story_ff7_507,8,レッドXIII,ミッドガルどころか星そのものが,미드가르는 고사하고 별 자체가
+SUB_1562,story/ff7/story_ff7_507,9,ティファ,あれは!?,저건!?
+SUB_1563,story/ff7/story_ff7_507,10,バレット,なんなんだ？,뭐야?
+SUB_1564,story/ff7/story_ff7_507,11,クラウド,ライフストリームだ,라이프 스트림이다
+SUB_1565,story/ff7/story_ff7_507,12,マリン,来る――,온다――
+SUB_1566,story/ff7/story_ff7_507,13,,Five hundred years later...,500년 후……
+SUB_1567,story/fs/story_fs_001,1,セフィロス,頼む……出てくれ,부탁이야…… 받아 줘
+SUB_1568,story/fs/story_fs_001,2,？？？,スキあり！,틈이다!
+SUB_1569,story/fs/story_fs_001,3,？？？,よう,여
+SUB_1570,story/fs/story_fs_001,4,？？？,ひさしぶりだな,오랜만이군
+SUB_1571,story/fs/story_fs_001,5,？？？,ご活躍じゃねえか,활약이 대단하던데
+SUB_1572,story/fs/story_fs_001,6,？？？,お友達探しか？,친구라도 찾는 거냐?
+SUB_1573,story/fs/story_fs_001,7,セフィロス,なぜ　それを知っている,어떻게 그걸 알지
+SUB_1574,story/fs/story_fs_001,8,？？？,俺は正義の味方だからな,난 정의의 편이니까
+SUB_1575,story/fs/story_fs_001,9,セフィロス,なるほど,그렇군
+SUB_1576,story/fs/story_fs_001,10,セフィロス,では敵だな,그럼 적이군
+SUB_1577,story/fs/story_fs_001,11,？？？,ぶん殴るぞ　テメエ！,한 대 칠 테다 이 자식아!
+SUB_1578,story/fs/story_fs_001,12,マット,口だけのくせに,입만 살았으면서
+SUB_1579,story/fs/story_fs_001,13,ルティア,あんたね　いつか本当に殴らないと / 収まりがつかなくなるよ,너 말이야 언젠가 진짜로 때리지 않으면 / 수습이 안 될 거야
+SUB_1580,story/fs/story_fs_001,14,グレン,そうかもなあ,그럴지도 모르겠네
+SUB_1581,story/fs/story_fs_001,15,グレン,なにしろ　班長は初めてだからよ,뭐니 뭐니 해도 반장은 처음이라서 말이야
+SUB_1582,story/fs/story_fs_001,16,グレン,よき班長の姿を模索中だ,좋은 반장의 모습을 모색 중이다
+SUB_1583,story/fs/story_fs_001,17,グレン,長い目で見てくれ,길게 봐 줘
+SUB_1584,story/fs/story_fs_001,18,マット,あんたは　いかにも殴りそうに見える,당신은 누가 봐도 때릴 것처럼 보여
+SUB_1585,story/fs/story_fs_001,19,マット,事実はどうあれ / 悪評は　あっという間に広がるぞ,사실이 어떻든 / 나쁜 평판은 순식간에 퍼진다
+SUB_1586,story/fs/story_fs_001,20,グレン,無名よりはマシだ,무명보다는 낫지
+SUB_1587,story/fs/story_fs_001,21,,[μ]-εγλ1992 / ラディオル群島上空,[μ]-εγλ1992 / 라디올 군도 상공
+SUB_1588,story/fs/story_fs_003,1,広報担当の兵士,あなたは俺達の英雄だ / みんなにも伝えなくちゃ,당신은 우리의 영웅입니다 / 모두에게도 알려야겠어요
+SUB_1589,story/fs/story_fs_003,2,セフィロス,いったい何がしたいんだ？,도대체 뭘 하고 싶은 거지?
+SUB_1590,story/fs/story_fs_003,3,ローゼン,僕は　僕がしたいことは,나는 내가 하고 싶은 건
+SUB_1591,story/fs/story_fs_003,4,ローゼン,本当に誰もいないなら殺してくれ / 星の中でみんなと会いたい,정말 아무도 없다면 죽여 줘 / 별 속에서 모두를 만나고 싶어
+SUB_1592,story/fs/story_fs_003,5,セフィロス,一緒に逃げよう,같이 도망치자
+SUB_1593,story/fs/story_fs_003,6,ローゼン,そっちの世界に / 僕の居場所はない,그쪽 세계에 / 내 자리는 없어
+SUB_1594,story/fs/story_fs_003,7,セフィロス,居場所は作ればいい　俺もそうした / 協力する,자리는 만들면 된다 나도 그랬어 / 도울게
+SUB_1595,story/fs/story_fs_003,8,ローゼン,もう　がんばれない,더는 힘낼 수 없어
+SUB_1596,story/fs/story_fs_003,9,セフィロス,ローゼン　頼む / あの人達を助けると思って,로젠 부탁이야 / 저 사람들을 돕는다고 생각해 줘
+SUB_1597,story/fs/story_fs_003,10,セフィロス,あの人達は優しくて / きっと　そのせいで死ぬ,저 사람들은 상냥해서 / 분명 그 때문에 죽게 될 거다
+SUB_1598,story/fs/story_fs_003,11,ローゼン,さあ　やれ,자 해라
+SUB_1599,story/fs/story_fs_003,12,ローゼン,モタモタしてるとみんな死ぬぞ / 助けたいのは僕じゃないだろ,우물쭈물하면 다 죽는다 / 구하고 싶은 건 내가 아니잖아
+SUB_1600,story/fs/story_fs_003,13,セフィロス,……,……
+SUB_1601,story/fs/story_fs_003,14,ローゼン,決めろ / 生き延びてほしいのは　誰だ,정해라 / 살아남길 바라는 건 누구냐
+SUB_1602,story/fs/story_fs_003,15,グレン,やめろ!!,그만둬!!
+SUB_1603,story/fs/story_fs_003,16,グレン,セフィロス　やめろ！,세피로스 그만둬!
+SUB_1604,story/fs/story_fs_503,1,グレン,そんなに俺が好きか！ / おまえは忠犬スタンプか！,그렇게 내가 좋냐! / 너는 충견 스탬프냐!
+SUB_1605,story/fs/story_fs_503,2,グレン,よぉし！ / おまえをスタンプと呼んでやる！,좋아! / 널 스탬프라고 부르겠다!
+SUB_1606,story/fs/story_fs_503,3,グレン,スターーーーンプ！,스타~~~앰프!
+SUB_1607,story/fs/story_fs_503,4,ルティア,呼ぶな！,부르지 마!
+SUB_1608,story/fs/story_fs_503,5,ルティア,グレン、猛省して！,글렌 깊이 반성해!
+SUB_1609,story/fs/story_fs_504,1,ルティア,あっちもこっちも崩れてる！ / 安全に降りられる場所なんてどこにも――,여기도 저기도 무너졌어! / 안전하게 내릴 수 있는 곳이 어디에도――
+SUB_1610,story/fs/story_fs_504,2,グレン,あそこだ！ / あの丘に降ろせ！,저기다! / 저 언덕에 내려라!
+SUB_1611,story/fs/story_fs_505,1,レフュ,くぉーん,크왕
+SUB_1612,story/fs/story_fs_505,2,グレン,こんちくしょう！,젠장!
+SUB_1613,story/fs/story_fs_505,3,グレン,最初から　説得する気なんて / なかったんだな!?　あ!?,처음부터 설득할 생각 같은 건 / 없었던 거지!? 어!?
+SUB_1614,story/fs/story_fs_505,4,ルティア,あ　セフィロスのペンダント……,아 세피로스의 펜던트……
+SUB_1615,story/fs/story_fs_505,5,マット,魔晄に流されてきたのか,마황에 떠밀려 온 건가
+SUB_1616,story/fs/story_fs_505,6,グレン,くっ……,크윽……
+SUB_1617,story/fs/story_fs_505,7,グレン,ああもう！,아 진짜!
+SUB_1618,story/fs2/story_fs2_001,1,アリッサ,この土地には正体不明の不気味な力がある,이 땅에는 정체불명의 섬뜩한 힘이 있다
+SUB_1619,story/fs2/story_fs2_001,2,アリッサ,その正体を突き止めるまでは / 調査が終わったとはいえない,그 정체를 밝혀내기 전에는 / 조사가 끝났다고 할 수 없어
+SUB_1620,story/fs2/story_fs2_001,3,アンジール,行方不明のソルジャー達は / 俺の同僚で先輩で　友人です,행방불명된 솔저들은 / 내 동료이자 선배이자 친구입니다
+SUB_1621,story/fs2/story_fs2_001,4,アンジール,何がなんでも彼らをミッドガルへ / 連れて帰りたいと思っています,무슨 일이 있어도 그들을 미드가르로 / 데려가고 싶습니다
+SUB_1622,story/fs2/story_fs2_001,5,セフィロス,俺達は育った世界がちがう,우리는 자란 세계가 달라
+SUB_1623,story/fs2/story_fs2_001,6,セフィロス,理解できる日は永遠になさそうだ,서로를 이해할 날은 영원히 없을 것 같군
+SUB_1624,story/fs2/story_fs2_001,7,アリッサ,セフィロスがあの刀を手にすれば / 世界が変わる気がするもの,세피로스가 그 칼을 손에 쥐면 / 세계가 바뀔 것만 같아서요
+SUB_1625,story/fs2/story_fs2_001,8,アンジール,世界が変わる？,세계가 바뀐다고?
+SUB_1626,story/fs2/story_fs2_001,9,アンジール,たとえ相手が誰であれ / それがおまえを動揺させるなら──,상대가 누구든 / 그것이 널 동요시킨다면──
+SUB_1627,story/fs2/story_fs2_001,10,アンジール,断ち切れ / 決着をつけろ！,끊어 내라 / 결판을 지어!
+SUB_1628,story/fs2/story_fs2_001,11,,[μ]-εγλ1992 / ウータイ大陸上空――,[μ]-εγλ1992 / 우타이 대륙 상공――
+SUB_1629,story/fs2/story_fs2_001,12,？？？,セフィロス　起きろ,세피로스 일어나
+SUB_1630,story/fs2/story_fs2_001,13,？？？,そろそろ現場に到着だ / 少し話さないか？,슬슬 현장에 도착한다 / 잠깐 얘기하지 않겠나?
+SUB_1631,story/fs2/story_fs2_001,14,アンジール,俺はアンジール / アンジール・ヒューレー,나는 앤질 / 앤질 휴레이
+SUB_1632,story/fs2/story_fs2_001,15,アンジール,ソルジャーとしては駆け出しだが / 歳はおまえと変わらないはずだ,솔저로서는 신참이지만 / 나이는 너와 다르지 않을 거다
+SUB_1633,story/fs2/story_fs2_001,16,アンジール,ウソだろ……,거짓말이지……
+SUB_1634,story/fs2/story_fs2_001,17,バックマン,1992年――,1992년――
+SUB_1635,story/fs2/story_fs2_001,18,バックマン,これは私の一世一代の大仕事,이것은 내 일생일대의 대작업
+SUB_1636,story/fs2/story_fs2_001,19,バックマン,世界の歴史が変わる瞬間の記録である,세계의 역사가 바뀌는 순간의 기록이다
+SUB_1637,story/fs2/story_fs2_002,1,セフィロス,もらうぞ,받아 가겠다
+SUB_1638,story/fs2/story_fs2_003,1,セフィロス,一緒に逃げよう,같이 도망치자
+SUB_1639,story/fs2/story_fs2_003,2,ローゼン,そっちの世界に / 僕の居場所はない,그쪽 세계에 / 내 자리는 없어
+SUB_1640,story/fs2/story_fs2_003,3,セフィロス,居場所は作ればいい　俺もそうした / 協力する,자리는 만들면 된다 나도 그랬어 / 도울게
+SUB_1641,story/fs2/story_fs2_003,4,ローゼン,もう　がんばれない,더는 힘낼 수 없어
+SUB_1642,story/fs2/story_fs2_003,5,セフィロス,ローゼン　頼む / あの人達を助けると思って,로젠 부탁이야 / 저 사람들을 돕는다고 생각해 줘
+SUB_1643,story/fs2/story_fs2_003,6,セフィロス,あの人達は優しくて / きっと　そのせいで死ぬ,저 사람들은 상냥해서 / 분명 그 때문에 죽게 될 거다
+SUB_1644,story/fs2/story_fs2_003,7,ローゼン,さあ　やれ,자 해라
+SUB_1645,story/fs2/story_fs2_003,8,ローゼン,モタモタしてるとみんな死ぬぞ / 助けたいのは僕じゃないだろ,우물쭈물하면 다 죽는다 / 구하고 싶은 건 내가 아니잖아
+SUB_1646,story/fs2/story_fs2_003,9,セフィロス,……,……
+SUB_1647,story/fs2/story_fs2_003,10,ローゼン,決めろ / 生き延びてほしいのは　誰だ,정해라 / 살아남길 바라는 건 누구냐
+SUB_1648,story/fs2/story_fs2_004,1,バックマン,だが　私はついに来た / さあ　確かめよう,하지만 나는 마침내 왔다 / 자 확인해 보자
+SUB_1649,story/fs2/story_fs2_004,2,バックマン,精霊の──,정령의──
+SUB_1650,story/fs2/story_fs2_004,3,バックマン,精霊の正体…… / 私には予想がある,정령의 정체…… / 내게는 예상이 있다
+SUB_1651,story/fs2/story_fs2_004,4,バックマン,あの時　我々が精霊と呼んだもの,그때 우리가 정령이라 불렀던 것
+SUB_1652,story/fs2/story_fs2_004,5,バックマン,そして　刀に宿った意志……,그리고 칼에 깃든 의지……
+SUB_1653,story/fs2/story_fs2_004,6,バックマン,その正体は　おそらく……,그 정체는 아마도……
+SUB_1654,story/fs2/story_fs2_004,7,バックマン,ジェ……ノバ……,제…… 노바……
+SUB_1655,story/fs2/story_fs2_004,8,バックマン,リ……ユニ……オン……,리…… 유니…… 온……
+SUB_1656,story/fs2/story_fs2_501,1,アンジール,これが、銘刀『正宗』……,이것이 명도 '마사무네'……
+SUB_1657,story/fs2/story_fs2_501,2,アリッサ,ほら　セフィロス　あなたの刀ですよ / 手に取ってごらんなさい,자 세피로스 네 칼이에요 / 손에 들어 보렴
+SUB_1658,story/fs2/story_fs2_501,3,セフィロス,うん,네
+SUB_1659,story/fs2/story_fs2_501,4,マサムネ,おまえがこの太刀にふさわしい者か否か / さあ　見極めてやろう,네가 이 태도에 걸맞은 자인지 아닌지 / 자 가려 주마
+SUB_1660,story/fs2/story_fs2_502,1,アンジール,これは手強いぞ / 手伝わせろ,이건 만만치 않겠어 / 거들게 해 줘
+SUB_1661,story/fs2/story_fs2_502,2,セフィロス,その剣,그 검
+SUB_1662,story/fs2/story_fs2_502,3,セフィロス,アンジール,앤질
+SUB_1663,story/fs2/story_fs2_502,4,アンジール,なんだ？,뭐지?
+SUB_1664,story/fs2/story_fs2_502,5,セフィロス,いろいろと　悪かったな,여러모로 미안했다
+SUB_1665,story/fs2/story_fs2_502,6,アンジール,いいんだ,괜찮아
+SUB_1666,story/fs2/story_fs2_502,7,アンジール,改造人間　殺戮マシン / 最新鋭の兵器,개조 인간 살육 기계 / 최신예 병기
+SUB_1667,story/fs2/story_fs2_502,8,アンジール,広報部が生み出した偽りの英雄,홍보부가 만들어 낸 거짓 영웅
+SUB_1668,story/fs2/story_fs2_502,9,アンジール,そんな奴にも仲間はいる / 覚えておけ,그런 녀석에게도 동료는 있다 / 기억해 둬
+SUB_1669,story/fs2/story_fs2_502,10,セフィロス,ああ / 忘れない,그래 / 잊지 않을게
+SUB_1670,tutorial/tutorial_main,10,バレット,行くぞ　新入り！,가자 신입!
+SUB_1671,tutorial/tutorial_op,10,,星の命――ライフストリームは,별의 생명――라이프 스트림은
+SUB_1672,tutorial/tutorial_op,11,,あらゆる記憶、知識、感情をのせ、巡り巡る,온갖 기억 지식 감정을 싣고 돌고 돈다
+SUB_1673,tutorial/tutorial_op,12,,ときに交わり、ときに離れ,때로는 섞이고 때로는 갈라지며
+SUB_1674,tutorial/tutorial_op,13,,見たことのない物語を映し出す,본 적 없는 이야기를 비춰 낸다
+SUB_1675,tutorial/tutorial_op,14,,それもまた、星が宿すもうひとつの可能性,그것도 또한 별이 품은 또 하나의 가능성

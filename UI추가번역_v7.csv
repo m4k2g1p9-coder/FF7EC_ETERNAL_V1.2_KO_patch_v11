@@ -1,0 +1,88 @@
+﻿file,id,ko
+CharacterNovelSet.json,100000000025101,솔저 클래스 세컨드
+CharacterNovelSet.json,100000000025102,솔저 클래스 세컨드
+CharacterNovelSet.json,100000000025103,솔저 클래스 세컨드
+CharacterNovelSet.json,100000000025104,솔저 클래스 세컨드
+CharacterNovelSet.json,100000000025105,솔저 클래스 세컨드
+CharacterNovelSet.json,100000000025106,솔저 클래스 세컨드
+CharacterNovelSet.json,100000000025107,솔저 클래스 세컨드
+CharacterNovelSet.json,100000000025108,솔저 클래스 세컨드
+CharacterNovelSet.json,100000000025109,솔저 클래스 세컨드
+CharacterNovelSet.json,100000000025110,솔저 클래스 세컨드
+EnemyLevelConstant.json,130000002542001,"면역: <sprite=""tmp_icon"" index=386>암흑 / <sprite=""tmp_icon"" index=393>침묵 / <sprite=""tmp_icon"" index=384>둔중 / <sprite=""tmp_icon"" index=385>망각 / <sprite=""tmp_icon"" index=388>물공 다운 / <sprite=""tmp_icon"" index=390>마공 다운 /  / <command_color=common_03>파이널 어택</color>: <command_color=emphasis>화염병</color> /  / 강력한 <command_color=common_03>물리 공격</color>을 자주 사용합니다. 적의 어빌리티에 따라 <command_color=emphasis>배리어</color>와 <command_color=emphasis>마배리어</color>도 사용합니다. <command_color=common_03><sprite=""tmp_icon"" index=386>암흑</color> 상태는 <command_color=emphasis>그을음 건</color>으로 겁니다. /  / 이 적에게는 <command_color=common_03><sprite=""tmp_icon"" index=387>물방 다운</color>과 <command_color=common_03><sprite=""tmp_icon"" index=389>마방 다운</color>이 효과적입니다."
+Gacha.json,604000000020021,"이 티켓 뽑기는 {0}당 1회 뽑을 수 있으며 해당 캐릭터의 무기를 획득할 수 있습니다. / *5<sprite=""tmp_icon"" index=196> 무기만 획득할 수 있습니다."
+Gacha.json,604000000020022,"이 티켓 뽑기는 {0}당 1회 뽑을 수 있으며 해당 캐릭터의 무기를 획득할 수 있습니다. / *5<sprite=""tmp_icon"" index=196> 무기만 획득할 수 있습니다."
+Gacha.json,604000000020023,"이 티켓 뽑기는 {0}당 1회 뽑을 수 있으며 해당 캐릭터의 무기를 획득할 수 있습니다. / *5<sprite=""tmp_icon"" index=196> 무기만 획득할 수 있습니다."
+Gacha.json,604000000020024,이 티켓 뽑기는 {0}당 1회 뽑을 수 있으며 해당 캐릭터의 무기를 획득할 수 있습니다.
+Gacha.json,604000000020025,"이 티켓 뽑기는 {0}당 1회 뽑을 수 있으며 해당 캐릭터의 무기를 획득할 수 있습니다. / *5<sprite=""tmp_icon"" index=196> 무기만 획득할 수 있습니다."
+Gacha.json,604000000020059,이 티켓 뽑기는 {0}당 1회 뽑을 수 있으며 해당 캐릭터의 무기를 획득할 수 있습니다.
+Gacha.json,604000000020060,"이 티켓 뽑기는 {0}당 1회 뽑을 수 있으며 해당 캐릭터의 무기를 획득할 수 있습니다. / *5<sprite=""tmp_icon"" index=196> 무기만 획득할 수 있습니다."
+Gacha.json,604000000020061,"이 티켓 뽑기는 {0}당 1회 뽑을 수 있으며 해당 캐릭터의 무기를 획득할 수 있습니다. / *5<sprite=""tmp_icon"" index=196> 무기만 획득할 수 있습니다."
+Gacha.json,604000000020071,이 티켓 뽑기는 {0}당 1회 뽑을 수 있습니다.
+Gacha.json,604000000020094,"이 티켓 뽑기는 {0}당 1회 뽑을 수 있습니다. / *5<sprite=""tmp_icon"" index=196> 무기만 획득할 수 있습니다."
+Gacha.json,604000000020123,이 티켓 뽑기는 {0}당 1회 뽑을 수 있으며 해당 캐릭터의 무기를 획득할 수 있습니다.
+Gacha.json,604000000020124,"이 티켓 뽑기는 {0}당 1회 뽑을 수 있으며 해당 캐릭터의 무기를 획득할 수 있습니다. / *5<sprite=""tmp_icon"" index=196> 무기만 획득할 수 있습니다."
+Gacha.json,604000000020129,이 티켓 뽑기는 {0}당 1회 뽑을 수 있습니다.
+Gacha.json,604000000020166,이 티켓 뽑기는 {0}당 1회 뽑을 수 있으며 해당 캐릭터의 무기를 획득할 수 있습니다.
+Gacha.json,604000000020167,"이 티켓 뽑기는 {0}당 1회 뽑을 수 있으며 해당 캐릭터의 무기를 획득할 수 있습니다. / *5<sprite=""tmp_icon"" index=196> 무기만 획득할 수 있습니다."
+Gacha.json,604000000020209,이 티켓 뽑기는 {0}당 1회 뽑을 수 있으며 해당 캐릭터의 무기를 획득할 수 있습니다.
+Gacha.json,604000000020210,"이 티켓 뽑기는 {0}당 1회 뽑을 수 있으며 해당 캐릭터의 무기를 획득할 수 있습니다. / *5<sprite=""tmp_icon"" index=196> 무기만 획득할 수 있습니다."
+Gacha.json,604000000020228,이 티켓 뽑기는 {0}당 1회 뽑을 수 있습니다.
+Gacha.json,604000000020302,"이 티켓 뽑기는 {0}당 1회 뽑을 수 있습니다. / *5<sprite=""tmp_icon"" index=196> 무기만 획득할 수 있습니다."
+Gacha.json,604000000020355,이 티켓 뽑기는 {0}당 1회 뽑을 수 있습니다.
+GachaCharacterCostumeDisplay.json,621000000000003,*의상은 스탬프 시트에서 / 획득할 수 있습니다.
+HelpPopup.json,912000000005503,미션은 메뉴 화면의 <command_color=common_03>스트림 미션</color>에서도 확인할 수 있습니다.
+HomeBackground.json,570000000010002,신라의 네 솔저
+Item.json,552000000003101,<command_color=common_03>이프리트의 소환수 스트림</color> 노드 해방에 사용합니다.
+Item.json,552000000003102,<command_color=common_03>시바의 소환수 스트림</color> 노드 해방에 사용합니다.
+Item.json,552000000003106,<command_color=common_03>라무의 소환수 스트림</color> 노드 해방에 사용합니다.
+Item.json,552000000006013,합성에 사용하면 <command_color=common_03>마테리아 생성에 영향을 줍니다</color>.
+Item.json,552000000010112,무기의 <command_color=common_03>레벨 상한 개방</color>에 사용합니다.
+Item.json,552000000010113,무기의 <command_color=common_03>레벨 상한 개방</color>에 사용합니다.
+Item.json,552000000010162,무기의 <command_color=common_03>레벨 상한 개방</color>에 사용합니다.
+Item.json,552000000010172,무기의 <command_color=common_03>레벨 상한 개방</color>에 사용합니다.
+Item.json,552000000010192,무기의 <command_color=common_03>레벨 상한 개방</color>에 사용합니다.
+Item.json,552000000010202,무기의 <command_color=common_03>레벨 상한 개방</color>에 사용합니다.
+Mission.json,701000200002003,PST 기준 오후 7시 이후에 로그인
+Mission.json,701000200002004,PST 기준 오전 0시 이후에 로그인
+Mission.json,701000200002005,PST 기준 오전 4시 이후에 로그인
+OutGameTitle.json,226026,광고 파트너를 통해 관심사에 맞는 광고와 혜택을 제공할 수 있도록 개인 정보 공유 여부를 선택할 수 있습니다.  / 개인 정보를 공유하시겠습니까?
+OutGameTitle.json,226027,수집되는 데이터와 제3자 광고 기술 업체의 정책은 아래 버튼을 눌러 확인할 수 있습니다.
+OutGameTitle.json,226048,사용자 연령
+OutGameTitle.json,226049,광고 설정
+OutGameTitle.json,226050,"수집하는 데이터 항목: IDFA, IDFV, AAID, IP 주소, Android ID"
+OutGameTitle.json,226051,"제3자 광고 기술 업체\nTwitter, Inc.　Meta Platforms, Inc.　Adjust GmbH　ironSource Mobile Ltd.\nAppsFlyer Ltd.　Google LCC　Unity Technologies　Pangle　AppLovin"
+OutGameTitle.json,226052,*아래 정책은 기기의 브라우저로 표시됩니다.
+OutGameTitle.json,226053,Twitter 개인정보 처리방침
+OutGameTitle.json,226058,개인정보
+OutGameTitle.json,226059,광고 추적
+OutGameTitle.json,226060,켜면 개인 정보를 공유하여 관심사에 맞는 광고를 볼 수 있습니다. 끄더라도 광고 수는 같을 수 있지만 관심사와의 관련성은 낮아집니다. /  / 수집되는 데이터와 제3자 광고 기술 업체의 정책은 아래 버튼을 눌러 확인할 수 있습니다.
+OutGameTitle.json,226061,답변은 [옵션] 메뉴에서 언제든지 바꿀 수 있습니다.
+OutGameTitle.json,226062,Meta 개인정보 처리방침
+OutGameTitle.json,226063,Adjust 개인정보 처리방침
+OutGameTitle.json,226064,ironSource 개인정보 처리방침
+OutGameTitle.json,226065,AppsFlyer 개인정보 처리방침
+OutGameTitle.json,226078,Google 개인정보 처리방침
+OutGameTitle.json,226079,Unity 개인정보 처리방침
+OutGameTitle.json,226099,Pangle 개인정보 처리방침
+OutGameTitle.json,226100,AppLovin 개인정보 처리방침
+Reward.json,102000000020002,솔저 클래스 퍼스트 미래의 영웅
+Reward.json,530000002400002,<size=95%>회복 에스나(암흑)</size>
+Reward.json,570000000010002,신라의 네 솔저
+ShopItem.json,530000002400002,<size=95%>회복 에스나(암흑)</size>
+ShopItem.json,552000000000025,<command_color=common_03>육성・강화 교환소</color>에서 아이템과 교환할 수 있습니다
+ShopItem.json,552000000006001,합성에 사용하면 <command_color=common_03>마테리아 생성에 영향을 줍니다</color>.
+ShopItem.json,552000000006002,합성에 사용하면 <command_color=common_03>마테리아 생성에 영향을 줍니다</color>.
+ShopItem.json,552000000006003,합성에 사용하면 <command_color=common_03>마테리아 생성에 영향을 줍니다</color>.
+ShopItem.json,552000000006004,합성에 사용하면 <command_color=common_03>마테리아 생성에 영향을 줍니다</color>.
+ShopItem.json,552000000006013,합성에 사용하면 <command_color=common_03>마테리아 생성에 영향을 줍니다</color>.
+ShopItem.json,552000000010112,무기의 <command_color=common_03>레벨 상한 개방</color>에 사용합니다.
+ShopItem.json,552000000010113,무기의 <command_color=common_03>레벨 상한 개방</color>에 사용합니다.
+ShopItem.json,552000000010162,무기의 <command_color=common_03>레벨 상한 개방</color>에 사용합니다.
+ShopItem.json,552000000010172,무기의 <command_color=common_03>레벨 상한 개방</color>에 사용합니다.
+ShopItem.json,552000000010192,무기의 <command_color=common_03>레벨 상한 개방</color>에 사용합니다.
+ShopItem.json,552000000010202,무기의 <command_color=common_03>레벨 상한 개방</color>에 사용합니다.
+ShopItem.json,552000000017002,스태미나를 <command_color=common_03>50</color> 회복하는 데 사용합니다.
+ShopItem.json,552000000100001,<command_color=common_03>티켓 뽑기</color>에 사용합니다.
+ShopItem.json,552000000100002,"<command_color=common_03>4<sprite=""tmp_icon"" index=192> 이상 무기 확정 티켓 뽑기</color>에 사용합니다."
+ShopItem.json,552000000100003,"<command_color=common_03>5<sprite=""tmp_icon"" index=196> 무기 확정 티켓 뽑기</color>에 사용합니다."
