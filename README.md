@@ -5,7 +5,7 @@ Windows용 **FINAL FANTASY VII EVER CRISIS ETERNAL V1.2**의 메뉴, 스토리 �
 ## 설치하기
 
 1. **게임과 Python을 준비합니다.** Windows 10/11 64비트에 ETERNAL V1.2 게임 전체(Octo 리비전 366)가 설치되어 있어야 합니다. 게임 폴더에 `FF7EC.exe`, `FF7EC_Data`, `octo`가 있는지 확인하세요. Python은 **3.12**를 권장하며 설치 배치 파일은 3.10~3.14를 지원합니다.
-2. **패치를 받습니다.** 이 저장소 상단의 **Code → Download ZIP**을 누르고 폴더 구조를 유지해 압축을 풉니다. `Install.bat`과 `payload`가 같은 폴더에 있어야 합니다.
+2. **패치 ZIP을 받아 압축을 풉니다.** 암호 입력 없이 풀 수 있습니다. 압축을 풀면 생기는 `FF7EC_KO_Patch` 폴더에 `Install.bat`과 `payload`가 함께 들어 있습니다. [한글 패치 v11 ZIP 다운로드](https://github.com/m4k2g1p9-coder/FF7EC_ETERNAL_V1.2_KO_patch_v11/releases/download/v11/FF7EC_ETERNAL_V1.2_KO_patch_v11.zip)
 3. **게임과 서버를 종료합니다.** 게임을 처음 실행한다면 서버(`FF7ECServer.exe`)를 켜고 게임을 타이틀 화면까지 한 번 실행해 영어 언어 캐시를 만드세요. 그다음 게임과 서버를 모두 닫으세요.
 4. **`Install.bat`을 더블클릭합니다.** 필요한 Python 패키지가 없으면 설치기가 인터넷에서 받아 설치합니다. 게임 폴더를 묻는 창이 뜨면 `FF7EC.exe`가 있는 폴더를 선택하세요. 마지막 줄의 `Done: the Korean patch is installed.`가 완료 표시입니다.
 5. **바탕화면의 `FINAL FANTASY VII EVER CRISIS ETERNAL` 바로가기로 실행합니다.** 관리자 권한 확인이 뜨면 승인하세요. 바로가기가 로컬 서버와 게임을 함께 시작하고, 게임을 종료하면 서버도 닫힙니다.
