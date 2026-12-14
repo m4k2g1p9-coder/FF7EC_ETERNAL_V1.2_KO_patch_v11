@@ -1,4 +1,6 @@
-FINAL FANTASY VII EVER CRISIS ETERNAL V1.2 한글패치 v11 (검은 화면 해결·진단 도구 포함, 전체 대사·동영상 자막) — 2026-11-01
+FINAL FANTASY VII EVER CRISIS ETERNAL V1.2 한글패치 v11.10 (검은 화면 해결·진단 도구 포함, 전체 대사·동영상 자막) — 2026-11-01
+
+v11.10에서 달라진 점: Install.bat, Restore.bat 을 실행하면 게임 폴더를 확인하고 직접 고를 수 있는 설치 창이 열립니다. 설치 창은 레지스트리를 읽거나 쓰지 않습니다. 번역과 패치 데이터는 이전 판(v11)과 같아서, 이전 판을 설치했다면 다시 설치하지 않아도 됩니다.
 
 =====================================================================
 1. 빠른 설치
@@ -6,19 +8,21 @@ FINAL FANTASY VII EVER CRISIS ETERNAL V1.2 한글패치 v11 (검은 화면 해�
   1) Python 3.12 를 설치합니다 (python.org, 또는 Python 설치 관리자에서  py install 3.12 ).
      3.15 같은 최신 버전만 있으면 필요한 패키지가 설치되지 않을 수 있습니다. 자세한 내용은 설치방법.txt.
   2) 게임과 서버(FF7ECServer.exe) 창을 모두 닫습니다.
-  3) 이 폴더의 Install.bat 을 더블클릭합니다.
-     - 필요한 파이썬 패키지(UnityPy, cryptography, lz4)를 설치하고 패치를 적용합니다.
-     - 게임 폴더는 자동으로 찾습니다. 찾는 순서:
-         지난번 설치한 폴더 → 이 패치 폴더가 들어 있는 상위 폴더(게임 폴더 안/옆에 풀었을 때)
-         → E:\FINAL FANTASY VII EVER CRISIS ETERNAL V1.2\FF7EC
-       못 찾으면 폴더 선택 창이 뜹니다. FF7EC.exe 가 있는 FF7EC 폴더(또는 그 상위 폴더)를 고르세요.
-     - 직접 지정하려면 명령 프롬프트에서:  Install.bat --game "D:\Games\FF7EC"
+  3) 이 폴더의 Install.bat 을 더블클릭하면 "한글패치 설치" 창이 열립니다.
+     - [설치] 버튼을 누르면 필요한 파이썬 패키지(UnityPy, cryptography, lz4)를 설치하고 패치를 적용합니다.
+     - 게임 폴더는 창이 자동으로 찾습니다. 찾는 곳:
+         이 패치 폴더가 들어 있는 상위 폴더들(게임 폴더 안/옆에 풀었을 때)
+         → Steam 라이브러리
+         → 각 드라이브의 FINAL FANTASY VII EVER CRISIS ETERNAL V1.2\FF7EC
+       못 찾았으면 [찾아보기...] 로 FF7EC.exe 가 있는 FF7EC 폴더(또는 그 상위 폴더)를 고르거나,
+       경로를 붙여 넣거나, 폴더를 창에 끌어다 놓으세요.
+     - 직접 지정하려면 명령 프롬프트에서:  setup\run_install.bat --game "D:\Games\FF7EC"
      - 패치 폴더를 게임 폴더 안(예: ...\FF7EC\FF7EC_KO_Patch)에 풀어 두면 가장 확실하게 찾습니다.
-     - 결과: "Done" = 완료, "Installed in part" = 일부만 적용, "FAILED" = 실패(설치방법.txt 의 설치 3번 참고).
+     - 결과(창의 기록 마지막 줄): "Done" = 완료("설치를 마쳤습니다" 알림), "Installed in part" = 일부만 적용, "FAILED" = 실패(설치방법.txt 의 설치 3번 참고).
   4) 바탕화면의 "FINAL FANTASY VII EVER CRISIS ETERNAL" 바로가기로 실행합니다.
      (관리자 권한 확인 창이 뜨면 "예". 서버는 숨겨진 채 같이 실행되고, 게임을 끄면 서버도 자동으로 종료됩니다. 로그: FF7EC_KO_Patch\ff7ko_launch.log)
 
-  되돌리기: 게임·서버를 닫고 Restore.bat 더블클릭 (설치했던 게임 폴더를 기억해 그대로 사용합니다).
+  되돌리기: 게임·서버를 닫고 Restore.bat 더블클릭 후 창의 [원상복구] 버튼을 누릅니다.
             Restore 는 서버도 원래 버전으로 되돌리므로 검은 화면 문제가 다시 생길 수 있습니다.
   상태 확인: 명령 프롬프트에서  py -3 ff7ko_install.py status
 

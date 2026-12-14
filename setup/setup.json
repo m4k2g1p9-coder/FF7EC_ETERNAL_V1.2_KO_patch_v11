@@ -1,0 +1,49 @@
+{
+    "title":  "FF7 EVER CRISIS ETERNAL V1.2 한글패치",
+    "note":  "게임 폴더(FF7EC.exe 가 든 폴더)를 확인하고 [설치]를 누르세요. 게임과 서버는 꺼 두세요. Python 3.10~3.14가 필요합니다.",
+    "games":  [
+                  {
+                      "name":  "FF7EC",
+                      "detect":  [
+                                     "FF7EC.exe",
+                                     "FF7EC_Data\\data.unity3d"
+                                 ],
+                      "subDirs":  [
+                                      "FF7EC"
+                                  ],
+                      "process":  [
+                                      "FF7EC",
+                                      "FF7ECServer"
+                                  ],
+                      "extraDirs":  [
+                                        "?:\\FINAL FANTASY VII EVER CRISIS ETERNAL V1.2\\FF7EC"
+                                    ],
+                      "actions":  [
+                                      {
+                                          "id":  "install",
+                                          "label":  "설치",
+                                          "run":  "setup\\run_install.bat",
+                                          "args":  [
+                                                       "--game",
+                                                       "{dir}"
+                                                   ],
+                                          "warnCodes":  [
+                                                            3
+                                                        ],
+                                          "done":  "설치를 마쳤습니다."
+                                      },
+                                      {
+                                          "id":  "restore",
+                                          "label":  "원상복구",
+                                          "run":  "setup\\run_restore.bat",
+                                          "args":  [
+                                                       "--game",
+                                                       "{dir}"
+                                                   ],
+                                          "confirm":  "한글패치를 지우고 원본으로 되돌릴까요?",
+                                          "done":  "원본으로 되돌렸습니다."
+                                      }
+                                  ]
+                  }
+              ]
+}
