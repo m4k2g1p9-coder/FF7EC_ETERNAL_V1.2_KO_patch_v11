@@ -1,6 +1,6 @@
-FINAL FANTASY VII EVER CRISIS ETERNAL V1.2 한글패치 v11.10 (검은 화면 해결·진단 도구 포함, 전체 대사·동영상 자막) — 2026-11-01
+FINAL FANTASY VII EVER CRISIS ETERNAL V1.2 한글패치 v11.20 (검은 화면 해결·진단 도구 포함, 전체 대사·동영상 자막) — 2026-12-15
 
-v11.10에서 달라진 점: Install.bat, Restore.bat 을 실행하면 게임 폴더를 확인하고 직접 고를 수 있는 설치 창이 열립니다. 설치 창은 레지스트리를 읽거나 쓰지 않습니다. 번역과 패치 데이터는 이전 판(v11)과 같아서, 이전 판을 설치했다면 다시 설치하지 않아도 됩니다.
+v11.20에서 달라진 점: NeverCrisis 1.0.7j처럼 더 새로운 서버를 먼저 풀어 둔 게임 폴더에서도 설치됩니다(v11.10은 이때 설치가 멈췄습니다). 이 경우 서버는 그대로 두고 한국어만 적용합니다. 번역 데이터는 이전 판과 같아서, v11.10을 문제없이 설치했다면 다시 설치하지 않아도 됩니다. (v11.10: 게임 폴더를 확인하고 고를 수 있는 설치 창 추가, 레지스트리는 읽거나 쓰지 않음)
 
 =====================================================================
 1. 빠른 설치
@@ -38,6 +38,7 @@ v11.10에서 달라진 점: Install.bat, Restore.bat 을 실행하면 게임 폴
   subtitle  동영상 자막: 스토리 영상·전투 웨이브·튜토리얼 자막 103개 파일(1,675줄)을 한국어로 (화자 이름 포함)
             → 영어 자막 번들 103개. 번역 목록: 동영상자막_번역표_v6.csv
   server    검은 화면 해결: FF7ECServer.exe, items.txt 를 NeverCrisis 1.0.6f 로 교체
+            (더 새로운 NeverCrisis(1.0.7j 등)가 이미 깔려 있으면 서버는 그대로 두고 나머지만 설치)
   shortcut  바탕화면 바로가기를 FF7ECServer.exe 직접 실행으로 생성/교체 (Launch.bat 사용 안 함)
 
   일부만 설치:  py -3 ff7ko_install.py install --parts ui,font,dialogue
@@ -52,7 +53,10 @@ v11.10에서 달라진 점: Install.bat, Restore.bat 을 실행하면 게임 폴
   원인 2: 게임 데이터(octo 폴더, 46.5GB)가 빠졌거나 덜 풀린 경우. 아래 ④번.
 
   ① 이 패치의 server, shortcut 항목 (자동 적용)
-     - 서버를 NeverCrisis 1.0.6f 로 교체합니다.
+     - 서버를 NeverCrisis 1.0.6f 로 교체합니다. 게임 폴더에 이미 더 새로운 NeverCrisis(1.0.7j 등)를 풀어 두었다면
+       서버는 바꾸지 않고 그대로 씁니다(새 버전에도 같은 수정이 들어 있습니다).
+     - NeverCrisis 새 버전을 한글패치 뒤에 덮어썼다면 Install.bat 을 한 번 더 실행하세요. 새 버전 압축 파일에
+       들어 있는 언어 캐시(save\LocalizeText)가 한국어를 영어로 되돌리기 때문입니다.
      - Launch.bat / RunAsDate 를 쓰지 않고 FF7ECServer.exe 로 바로 실행합니다.
        (서버 제작자 안내: 새 서버에서는 RunAsDate 가 필요 없습니다.)
      - 남아 있는 FF7ECServer.exe / RunAsDate.exe 가 있으면 작업 관리자에서 종료하세요.

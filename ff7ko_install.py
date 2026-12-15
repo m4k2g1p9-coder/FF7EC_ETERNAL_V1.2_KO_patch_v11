@@ -10,7 +10,8 @@ Parts (each verified in the running game before this tool was written):
   ui        Korean UI text written into the game's language cache save\\LocalizeText\\En and \\Ja
   font      FF7EC_Data\\data.unity3d: only the FOT-SkipProN-D font data is swapped for Noto Sans KR (OFL)
   dialogue  FF7 main-story dialogue (TXT_FF7_MAIN_*) inside the English octo script bundles
-  server    black-screen fix: FF7ECServer.exe + items.txt replaced by NeverCrisis 1.0.6f (originals backed up)
+  server    black-screen fix: FF7ECServer.exe + items.txt replaced by NeverCrisis 1.0.6f (originals backed up);
+            skipped, and the server left as is, when another (newer) NeverCrisis release is already in the folder
   shortcut  desktop shortcut that starts FF7ECServer.exe directly (no Launch.bat / RunAsDate)
 Bundles and data.unity3d are rebuilt from the files on this PC; the package ships no game data.
 Needs Python 3.9+ with: pip install UnityPy cryptography
@@ -198,6 +199,24 @@ def already_target(c, part, rel, cur):
     return part == 'server' and cur == c.m['server']['files'][rel]['target_sha256']
 
 
+def known_server(c, rel, cur, info=None):
+    """True if a server file is one this patch knows: the game's original, NeverCrisis 1.0.6f, or what we wrote."""
+    f = c.m['server']['files'][rel]
+    return cur in (f['original_sha256'], f['target_sha256']) or bool(info) and cur == info.get('patched_sha256')
+
+
+def other_server(c, st):
+    """A NeverCrisis server this patch does not know (a newer release the user unzipped, e.g. 1.0.7j): the server part
+    is then left alone as a whole (exe and items.txt belong together), the rest of the patch is installed as usual.
+    Newer releases carry the black-screen fix themselves. Returns the unknown files, [] if the server can be replaced."""
+    unknown = []
+    for rel in sorted(c.m['server']['files']):
+        p = c.p(rel)
+        if os.path.isfile(p) and not known_server(c, rel, sha(p), st['files'].get(rel)):
+            unknown.append(rel)
+    return unknown
+
+
 def make_shortcut(c, st):
     import tempfile
     ps = ("$d=[Environment]::GetFolderPath('Desktop'); Write-Output $d")
@@ -253,6 +272,7 @@ def cmd_status(c, a):
         cur = sha(p) if os.path.isfile(p) else None
         s = ('missing' if cur is None else 'patched' if info and cur == info['patched_sha256'] else
              'fixed' if already_target(c, part, rel, cur) else
+             'other NeverCrisis (kept)' if part == 'server' and not known_server(c, rel, cur, info) else
              'original' if (info and cur == info['original_sha256']) or (exp and cur == exp) or (not info and not exp) else 'changed')
         counts.setdefault(part, {}).setdefault(s, 0)
         counts[part][s] += 1
@@ -303,6 +323,14 @@ def cmd_install(c, a):
                          '한 번 실행해 언어 데이터가 만들어진 뒤, 게임과 서버를 종료하고 다시 설치해 주세요.')
     st = c.state() or {'tool': 'ff7ko_install/2', 'files': {}, 'parts': []}
     items = plan(c, parts)
+    server_kept = other_server(c, st) if 'server' in parts else []
+    if server_kept:
+        items = [it for it in items if it[0] != 'server']
+        for rel in c.m['server']['files']:
+            if rel in st['files'] and rel in server_kept:
+                st['files'].pop(rel)  # replaced by the user after an earlier install; its backup stays in backup2
+        c.log('server: another NeverCrisis release is installed (%s differs from the original and from 1.0.6f); '
+              'it is kept as is and the server part is skipped' % ', '.join(server_kept))
     # preflight: font/server targets must be the expected original or already ours (else stop). Language cache files and
     # dialogue bundles differ from PC to PC (the game downloads them on demand, and revisions differ): those that are
     # missing or not the expected original are skipped and reported, the rest is patched.
@@ -410,6 +438,9 @@ def cmd_install(c, a):
                 result[part]['languages_not_played'] = unused
             worst = max(worst, {'complete': 0, 'partial': 1, 'none': 2}[status])
         none = {p for p, r in result.items() if r['status'] == 'none'}  # also drops a part an earlier run had installed
+        if server_kept:
+            none.add('server')
+            result['server'] = {'status': 'kept', 'other_neverCrisis_files': server_kept}
         st['parts'] = sorted((set(st.get('parts', [])) | set(parts)) - none)
         st['last_result'] = result
         st['installed'] = datetime.datetime.now().astimezone().isoformat()
@@ -436,6 +467,9 @@ def cmd_install(c, a):
                       '목록은 FF7EC_KO_Patch\\state2.json 의 last_result 에 있습니다.')
             if r['status'] == 'none':
                 c.log('실패: %s 에 적용된 파일이 하나도 없습니다. 이 부분은 영어로 남습니다.' % label)
+        if server_kept:
+            c.log('서버: 게임 폴더에 더 새로운 NeverCrisis 서버가 있어 그대로 두었습니다(1.0.6f로 바꾸지 않음). '
+                  '한국어 적용과는 관계없습니다.')
         return (0, 3, 2)[worst]
     except BaseException as ex:
         c.log('install FAILED (%s); rolling back %d files' % (ex, len(replaced)))
@@ -458,9 +492,14 @@ def cmd_restore(c, a):
     if not st or not (st['files'] or st.get('shortcut')):
         raise SystemExit('nothing installed by this tool')
     problems = []
-    for rel, info in st['files'].items():
+    for rel, info in list(st['files'].items()):
         p = c.p(rel)
         cur = sha(p) if os.path.isfile(p) else None
+        if info['part'] == 'server' and cur and not known_server(c, rel, cur, info):
+            # the user unzipped a newer NeverCrisis over our server after installing: keep theirs
+            c.log('server file %s is another NeverCrisis release now; left as is (backup kept)' % rel)
+            st['files'].pop(rel)
+            continue
         if cur not in (info['patched_sha256'], info['original_sha256']):
             problems.append(rel)
     if problems and not a.force:
